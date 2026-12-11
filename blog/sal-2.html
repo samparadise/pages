@@ -6,10 +6,10 @@
 	<meta name="robots" content="noindex">
 	<title>Meet Sal — Samparadise</title>
 	<link rel="icon" type="image/png" href="/img/sam-ico.png">
-	<link rel="stylesheet" href="/styles.css?v=2">
+	<link rel="stylesheet" href="/styles.css?v=3">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Homemade+Apple&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Share+Tech+Mono&family=Homemade+Apple&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
@@ -35,13 +35,29 @@
 
 		<a href="/" class="back-link">← samparadise.com</a>
 
-		<p class="blog-meta">December 2026</p>
-		<h1 class="blog-title">Meet Sal</h1>
+		<!-- Spec card ("rap sheet") replaces the title. The h1 is hidden visually but kept for
+		     screen readers and search. Edit the rows freely: each is a <dt> label + <dd> value. -->
+		<h1 class="visually-hidden">Meet Sal</h1>
 
-		<p class="blog-subtitle">
-			My personal assistant. She lives on a Mac mini in my house, and I talk to her through Telegram.</p>
-
-		<img src="/img/sal-avatar.svg" alt="Sal, a black-and-white retro robot woman, winking" class="blog-avatar-img">
+		<section class="spec-card" aria-label="Sal spec sheet">
+			<div class="spec-card-avatar">
+				<img src="/img/sal-avatar.svg" alt="Sal, a black-and-white retro robot woman, winking">
+				<p class="spec-card-id">UNIT ID // SAL</p>
+			</div>
+			<dl class="spec-card-stats">
+				<dt>designation</dt>  <dd class="spec-hi">SAL</dd>
+				<dt>version</dt>      <dd>1.1a</dd>
+				<dt>model</dt>        <dd>personal assistant</dd>
+				<dt>chassis</dt>      <dd>Mac mini, M4 Pro</dd>
+				<dt>core</dt>         <dd>Claude (Anthropic)</dd>
+				<dt>memory</dt>       <dd>plain-text wiki, owner-editable</dd>
+				<dt>uplink</dt>       <dd>Telegram</dd>
+				<dt>voice</dt>        <dd>enabled</dd>
+				<dt>assigned to</dt>  <dd>Sam</dd>
+				<dt>status</dt>       <dd class="spec-ok">online</dd>
+				<dt>filed</dt>        <dd>December 2026</dd>
+			</dl>
+		</section>
 
 		<hr class="blog-divider">
 

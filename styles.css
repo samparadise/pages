@@ -876,6 +876,112 @@ img {
 	background: radial-gradient(circle closest-side, rgba(255, 230, 109, 0.26), rgba(255, 230, 109, 0.09) 70%, transparent 100%);
 }
 
+/* Spec card ("rap sheet"): avatar left, android-style stats right. Used on the Sal post.
+   Needs the Share Tech Mono Google Font loaded on the page. */
+.spec-card {
+	position: relative;
+	display: grid;
+	grid-template-columns: 220px 1fr;
+	gap: 28px;
+	align-items: center;
+	margin: 8px 0 40px;
+	padding: 24px;
+	border: 1px solid rgba(149, 225, 211, 0.25);
+	border-radius: 4px;
+	background: rgba(149, 225, 211, 0.03);
+	font-family: "Share Tech Mono", "Cutive Mono", monospace;
+}
+
+/* Corner brackets */
+.spec-card::before,
+.spec-card::after {
+	content: "";
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	border-color: #95e1d3;
+	border-style: solid;
+}
+.spec-card::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
+.spec-card::after { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
+
+.spec-card-avatar {
+	text-align: center;
+}
+
+.spec-card-avatar img {
+	display: block;
+	width: 100%;
+	max-width: 220px;
+	max-height: none;
+	height: auto;
+	margin: 0 auto 10px;
+	padding: 16px;
+	border-radius: 50%;
+	background: radial-gradient(circle closest-side, rgba(255, 230, 109, 0.26), rgba(255, 230, 109, 0.09) 70%, transparent 100%);
+}
+
+.spec-card-id {
+	margin: 0;
+	font-size: 0.75rem;
+	letter-spacing: 0.2em;
+	color: #888;
+}
+
+.spec-card-stats {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	margin: 0;
+	font-size: 0.95rem;
+}
+
+.spec-card-stats dt,
+.spec-card-stats dd {
+	margin: 0;
+	padding: 6px 0;
+	border-bottom: 1px dashed rgba(149, 225, 211, 0.15);
+}
+
+.spec-card-stats dt {
+	padding-right: 20px;
+	font-weight: normal;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	font-size: 0.8rem;
+	color: #95e1d3;
+	opacity: 0.75;
+}
+
+.spec-card-stats dd {
+	color: #e0e0e0;
+}
+
+.spec-card-stats dd.spec-hi {
+	color: #ffe66d;
+	font-size: 1.15rem;
+	letter-spacing: 0.15em;
+}
+
+.spec-card-stats dd.spec-ok::before {
+	content: "● ";
+	color: #7CFC9A;
+	animation: spec-blink 2s steps(1) infinite;
+}
+
+@keyframes spec-blink {
+	50% { opacity: 0.2; }
+}
+
+@media (max-width: 600px) {
+	.spec-card {
+		grid-template-columns: 1fr;
+		gap: 16px;
+	}
+	.spec-card-avatar img {
+		max-width: 180px;
+	}
+}
+
 .blog-meta {
 	font-size: 0.85rem;
 	color: #888;
