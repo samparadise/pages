@@ -862,17 +862,18 @@ img {
 	filter: brightness(0.9) contrast(1.1);
 }
 
-/* Portrait/avatar art on a white background (e.g. Sal): smaller, centered, and the white
-   fades into the dark page instead of showing as a hard square. */
+/* Avatar art with a transparent background (e.g. Sal, img/sal-avatar.svg): small, centered,
+   with a soft warm glow behind so the black hair outline doesn't vanish on the dark page. */
 .blog-avatar-img {
 	display: block;
-	width: 100%;
-	max-width: 340px;
+	width: 260px;
+	max-width: 70%;
 	height: auto;
+	max-height: none;
 	margin: 8px auto 40px;
-	filter: brightness(0.85);
-	-webkit-mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
-	mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+	padding: 24px;
+	border-radius: 50%;
+	background: radial-gradient(circle closest-side, rgba(255, 230, 109, 0.26), rgba(255, 230, 109, 0.09) 70%, transparent 100%);
 }
 
 .blog-meta {
