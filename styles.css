@@ -972,6 +972,95 @@ img {
 	50% { opacity: 0.2; }
 }
 
+/* Spec table: a data table in the spec-card style (bracketed box, terminal font, teal labels).
+   Wrap it in .spec-table-wrap for the border and corner brackets. */
+.spec-table-wrap {
+	position: relative;
+	margin: 8px 0 32px;
+	padding: 18px 24px 12px;
+	border: 1px solid rgba(149, 225, 211, 0.25);
+	border-radius: 4px;
+	background: rgba(149, 225, 211, 0.03);
+}
+
+.spec-table-wrap::before,
+.spec-table-wrap::after {
+	content: "";
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	border-color: #95e1d3;
+	border-style: solid;
+}
+.spec-table-wrap::before { top: -1px; left: -1px; border-width: 2px 0 0 2px; }
+.spec-table-wrap::after { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; }
+
+.spec-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-family: "Share Tech Mono", "Cutive Mono", monospace;
+	font-size: 0.95rem;
+	color: #e0e0e0;
+	text-align: left;
+}
+
+.spec-table th {
+	text-align: left;
+}
+
+.spec-table caption {
+	caption-side: top;
+	padding: 0 0 10px;
+	font-size: 0.75rem;
+	letter-spacing: 0.2em;
+	color: #888;
+	text-align: left;
+}
+
+.spec-table thead th {
+	padding: 0 0 8px;
+	font-weight: normal;
+	font-size: 0.7rem;
+	text-transform: uppercase;
+	letter-spacing: 0.15em;
+	color: #888;
+	border-bottom: 1px solid rgba(149, 225, 211, 0.3);
+}
+
+.spec-table tbody th,
+.spec-table tbody td {
+	padding: 10px 0;
+	vertical-align: top;
+	line-height: 1.5;
+	border-bottom: 1px dashed rgba(149, 225, 211, 0.15);
+}
+
+.spec-table tbody tr:last-child th,
+.spec-table tbody tr:last-child td {
+	border-bottom: none;
+}
+
+.spec-table tbody th {
+	width: 1%;
+	white-space: nowrap;
+	padding-right: 24px;
+	font-weight: normal;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	font-size: 0.8rem;
+	color: #95e1d3;
+	opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+	.spec-table-wrap {
+		padding: 14px 16px 8px;
+	}
+	.spec-table tbody th {
+		padding-right: 14px;
+	}
+}
+
 @media (max-width: 600px) {
 	.spec-card {
 		grid-template-columns: 1fr;
