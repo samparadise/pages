@@ -862,6 +862,19 @@ img {
 	filter: brightness(0.9) contrast(1.1);
 }
 
+/* Portrait/avatar art on a white background (e.g. Sal): smaller, centered, and the white
+   fades into the dark page instead of showing as a hard square. */
+.blog-avatar-img {
+	display: block;
+	width: 100%;
+	max-width: 340px;
+	height: auto;
+	margin: 8px auto 40px;
+	filter: brightness(0.85);
+	-webkit-mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+	mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+}
+
 .blog-meta {
 	font-size: 0.85rem;
 	color: #888;
