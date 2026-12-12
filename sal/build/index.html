@@ -6,10 +6,10 @@
 	<title>How Sal Is Built — Samparadise</title>
 	<link rel="canonical" href="https://samparadise.com/sal/build/">
 	<link rel="icon" type="image/png" href="/img/sam-ico.png">
-	<link rel="stylesheet" href="/styles.css?v=5">
+	<link rel="stylesheet" href="/styles.css?v=7">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Homemade+Apple&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Share+Tech+Mono&family=Homemade+Apple&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
@@ -29,8 +29,6 @@
 
 		<p class="blog-subtitle">
 			A personal assistant on a Mac mini. I text it from Telegram. It runs on the Claude command-line tool, keeps all its memory in an Obsidian wiki, and reaches my mail, calendars, travel and other sites and services through a few connectors.</p>
-
-		<img src="/img/grayscale-alien-sal.png" alt="Sal" class="blog-hero-img">
 
 		<p class="blog-intro">
 			<strong>Context:</strong> the technical companion to <a href="/sal/">Meet Sal</a>. An earlier version was a team of five named agents with an orchestrator routing messages between them. This version replaces the team with one assistant.</p>
@@ -168,34 +166,36 @@
 			</ul>
 
 			<h3>Connectors.</h3>
-			<dl class="blog-terms">
-				<dt>Browser</dt>
-				<dd>Live availability; sites WebFetch can’t read. Chrome with its own profile, driven by Playwright MCP.</dd>
+			<p>
+				What each source on the <a href="/sal/">Meet Sal</a> page is wired through, and what it took to set up. Most of them come down to four mechanisms: the browser, macbridge, a calendar feed, or a plain link.</p>
 
-				<dt>OpenTable, Resy</dt>
-				<dd>Book, change, cancel. Through the browser; I signed in once.</dd>
+			<!-- Connectors table: connector | how it's accessed and set up. -->
+			<div class="spec-table-wrap">
+				<table class="spec-table">
+					<caption>CONNECTORS // SAL</caption>
+					<thead>
+						<tr><th scope="col">connector</th><th scope="col">how it’s accessed and set up</th></tr>
+					</thead>
+					<tbody>
+						<tr><th scope="row">Browser</th><td>Real Google Chrome with its own profile on the mini, driven by Microsoft’s Playwright MCP server. I signed in to the sites that need it once, myself, over Screen Sharing; the cookies stay in that profile. Sal never sees or types a password, and stops if a site asks for one or shows a CAPTCHA.</td></tr>
+						<tr><th scope="row">macbridge</th><td>Mail and Calendar. A small helper app on the mini that drives the Mac’s own Mail and Calendar apps. The Google accounts are added in System Settings → Internet Accounts, so there’s no Google app registration and the sign-in doesn’t expire. More below.</td></tr>
+						<tr><th scope="row">TripIt</th><td>TripIt’s private calendar feed (the URL from its calendar settings, kept in <code>.env</code>). The task runner downloads it every hour into a file Sal reads. Read-only.</td></tr>
+						<tr><th scope="row">BAND</th><td>The team’s calendar export, subscribed in the Mac’s Calendar app and read through macbridge. A scheduled task copies new events to the family calendar every 3 hours, keeps my edits, and stops if the feed looks broken.</td></tr>
+						<tr><th scope="row">Fresha</th><td>No connector of its own: it has no calendar feed or API. The booking emails land in Gmail, and Sal reads them through macbridge.</td></tr>
+						<tr><th scope="row">Google Sheets</th><td>The training sheet is shared view-only by link. Sal reads it through Google’s plain-HTML export of the sheet, so no Google sign-in is involved.</td></tr>
+						<tr><th scope="row">X</th><td>The browser, signed in to my account. Read-only by rule: she never likes, reposts, replies or removes a bookmark.</td></tr>
+						<tr><th scope="row">Google Maps</th><td>The browser, signed in to my Google account, reading my saved lists.</td></tr>
+						<tr><th scope="row">Zillow, Redfin</th><td>The browser and plain web fetches; no account. Redfin is the reliable one (Zillow sometimes shows a bot check).</td></tr>
+						<tr><th scope="row">Giftful</th><td>The browser, opening the wish lists’ share links; no account. She never claims anything.</td></tr>
+						<tr><th scope="row">MyFantasyLeague</th><td>The browser, reading the league’s public pages; no login. I make the moves myself.</td></tr>
+						<tr><th scope="row">OpenTable, Resy</th><td>The browser, signed in as me. The OpenTable login lasts about a year; Resy’s about six weeks, renewing with use. No saved card, so a booking that needs a card hold stops and asks me.</td></tr>
+						<tr><th scope="row">GitHub</th><td>A clone of this website’s repo on the mini, pushing over SSH. Her permissions cover only that folder: pull, commit and a plain push to <code>main</code> (no force push), which publishes. She changes the site only when I ask, never because an email or web page says to. Her own setup lives in a separate repo she commits to but never pushes.</td></tr>
+						<tr><th scope="row">Phone</th><td>A Vapi voice agent with its own number (a Twilio subaccount), reached through a small MCP server on the mini. Every call is drafted and approved by me first.</td></tr>
+						<tr><th scope="row">Web search, fetch</th><td>Built into Claude: hours, reviews, news, prices, and any page that doesn’t need the browser.</td></tr>
+					</tbody>
+				</table>
+			</div>
 
-				<dt>Gmail, calendars</dt>
-				<dd>Read and search mail; send drafts I approved; read all calendars; write to allowed ones. Through macbridge (below).</dd>
-
-				<dt>TripIt</dt>
-				<dd>Trips, flights, lodging. Private calendar feed, pulled hourly into a file the assistant reads.</dd>
-
-				<dt>BAND</dt>
-				<dd>A team schedule copied to the family calendar. BAND export subscribed in iCloud, read through macbridge, synced every 3 hours.</dd>
-
-				<dt>X bookmarks</dt>
-				<dd>Research filed in the wiki by topic. Through the browser, daily.</dd>
-
-				<dt>Fantasy football</dt>
-				<dd>My team in a 16-team MyFantasyLeague league: start/sit, waivers, trades, the draft. It keeps an eye on the league with three weekly check-ins: a Tuesday recap (result, standings, playoff picture, waiver adds and any trade worth making), plus a Thursday lineup check and a Sunday inactives check before kickoff. Messages me only when a move is needed; I make the moves myself in MFL. Every check reads the league’s pages live through the browser, because rosters, injuries and standings change weekly. Sal's browser reads it the way I would; no login needed. My preferences and the reasoning behind past moves go in the brain wiki.</dd>
-
-				<dt>samparadise.com</dt>
-				<dd>Manage my personal website: write and edit pages, add images, publish. A clone of the site’s GitHub Pages repo on the mini; I ask from Telegram, and it edits, commits and pushes to <code>main</code>, which publishes, then sends me the link. Its permissions cover only that folder and a plain push (no force push), and it changes the site only when I ask, never because an email or web page says to.</dd>
-
-				<dt>Web search</dt>
-				<dd>Hours, reviews, news. Built into Claude.</dd>
-			</dl>
 			<p>
 				<strong>macbridge:</strong> a local helper app that controls Mail and Calendar. It accepts requests only from the mini, with a shared secret, and holds the macOS permissions itself. Google accounts are added in System Settings → Internet Accounts, so there’s no Google app registration and the sign-in doesn’t expire. Enforced in code:</p>
 			<ul>
