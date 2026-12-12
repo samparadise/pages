@@ -5,6 +5,18 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>How Sal Is Built — Samparadise</title>
 	<link rel="canonical" href="https://samparadise.com/sal/build/">
+	<meta name="description" content="How my personal AI assistant Sal is built: a Mac mini, the Claude command-line tool, an Obsidian wiki for memory, Telegram, and the connectors that reach my mail, calendars and travel.">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Samparadise">
+	<meta property="og:title" content="How Sal Is Built">
+	<meta property="og:description" content="The stack, how her instructions are organized, the connectors, and what breaks.">
+	<meta property="og:url" content="https://samparadise.com/sal/build/">
+	<meta property="og:image" content="https://samparadise.com/img/sal-avatar.jpg">
+	<meta property="og:image:width" content="1600">
+	<meta property="og:image:height" content="1600">
+	<meta property="og:image:alt" content="Sal, a black-and-white retro robot woman, winking">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:image" content="https://samparadise.com/img/sal-avatar.jpg">
 	<link rel="icon" type="image/png" href="/img/sam-ico.png">
 	<link rel="stylesheet" href="/styles.css?v=7">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,7 +34,7 @@
 
 	<div class="blog-page">
 
-		<a href="/sal/" class="back-link">← Meet Sal</a>
+		<a href="/sal/" class="back-link">← Sal</a>
 
 		<p class="blog-meta">November 2026</p>
 		<h1 class="blog-title">How Sal Is Built</h1>
@@ -31,7 +43,7 @@
 			A personal assistant on a Mac mini. I text it from Telegram. It runs on the Claude command-line tool, keeps all its memory in an Obsidian wiki, and reaches my mail, calendars, travel and other sites and services through a few connectors.</p>
 
 		<p class="blog-intro">
-			<strong>Context:</strong> the technical companion to <a href="/sal/">Meet Sal</a>. An earlier version was a team of five named agents with an orchestrator routing messages between them. This version replaces the team with one assistant.</p>
+			<strong>Context:</strong> the technical companion to <a href="/sal/">Sal</a>. An earlier version was a team of five named agents with an orchestrator routing messages between them. This version replaces the team with one assistant.</p>
 
 		<hr class="blog-divider">
 
@@ -167,7 +179,7 @@
 
 			<h3>Connectors.</h3>
 			<p>
-				What each source on the <a href="/sal/">Meet Sal</a> page is wired through, and what it took to set up. Most of them come down to four mechanisms: the browser, macbridge, a calendar feed, or a plain link.</p>
+				What each source on the <a href="/sal/">Sal</a> page is wired through, and what it took to set up. Most of them come down to four mechanisms: the browser, macbridge, a calendar feed, or a plain link.</p>
 
 			<!-- Connectors table: connector | how it's accessed and set up. -->
 			<div class="spec-table-wrap">
