@@ -10,7 +10,6 @@ document.addEventListener("DOMContentLoaded", function () {
 	// Handle direct paths like /photo, /contact, etc.
 	const path = window.location.pathname.replace(/\/$/, ""); // Remove trailing slash
 	const galleryPage = document.getElementById("gallery-page");
-	const stuffPage = document.getElementById("stuff-page");
 	const contactModal = document.getElementById("contact-modal");
 	const contactCard = contactModal?.querySelector(".contact-card");
 	const subPage = document.getElementById("subPage");
@@ -18,14 +17,9 @@ document.addEventListener("DOMContentLoaded", function () {
 	const subPageOverlay = document.getElementById("subPageOverlay");
 	const mainContent = document.querySelector(".content");
 
-	// Helper function to get correct path for JSON files based on current location
+	// Path for the site's JSON files (all pages that load them live at the root)
 	function getJsonPath(filename) {
-		const pathname = window.location.pathname;
-		// Check if we're in /stuff directory (handles /stuff, /stuff/, /stuff/index.html)
-		const isStuffPage = pathname.includes('/stuff');
-		const path = isStuffPage ? `../${filename}` : filename;
-		console.log(`[getJsonPath] filename=${filename}, pathname=${pathname}, isStuffPage=${isStuffPage}, returning=${path}`);
-		return path;
+		return filename;
 	}
 
 	// Helper function to get correct path for image URLs
@@ -51,19 +45,6 @@ document.addEventListener("DOMContentLoaded", function () {
 			if (galleryPage) {
 				galleryPage.classList.remove("d-none");
 				if (mainContent) mainContent.style.display = "none";
-			}
-			break;
-
-		case "/stuff":
-		case "/stuff/":
-		case "/stuff/index.html":
-			if (stuffPage) {
-				stuffPage.classList.remove("d-none");
-				if (mainContent) mainContent.style.display = "none";
-				// Clear any hash from URL (quote hash)
-				if (window.location.hash) {
-					window.history.replaceState(null, '', window.location.pathname);
-				}
 			}
 			break;
 
@@ -408,26 +389,13 @@ document.addEventListener("DOMContentLoaded", function () {
 		return string.charAt(0).toUpperCase() + string.slice(1);
 	}
 
-	// === Return to main page from gallery/stuff ===
+	// === Return to main page from the gallery ===
 	const navbarBrand = document.querySelector(".navbar-brand");
 	if (navbarBrand && mainContent) {
 		navbarBrand.addEventListener("click", function (e) {
-			// If we're on the /stuff page, navigate to root
-			if (window.location.pathname.includes('/stuff')) {
-				e.preventDefault();
-				window.location.href = '/';
-				return;
-			}
-
 			if (galleryPage && !galleryPage.classList.contains("d-none")) {
 				e.preventDefault();
 				galleryPage.classList.add("d-none");
-				mainContent.style.display = "";
-				window.scrollTo(0, 0);
-			}
-			if (stuffPage && !stuffPage.classList.contains("d-none")) {
-				e.preventDefault();
-				stuffPage.classList.add("d-none");
 				mainContent.style.display = "";
 				window.scrollTo(0, 0);
 			}
@@ -500,22 +468,6 @@ document.addEventListener("DOMContentLoaded", function () {
 		});
 	}
 
-	// === Open Stuff Page ===
-	const openStuff = document.querySelector('a[href="/stuff"]');
-	if (openStuff) {
-		openStuff.addEventListener("click", (event) => {
-			event.preventDefault();
-			if (stuffPage) {
-				stuffPage.classList.remove("d-none");
-				if (mainContent) mainContent.style.display = "none";
-				// Update URL without reload
-				window.history.pushState({}, '', '/stuff');
-				// Scroll to top
-				window.scrollTo(0, 0);
-			}
-		});
-	}
-
 	// === Close Expanded Image ===
 	if (expandedOverlay) {
 		expandedOverlay.addEventListener("click", function (event) {
@@ -535,184 +487,6 @@ document.addEventListener("DOMContentLoaded", function () {
 				}
 			});
 		}
-	}
-
-	// === Stuff Page ===
-	const stuffContainer = document.getElementById("stuff-container");
-	console.log('[STUFF DEBUG] Querying for stuff-container, found:', !!stuffContainer);
-	console.log('[STUFF DEBUG] All elements with id containing "stuff":', Array.from(document.querySelectorAll('[id*="stuff"]')).map(el => el.id));
-
-	// Helper function to extract ASIN from Amazon URL and construct image URL
-	function getAmazonImageUrl(amazonUrl) {
-		if (!amazonUrl) return null;
-
-		// Try to extract ASIN from various Amazon URL formats
-		let asin = null;
-		const patterns = [
-			/dp\/([A-Z0-9]{10})/,           // /dp/B00XXXXXXXX/
-			/product\/([A-Z0-9]{10})/,      // /product/B00XXXXXXXX/
-			/gp\/product\/([A-Z0-9]{10})/,  // /gp/product/B00XXXXXXXX/
-			/[?&]asin=([A-Z0-9]{10})/,      // ?asin=B00XXXXXXXX
-			/[?&]ASIN=([A-Z0-9]{10})/,      // ?ASIN=B00XXXXXXXX
-			/\/p\/([A-Z0-9]{10})/          // /p/B00XXXXXXXX/
-		];
-
-		for (const pattern of patterns) {
-			const match = amazonUrl.match(pattern);
-			if (match && match[1]) {
-				asin = match[1];
-				break;
-			}
-		}
-
-		if (asin) {
-			// Amazon image URL pattern - try different formats
-			// Note: Amazon image URLs are complex and ASIN doesn't directly map to image URL
-			// The format below may not work for all products
-			return `https://m.media-amazon.com/images/I/${asin}._AC_SL1500_.jpg`;
-		}
-
-		return null;
-	}
-
-	// === Load Stuff Items ===
-	if (stuffContainer) {
-		const stuffJsonPath = getJsonPath("stuff.json");
-		console.log('[STUFF] Loading stuff items from:', stuffJsonPath);
-		console.log('[STUFF] Current pathname:', window.location.pathname);
-		console.log('[STUFF] Stuff container found:', !!stuffContainer);
-		console.log('[STUFF] Stuff container element:', stuffContainer);
-
-		fetch(stuffJsonPath)
-			.then(response => {
-				if (!response.ok) {
-					throw new Error(`HTTP error! status: ${response.status}`);
-				}
-				return response.json();
-			})
-			.then(data => {
-				console.log('[STUFF] Data loaded successfully:', data);
-				console.log('[STUFF] Number of sections:', Object.keys(data).length);
-				if (!stuffContainer) {
-					console.error("[STUFF] Stuff container not found");
-					return;
-				}
-
-				stuffContainer.innerHTML = ""; // Clear container
-
-				// Iterate through each section
-				Object.entries(data).forEach(([sectionName, items], sectionIndex) => {
-					console.log('Processing section:', sectionName, 'with', items.length, 'items');
-					const sectionId = `stuff-section-${sectionIndex}`;
-
-					// Create section container
-					const sectionDiv = document.createElement("div");
-					sectionDiv.classList.add("stuff-section");
-
-					// Create section title header (clickable)
-					const sectionHeader = document.createElement("div");
-					sectionHeader.classList.add("stuff-section-header");
-					sectionHeader.setAttribute("data-bs-toggle", "collapse");
-					sectionHeader.setAttribute("data-bs-target", `#${sectionId}`);
-					sectionHeader.setAttribute("aria-expanded", "false");
-					sectionHeader.setAttribute("aria-controls", sectionId);
-
-					const sectionTitle = document.createElement("h2");
-					sectionTitle.classList.add("stuff-section-title");
-					const capitalizedName = sectionName.charAt(0).toUpperCase() + sectionName.slice(1);
-					sectionTitle.innerHTML = `${capitalizedName} <span class="stuff-section-count">(${items.length})</span> <span class="toggle-arrow">▼</span>`;
-					sectionHeader.appendChild(sectionTitle);
-					sectionDiv.appendChild(sectionHeader);
-
-					// Create collapsible grid container
-					const gridContainer = document.createElement("div");
-					gridContainer.id = sectionId;
-					gridContainer.classList.add("collapse");
-
-					// Create grid for items
-					const grid = document.createElement("div");
-					grid.classList.add("stuff-grid");
-
-					items.forEach(item => {
-						// Create tile
-						const tile = document.createElement("a");
-						tile.classList.add("stuff-tile");
-						// Use associate_link if available, otherwise fall back to url
-						tile.href = item.associate_link || item.url;
-						tile.target = "_blank";
-						tile.rel = "noopener noreferrer";
-
-						// Image container
-						const imageContainer = document.createElement("div");
-						imageContainer.classList.add("stuff-tile-image-container");
-
-						const img = document.createElement("img");
-						img.classList.add("stuff-tile-image");
-						img.alt = item.name;
-
-						// Get image URL from the url field (prefer manual image_url if provided)
-						let imageUrl = item.image_url || getAmazonImageUrl(item.url);
-
-						if (imageUrl) {
-							img.src = imageUrl;
-							img.onerror = function() {
-								// Fallback if image fails to load
-								this.style.display = "none";
-							};
-						} else {
-							// No image available - hide image
-							img.style.display = "none";
-						}
-
-						imageContainer.appendChild(img);
-						tile.appendChild(imageContainer);
-
-						// Content container
-						const content = document.createElement("div");
-						content.classList.add("stuff-tile-content");
-
-						const name = document.createElement("div");
-						name.classList.add("stuff-tile-name");
-						name.textContent = item.name;
-						content.appendChild(name);
-
-						const description = document.createElement("div");
-						description.classList.add("stuff-tile-description");
-						description.textContent = item.description;
-						content.appendChild(description);
-
-					tile.appendChild(content);
-					grid.appendChild(tile);
-				});
-
-					gridContainer.appendChild(grid);
-					sectionDiv.appendChild(gridContainer);
-					stuffContainer.appendChild(sectionDiv);
-				});
-
-				// Attach event listeners to section headers for arrow rotation
-				document.querySelectorAll(".stuff-section-header").forEach(header => {
-					const arrow = header.querySelector(".toggle-arrow");
-					const collapseElement = document.querySelector(header.getAttribute("data-bs-target"));
-
-					if (collapseElement && arrow) {
-						collapseElement.addEventListener("show.bs.collapse", function () {
-							arrow.style.transform = "rotate(180deg)"; // Expanded (arrow up)
-						});
-
-						collapseElement.addEventListener("hide.bs.collapse", function () {
-							arrow.style.transform = "rotate(0deg)"; // Collapsed (arrow down)
-						});
-					}
-				});
-			})
-			.catch(error => {
-				console.error("[STUFF] Error loading stuff:", error);
-				console.error("[STUFF] Attempted path:", stuffJsonPath);
-				console.error("[STUFF] Current pathname:", window.location.pathname);
-			});
-	} else {
-		console.warn("Stuff container element not found - stuff items will not load");
 	}
 
 });
