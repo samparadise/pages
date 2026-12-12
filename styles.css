@@ -860,6 +860,15 @@ img {
 	opacity: 0.85;
 }
 
+/* Section row inside a spec table: a centered label above full-width rows (td colspan="2") */
+.spec-table tbody tr.spec-section th {
+	width: auto;
+	padding: 22px 0 8px;
+	text-align: center;
+	white-space: normal;
+	border-bottom: 1px solid rgba(149, 225, 211, 0.3);
+}
+
 @media (max-width: 600px) {
 	.spec-table-wrap {
 		padding: 14px 16px 8px;

@@ -6,7 +6,7 @@
 	<title>Meet Sal — Samparadise</title>
 	<link rel="canonical" href="https://samparadise.com/sal/">
 	<link rel="icon" type="image/png" href="/img/sam-ico.png">
-	<link rel="stylesheet" href="/styles.css?v=5">
+	<link rel="stylesheet" href="/styles.css?v=6">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Share+Tech+Mono&family=Homemade+Apple&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
@@ -69,7 +69,8 @@
 			<p>
 				Sal works tirelessly every day. Most of what she does is behind the scenes and I never see it because she only messages me when something is worth saying.</p>
 
-			<!-- Routine table, styled like the spec card. Each row: time | what she does. -->
+			<!-- Routine table, styled like the spec card. Timed rows: time | what she does.
+			     Untimed groups: a centered section row (tr.spec-section), then full-width rows (td colspan="2"). -->
 			<div class="spec-table-wrap">
 				<table class="spec-table">
 					<caption>DAILY ROUTINE // SAL</caption>
@@ -77,11 +78,20 @@
 						<tr><th scope="col">when</th><th scope="col">what she does</th></tr>
 					</thead>
 					<tbody>
+						<tr><th scope="row">04:15</th><td>Rebuilds a one-page “right now” summary of my week (where I’ll be, plans, loose ends), so every conversation starts from it. On Sundays she checks her notes for stale facts and asks me about anything only I can answer.</td></tr>
 						<tr><th scope="row">05:00</th><td>Scans for any new X bookmarks, follows the links, and files the info by topic in my notes, so it's all there when the topic comes up.</td></tr>
 						<tr><th scope="row">06:00</th><td>Sends me a quote to kickoff the day, from rock stars, Beat writers, athletes or Stoics.</td></tr>
 						<tr><th scope="row">07:30</th><td>Scans a few email inboxes and sends me a summary of anything that needs my attention. A bill that went to the wrong account, a package that shipped, a setting I have to decide on before a deadline.</td></tr>
-						<tr><th scope="row">all day</th><td>Keeps the family calendar in step with my trips and with my daughters’ practices and lessons. When a coach moves a practice or a flight changes, the calendar updates without me touching it. Watches my tri training log (Google Sheets) and adjusts my training plan accordingly (accounting for travel, etc.).</td></tr>
-						<tr><th scope="row">background</th><td>Watches houses I’m interested in, prices on gear I want, my kids’ wish lists, tour announcements for bands and events, and my fantasy football lineup before every kickoff.</td></tr>
+						<tr><th scope="row">08:00</th><td>Checks the houses I’m watching for price cuts, contracts and sales. A week before a family birthday, reminds me with gift ideas that fit the person.</td></tr>
+
+						<tr class="spec-section"><th colspan="2" scope="colgroup">throughout the day</th></tr>
+						<tr><td colspan="2">Keeps the family calendar in step with my trips and with my daughters’ practices and lessons. When a coach moves a practice or a flight changes, the calendar updates without me touching it.</td></tr>
+						<tr><td colspan="2">Watches my tri training log (Google Sheets) and adjusts my training plan accordingly (accounting for travel, etc.).</td></tr>
+
+						<tr class="spec-section"><th colspan="2" scope="colgroup">in the background</th></tr>
+						<tr><td colspan="2">Watches prices on gear I want, my kids’ wish lists, tour announcements for bands and events, and my fantasy football lineup before every kickoff.</td></tr>
+						<tr><td colspan="2">Every Friday, scans new listings against my house wish list and sends me any that fit.</td></tr>
+						<tr><td colspan="2">Every Monday, copies my saved Google Maps lists into her notes, so her suggestions start from places I’ve already saved.</td></tr>
 					</tbody>
 				</table>
 			</div>
