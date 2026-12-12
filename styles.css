@@ -860,6 +860,24 @@ img {
 	opacity: 0.85;
 }
 
+/* Tags under a spec-table description that point back at other rows (e.g. routine times) */
+.spec-refs {
+	display: block;
+	margin-top: 6px;
+}
+
+.spec-ref {
+	display: inline-block;
+	margin: 2px 6px 0 0;
+	padding: 0 6px;
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: #95e1d3;
+	border: 1px solid rgba(149, 225, 211, 0.35);
+	border-radius: 3px;
+}
+
 /* Section row inside a spec table: a centered label above full-width rows (td colspan="2") */
 .spec-table tbody tr.spec-section th {
 	width: auto;
