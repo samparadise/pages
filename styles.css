@@ -1228,3 +1228,46 @@ img {
 	}
 }
 
+
+/* Photos inside a post (Writing pages): figure.blog-figure > img + figcaption */
+.blog-figure {
+	margin: 32px 0;
+}
+
+.blog-figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+}
+
+.blog-figure figcaption {
+	margin-top: 8px;
+	text-align: center;
+	font-size: 0.85rem;
+	color: #9e9e9e;
+}
+
+/* Series links and "originally published" note at the end of a post */
+.blog-series {
+	margin-top: 48px;
+	padding-top: 24px;
+	border-top: 1px solid #333;
+	font-size: 0.95rem;
+}
+
+.blog-series ol {
+	padding-left: 20px;
+}
+
+.blog-series .current {
+	color: #ffe66d;
+	font-weight: 700;
+}
+
+.blog-origin {
+	margin-top: 24px;
+	font-size: 0.85rem;
+	color: #9e9e9e;
+	font-style: italic;
+}
