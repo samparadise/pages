@@ -286,6 +286,62 @@ html, body {
 	border-color: #95e1d3;
 }
 
+/* All / Tried / Want to try filter chips on the index */
+.recipe-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: -16px 0 32px;
+}
+
+.recipe-filter button {
+	font: inherit;
+	font-size: 0.85rem;
+	font-weight: 700;
+	padding: 6px 14px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	background: #1e1e1e;
+	color: #e0e0e0;
+	cursor: pointer;
+}
+
+.recipe-filter button .count {
+	font-weight: 400;
+	color: #9e9e9e;
+	margin-left: 2px;
+}
+
+.recipe-filter button[aria-pressed="true"] {
+	background: #95e1d3;
+	border-color: #95e1d3;
+	color: #121212;
+}
+
+.recipe-filter button[aria-pressed="true"] .count {
+	color: #121212;
+}
+
+/* "Want to try" flag: recipes Sam hasn't made yet (index list and recipe page) */
+.recipe-flag {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 8px;
+	padding: 1px 9px;
+	border-radius: 999px;
+	border: 1px dashed #ffe66d;
+	color: #ffe66d;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	white-space: nowrap;
+}
+
+.recipe-page > .recipe-flag {
+	margin: 0 0 12px;
+	font-size: 0.8rem;
+}
+
 .recipe-group {
 	margin-bottom: 32px;
 }
@@ -386,7 +442,11 @@ html, body {
 		height: auto;
 		overflow: visible;
 	}
-	nav, .recipe-actions, .back-link, .recipe-back, .recipe-search {
+	.recipe-flag {
+		color: #000 !important;
+		border-color: #000 !important;
+	}
+	nav, .recipe-actions, .back-link, .recipe-back, .recipe-search, .recipe-filter {
 		display: none !important;
 	}
 	.recipe-page {

@@ -19,7 +19,7 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="/styles.css?v=7">
-	<link rel="stylesheet" href="/recipes/recipe.css?v=3">
+	<link rel="stylesheet" href="/recipes/recipe.css?v=4">
 </head>
 <body>
 
@@ -37,9 +37,17 @@
 
 		<input class="recipe-search" type="search" placeholder="Search recipes" aria-label="Search recipes">
 
+		<div class="recipe-filter" role="group" aria-label="Filter recipes">
+			<button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+			<button type="button" data-filter="tried" aria-pressed="false">Tried <span class="count"></span></button>
+			<button type="button" data-filter="try" aria-pressed="false">Want to try <span class="count"></span></button>
+		</div>
+
 		<!-- One <section class="recipe-group"> per course, in this order: Mains, Soups & Stews, Salads, Sides,
 		     Sauces & Basics, Breakfast, Appetizers & Snacks, Desserts, Drinks. Inside, one <li> per recipe, alphabetical. Only include
-		     groups that have recipes. data-search holds extra words to match (tags, key ingredients). -->
+		     groups that have recipes. data-search holds extra words to match (tags, key ingredients).
+		     Recipes Sam hasn't made yet get data-status="try" on the <li> and a
+		     <span class="recipe-flag">Want to try</span> after the title; remove both once he's made it. -->
 
 		<section class="recipe-group">
 			<h2>Mains</h2>
@@ -92,10 +100,10 @@
 						<span class="recipe-list-meta">35 min · Kid favorite · Pasta</span>
 					</a>
 				</li>
-				<li data-search="marry me risotto sun-dried tomato sundried cream parmesan date night to try rice">
+				<li data-status="try" data-search="marry me risotto sun-dried tomato sundried cream parmesan date night want to try rice">
 					<a href="/recipes/marry-me-risotto/">
-						<span class="recipe-list-title">Marry Me Risotto</span>
-						<span class="recipe-list-meta">1 hr · Date night · To try</span>
+						<span class="recipe-list-title">Marry Me Risotto <span class="recipe-flag">Want to try</span></span>
+						<span class="recipe-list-meta">1 hr · Date night · Serves 4</span>
 					</a>
 				</li>
 				<li data-search="shrimp and grits charleston lowcountry andouille bacon southern seafood entertaining">
@@ -319,13 +327,27 @@
 	(function () {
 		var box = document.querySelector(".recipe-search");
 		var empty = document.querySelector(".recipe-empty");
-		box.addEventListener("input", function () {
+		var chips = document.querySelectorAll(".recipe-filter button");
+		var items = document.querySelectorAll(".recipe-list li");
+		var filter = "all";
+
+		// Count for each chip: all, tried, try (want to try)
+		var counts = { all: items.length, tried: 0, "try": 0 };
+		items.forEach(function (li) { counts[li.dataset.status === "try" ? "try" : "tried"]++; });
+		chips.forEach(function (c) {
+			var n = c.querySelector(".count");
+			if (n) n.textContent = counts[c.dataset.filter];
+		});
+
+		function apply() {
 			var q = box.value.trim().toLowerCase();
 			var any = false;
 			document.querySelectorAll(".recipe-group").forEach(function (g) {
 				var shown = 0;
 				g.querySelectorAll("li").forEach(function (li) {
-					var hit = !q || (li.textContent + " " + (li.dataset.search || "")).toLowerCase().indexOf(q) !== -1;
+					var status = li.dataset.status === "try" ? "try" : "tried";
+					var hit = (filter === "all" || filter === status) &&
+						(!q || (li.textContent + " " + (li.dataset.search || "")).toLowerCase().indexOf(q) !== -1);
 					li.hidden = !hit;
 					if (hit) shown++;
 				});
@@ -333,7 +355,21 @@
 				if (shown) any = true;
 			});
 			empty.hidden = any;
+		}
+
+		box.addEventListener("input", apply);
+		chips.forEach(function (c) {
+			c.addEventListener("click", function () {
+				filter = c.dataset.filter;
+				chips.forEach(function (o) { o.setAttribute("aria-pressed", o === c ? "true" : "false"); });
+				history.replaceState(null, "", filter === "all" ? location.pathname : "#" + filter);
+				apply();
+			});
 		});
+
+		// Open straight to a filter with /recipes/#try or /recipes/#tried
+		var start = location.hash.replace("#", "");
+		chips.forEach(function (c) { if (c.dataset.filter === start) c.click(); });
 	})();
 	</script>
 </body>
