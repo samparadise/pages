@@ -52,9 +52,8 @@ document.addEventListener("DOMContentLoaded", function () {
 			contactModal.classList.remove("d-none");
 			break;
 
-		case "/software":
+		case "/projects":
 		case "/writing":
-		case "/pondcast":
 			openSubPage(path.slice(1)); // Remove leading slash
 			break;
 	}
