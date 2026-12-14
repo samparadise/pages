@@ -2,6 +2,12 @@
    Shared by every recipe. Load after /styles.css. Dark on screen to match the site,
    black on white when printed. Page structure: see .claude/CLAUDE.md, "Add a recipe". */
 
+/* styles.css pins html/body to 100% height, which makes the body the scroller. Recipe pages
+   scroll the normal way so the phone toolbar collapses and printing isn't cut off. */
+html, body {
+	height: auto;
+}
+
 .recipe-page {
 	max-width: 820px;
 	margin: 0 auto;
@@ -274,8 +280,18 @@
 		grid-template-columns: 1fr;
 		gap: 28px;
 	}
+	.recipe-facts {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
 	.recipe-facts li {
-		flex: 1 1 40%;
+		min-width: 0;
+		border-right: 0;
+	}
+	.recipe-facts li:nth-child(odd) {
+		border-right: 1px solid #333;
+	}
+	.recipe-facts li:nth-child(-n+2) {
 		border-bottom: 1px solid #333;
 	}
 }
@@ -328,8 +344,11 @@
 		color: #000 !important;
 		text-decoration: none;
 	}
-	.recipe-ingredients li::before {
-		content: "☐ ";
+	.recipe-ingredients li {
+		padding: 4px 0;
+	}
+	.recipe-ingredients label span::before {
+		content: "☐  ";
 	}
 	.recipe-steps li {
 		padding-bottom: 10px;
