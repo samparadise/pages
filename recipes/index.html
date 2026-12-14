@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Recipes — Samparadise</title>
+	<link rel="canonical" href="https://samparadise.com/recipes/">
+	<meta name="robots" content="noindex">
+	<meta name="description" content="Sam's recipe collection.">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Samparadise">
+	<meta property="og:title" content="Recipes">
+	<meta property="og:description" content="Sam's recipe collection.">
+	<meta property="og:url" content="https://samparadise.com/recipes/">
+	<meta name="twitter:card" content="summary">
+	<link rel="icon" type="image/png" href="/img/sam-ico.png">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css?v=7">
+	<link rel="stylesheet" href="/recipes/recipe.css?v=3">
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+		<div class="container">
+			<a class="navbar-brand" href="/">Samparadise</a>
+		</div>
+	</nav>
+
+	<main class="recipe-page">
+
+		<p class="recipe-kicker">Samparadise</p>
+		<h1 class="recipe-title">Recipes</h1>
+		<p class="recipe-summary">Things I cook and like enough to keep.</p>
+
+		<input class="recipe-search" type="search" placeholder="Search recipes" aria-label="Search recipes">
+
+		<!-- One <section class="recipe-group"> per course, in this order: Mains, Sides, Breakfast,
+		     Snacks, Desserts, Drinks. Inside, one <li> per recipe, alphabetical. Only include
+		     groups that have recipes. data-search holds extra words to match (tags, key ingredients). -->
+
+		<section class="recipe-group">
+			<h2>Mains</h2>
+			<ul class="recipe-list">
+				<li data-search="pasta cheese cheddar cast iron kid favorite weeknight">
+					<a href="/recipes/skillet-mac-and-cheese/">
+						<span class="recipe-list-title">Skillet Mac and Cheese</span>
+						<span class="recipe-list-meta">30 min · Cast iron · Kid favorite</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<p class="recipe-empty" hidden>No recipes match.</p>
+
+	</main>
+
+	<script>
+	(function () {
+		var box = document.querySelector(".recipe-search");
+		var empty = document.querySelector(".recipe-empty");
+		box.addEventListener("input", function () {
+			var q = box.value.trim().toLowerCase();
+			var any = false;
+			document.querySelectorAll(".recipe-group").forEach(function (g) {
+				var shown = 0;
+				g.querySelectorAll("li").forEach(function (li) {
+					var hit = !q || (li.textContent + " " + (li.dataset.search || "")).toLowerCase().indexOf(q) !== -1;
+					li.hidden = !hit;
+					if (hit) shown++;
+				});
+				g.hidden = shown === 0;
+				if (shown) any = true;
+			});
+			empty.hidden = any;
+		});
+	})();
+	</script>
+</body>
+</html>
