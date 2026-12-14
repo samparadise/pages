@@ -1234,11 +1234,16 @@ img {
 	margin: 32px 0;
 }
 
+/* Overrides the site-wide img rule (33vw / 33vh cap, dimming filter) */
 .blog-figure img {
 	display: block;
-	width: 100%;
+	width: auto;
 	height: auto;
+	max-width: 100%;
+	max-height: 80vh;
+	margin: 0 auto;
 	border-radius: 8px;
+	filter: none;
 }
 
 .blog-figure figcaption {
