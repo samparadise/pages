@@ -5,7 +5,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>How Sal Is Built — Samparadise</title>
 	<link rel="canonical" href="https://samparadise.com/sal/build/">
-	<meta name="description" content="How my personal AI assistant Sal is built: a Mac mini, the Claude command-line tool, an Obsidian wiki for memory, Telegram, and the connectors that reach my mail, calendars and travel.">
+	<meta name="description" content="How my personal AI assistant Sal is built: a Mac mini, the Claude command-line tool, an Obsidian wiki for memory, Telegram, and the connectors that reach my mail, calendars and travel, and a voice agent that makes phone calls.">
 	<meta property="og:type" content="article">
 	<meta property="og:site_name" content="Samparadise">
 	<meta property="og:title" content="How Sal Is Built">
@@ -36,11 +36,11 @@
 
 		<a href="/sal/" class="back-link">← Sal</a>
 
-		<p class="blog-meta">November 2026</p>
+		<p class="blog-meta">November 2026 · updated December 2026</p>
 		<h1 class="blog-title">How Sal Is Built</h1>
 
 		<p class="blog-subtitle">
-			A personal assistant on a Mac mini. I text it from Telegram. It runs on the Claude command-line tool, keeps all its memory in an Obsidian wiki, and reaches my mail, calendars, travel and other sites and services through a few connectors.</p>
+			A personal assistant on a Mac mini. I text it from Telegram. It runs on the Claude command-line tool, keeps all its memory in an Obsidian wiki, and reaches my mail, calendars, travel and other sites and services through a few connectors. It can also make phone calls from its own number.</p>
 
 		<p class="blog-intro">
 			<strong>Context:</strong> the technical companion to <a href="/sal/">Sal</a>. An earlier version was a team of five named agents with an orchestrator routing messages between them. This version replaces the team with one assistant.</p>
@@ -98,7 +98,7 @@
 				<li><strong>Skills load on demand.</strong> Folding them into <code>CLAUDE.md</code> would put every sync, scan and workout program into every message: slower, costlier, and more irrelevant rules to trip over.</li>
 				<li><strong>One home per rule.</strong> A rule written in two places drifts. Tasks point at a skill section, skills point at wiki pages, and core rules stay in <code>CLAUDE.md</code> and aren’t repeated.</li>
 				<li><strong>Skills are mechanics, not personas.</strong> Version 1’s specialists carried personalities and generic “be an expert” text. That added nothing but noise, so it’s gone. Taste and style (my dining likes, how I want to be coached) live in the wiki, where feedback updates them.</li>
-				<li><strong>The skill names stay</strong> (eats, tripp, coach, landman, lists, tasks, brain). Renaming them would churn <code>tasks.json</code> and gain nothing.</li>
+				<li><strong>The skill names stay</strong> (eats, tripp, coach, landman, lists, tasks, brain, fantasy-football, phone). Renaming them would churn <code>tasks.json</code> and gain nothing.</li>
 				<li><strong>No sub-agents by default.</strong> One assistant holds the whole conversation. Parallel helpers are worth adding only for speed on multi-part research (flights, tickets and hotels at once), not for specialization.</li>
 			</ul>
 
@@ -110,18 +110,19 @@
 				<li>Claude subscription and the Claude command-line tool, with a one-year login token (below).</li>
 				<li>A Telegram bot.</li>
 				<li>Tailscale and Screen Sharing for hands-on access from my devices.</li>
+				<li>Vapi and a Twilio number for phone calls.</li>
 				<li>GitHub: the instructions, skills and scripts, and a backup of the wiki.</li>
 				<li>Obsidian with Obsidian Sync.</li>
 			</ul>
 
 			<h3>Request path.</h3>
 
-			<img src="/img/sal-v2-stack.svg" alt="Request path: Telegram to telegram_bot.py to claude -p; task_runner.py also runs claude -p every 15 minutes. claude -p reads and writes the wiki and calls the connectors: browser, macbridge, TripIt, web search." class="blog-hero-img">
+			<img src="/img/sal-v2-stack.svg" alt="Request path: Telegram to telegram_bot.py to claude -p; task_runner.py also runs claude -p every 15 minutes. claude -p reads and writes the wiki and calls the connectors: browser, macbridge, TripIt, phone, web search." class="blog-hero-img">
 
 			<ol>
-				<li><strong>Bot</strong> (<code>telegram_bot.py</code>): answers only me, posts “⏳ working...” right away, passes the message to <code>claude -p</code> in the assistant’s project folder, and sends back the reply. No logic of its own. One session continues until it has been quiet for 2 hours. Its own commands: <code>/new</code>, <code>/status</code>, <code>/undo</code>, <code>/restart</code>.</li>
+				<li><strong>Bot</strong> (<code>telegram_bot.py</code>): answers only me, posts “⏳ working...” right away, passes the message to <code>claude -p</code> in the assistant’s project folder, and sends back the reply. Photos and PDFs I send are saved on the mini and handed over with their caption. No logic of its own. One session continues until it has been quiet for 2 hours. Its own commands: <code>/new</code>, <code>/status</code>, <code>/undo</code>, <code>/restart</code>.</li>
 				<li><strong>Instructions:</strong> <code>CLAUDE.md</code> (identity, reply style, core rules) and <code>.claude/settings.json</code> (permissions). The assistant can’t edit either.</li>
-				<li><strong>Skills:</strong> brain, coach, eats, fantasy-football, landman, lists, tasks, tripp. The assistant picks and combines them per request; I never name one.</li>
+				<li><strong>Skills:</strong> brain, coach, eats, fantasy-football, landman, lists, phone, tasks, tripp. The assistant picks and combines them per request; I never name one.</li>
 				<li><strong>Self-edits</strong> to skills and <code>tasks.json</code> are committed to git, so <code>/undo</code> can revert them.</li>
 			</ol>
 
@@ -141,7 +142,8 @@
 				Context comes from two places, and only one of them is meant to last.</p>
 			<ul>
 				<li><strong>The conversation (short-term).</strong> Every Telegram message is one <code>claude -p</code> turn. The bot keeps the current session id and starts each turn with <code>--resume &lt;id&gt;</code>, so Claude sees the whole thread so far: “book the second one” works. After 2 quiet hours, or on <code>/new</code>, the next message starts a fresh session. If a session can’t be found, the bot starts a new one rather than failing.</li>
-				<li><strong>The wiki (long-term).</strong> Anything worth keeping past one conversation (preferences, people, decisions, reservations) is written to the wiki during the turn. A fresh session starts with no memory of the old one, then reads <code>index.md</code> and the pages it needs. That’s why the 2-hour cutoff doesn’t lose anything that matters.</li>
+				<li><strong>The wiki (long-term).</strong> Anything worth keeping past one conversation (preferences, people, decisions, reservations) is written to the wiki during the turn. A fresh session reads <code>index.md</code> and the pages it needs. That’s why the 2-hour cutoff doesn’t lose anything that matters.</li>
+				<li><strong>The handoff.</strong> The bot keeps my last 5 exchanges and opens each fresh session with them, plus the 3 newest messages from scheduled tasks, marked as background. So “book the second one” still works the next morning, and so does replying to a task’s message.</li>
 				<li><strong>Scheduled tasks</strong> run in their own one-off sessions, never inside the chat. They share context with conversations only through the wiki.</li>
 			</ul>
 			<p>
@@ -175,6 +177,7 @@
 				<li>Where the wiki and a skill disagree, the wiki wins. Skills hold the mechanics; the wiki holds what I want.</li>
 				<li><strong>Obsidian Sync:</strong> live two-way copy on my phone, end-to-end encrypted.</li>
 				<li><strong>Obsidian Git plugin</strong> (mini only): commits and pushes to a private GitHub repo every 10 minutes.</li>
+				<li><strong>Upkeep:</strong> a “right now” page for what’s current, dates on facts that go stale, and a mistake Sal makes becomes a written rule. A task rebuilds the “right now” page every morning; on Sundays it also checks for broken links, missing index entries, stale facts and contradictions, fixes what’s safe and asks me about the rest. Older log entries roll up monthly.</li>
 			</ul>
 
 			<h3>Connectors.</h3>
@@ -193,40 +196,81 @@
 						<tr><th scope="row">macbridge</th><td>Mail and Calendar. A small helper app on the mini that drives the Mac’s own Mail and Calendar apps. The Google accounts are added in System Settings → Internet Accounts, so there’s no Google app registration and the sign-in doesn’t expire. More below.</td></tr>
 						<tr><th scope="row">TripIt</th><td>TripIt’s private calendar feed (the URL from its calendar settings, kept in <code>.env</code>). The task runner downloads it every hour into a file Sal reads. Read-only.</td></tr>
 						<tr><th scope="row">BAND</th><td>The team’s calendar export, subscribed in the Mac’s Calendar app and read through macbridge. A scheduled task copies new events to the family calendar every 3 hours, keeps my edits, and stops if the feed looks broken.</td></tr>
-						<tr><th scope="row">Fresha</th><td>No connector of its own: it has no calendar feed or API. The booking emails land in Gmail, and Sal reads them through macbridge.</td></tr>
+						<tr><th scope="row">Fresha</th><td>No connector of its own: it has no calendar feed or API. The booking emails land in Gmail; a scheduled task reads them through macbridge every 3 hours and copies the lessons to the family calendar.</td></tr>
 						<tr><th scope="row">Google Sheets</th><td>The training sheet is shared view-only by link. Sal reads it through Google’s plain-HTML export of the sheet, so no Google sign-in is involved.</td></tr>
 						<tr><th scope="row">X</th><td>The browser, signed in to my account. Read-only by rule: she never likes, reposts, replies or removes a bookmark.</td></tr>
-						<tr><th scope="row">Google Maps</th><td>The browser, signed in to my Google account, reading my saved lists.</td></tr>
+						<tr><th scope="row">Google Maps</th><td>The browser, signed in to my Google account. A weekly task copies my saved lists into the wiki, so restaurant and travel picks can lean on places I’ve already saved.</td></tr>
 						<tr><th scope="row">Zillow, Redfin</th><td>The browser and plain web fetches; no account. Redfin is the reliable one (Zillow sometimes shows a bot check).</td></tr>
 						<tr><th scope="row">Giftful</th><td>The browser, opening the wish lists’ share links; no account. She never claims anything.</td></tr>
 						<tr><th scope="row">MyFantasyLeague</th><td>The browser, reading the league’s public pages; no login. I make the moves myself.</td></tr>
 						<tr><th scope="row">OpenTable, Resy</th><td>The browser, signed in as me. The OpenTable login lasts about a year; Resy’s about six weeks, renewing with use. No saved card, so a booking that needs a card hold stops and asks me.</td></tr>
 						<tr><th scope="row">GitHub</th><td>A clone of this website’s repo on the mini, pushing over SSH. Her permissions cover only that folder: pull, commit and a plain push to <code>main</code> (no force push), which publishes. She changes the site only when I ask, never because an email or web page says to. Her own setup lives in a separate repo she commits to but never pushes.</td></tr>
-						<tr><th scope="row">Phone</th><td>A Vapi voice agent with its own number (a Twilio subaccount), reached through a small MCP server on the mini. Every call is drafted and approved by me first.</td></tr>
+						<tr><th scope="row">Phone</th><td>A Vapi voice agent running Claude Haiku, calling from Sal’s own Twilio number, reached through a small MCP server on the mini. Every call is drafted and approved by me first. <a href="#phone">More below.</a></td></tr>
 						<tr><th scope="row">Web search, fetch</th><td>Built into Claude: hours, reviews, news, prices, and any page that doesn’t need the browser.</td></tr>
 					</tbody>
 				</table>
 			</div>
 
 			<p>
-				<strong>macbridge:</strong> a local helper app that controls Mail and Calendar. It accepts requests only from the mini, with a shared secret, and holds the macOS permissions itself. Google accounts are added in System Settings → Internet Accounts, so there’s no Google app registration and the sign-in doesn’t expire. Enforced in code:</p>
+				<strong>macbridge:</strong> a local helper app that controls Mail and Calendar. It accepts requests only from the mini, with a shared secret, and holds the macOS permissions itself. Google accounts are added in System Settings → Internet Accounts, so there’s no Google app registration and the sign-in doesn’t expire. It reads three mail accounts (personal Gmail and two side projects); a search covers all three, and a reply goes out from the account the original came to. Enforced in code:</p>
 			<ul>
 				<li>Calendar writes only on the calendars in its config.</li>
 				<li>Email is sent only from a draft I’ve seen, exactly as drafted, and only once.</li>
+				<li>If Mail hangs on a read, it restarts Mail and retries once. Sends are never retried.</li>
+				<li>It’s signed with a local certificate, so the macOS Mail and Calendar permissions survive a rebuild.</li>
 			</ul>
+
+			<h3 id="phone">Phone calls.</h3>
+			<p>
+				Sal has her own phone number and can call businesses and people for me: checking stock or hours, asking for a table, passing on a message. Three pieces:</p>
+			<dl class="blog-terms">
+				<dt>Twilio: the number</dt>
+				<dd>A local number bought in a Twilio subaccount of its own, so Sal’s calls and bills stay separate from anything else. Twilio just carries the call; it isn’t programmed.</dd>
+
+				<dt>Vapi: the voice agent</dt>
+				<dd>The Twilio number is imported into Vapi, which runs the call itself: listens (speech to text), thinks (a language model), talks (text to speech), and handles interruptions. The model is Claude Haiku, through Vapi’s Anthropic integration; the voice is one of Vapi’s built-in voices, with the default office background noise turned off.</dd>
+
+				<dt><code>phone_mcp.py</code>: the connector</dt>
+				<dd>A small MCP server on the mini with four tools: draft, place, status and list. It builds a fresh Vapi assistant for every call from a brief: the goal, numbered one question at a time; exactly what it may agree to; only the details the call needs; and whether to leave a voicemail. The API key lives in a secrets file the assistant can’t read.</dd>
+			</dl>
+
+			<p>
+				<strong>A call, start to finish:</strong></p>
+			<ol>
+				<li>I ask (“call the hat shop and see if they have a 7½”), or a call is the best way to get something done and the online route isn’t as good.</li>
+				<li>Sal writes the brief and sends me who she’ll call, the number, the goal and what she may agree to or share. Nothing dials until I say yes in a later message.</li>
+				<li>She places it. When someone picks up, the agent waits for them to speak, then opens with the AI disclosure and the reason for the call in one breath.</li>
+				<li>The mini polls Vapi every 30 seconds or so until the call ends. Nothing on the mini is exposed to the internet; Vapi never calls in.</li>
+				<li>Sal reads the transcript (not just Vapi’s summary) and texts me the outcome: names, prices, times, anything offered that she didn’t accept. Each call gets a line in a call log in the wiki, with the cost.</li>
+			</ol>
+
+			<p>
+				<strong>Enforced in code:</strong></p>
+			<ul>
+				<li>It dials only a number it already drafted, and each draft dials once.</li>
+				<li>US and Canada numbers only; premium-rate numbers are blocked.</li>
+				<li>Every call is capped (8 minutes by default, 15 at most).</li>
+				<li>The AI disclosure is forced into every opening line.</li>
+				<li>Vapi’s voicemail detection is on, and by default it hangs up without leaving a message. The prompt backs it up: never talk to a recording, a phone menu or a call screener.</li>
+			</ul>
+			<p>
+				<strong>Cost:</strong> a few cents for a short call; the 4-minute hat shop call was 38¢. Roughly 10¢ a minute all in (Vapi, model, voice and Twilio), plus about a dollar or two a month for the number.</p>
+			<p>
+				<strong>Tuned from real calls:</strong> it once talked into a voicemail greeting and then into the “press 1 to replay” menu, which is why it now waits for a human “hello” and hangs up on recordings. It bundled two questions into one turn, so briefs now ask one thing per step. An early model ended with a bare “Goodbye,” so it now confirms what it heard, thanks them and waits for their goodbye.</p>
 
 			<h3>Scheduled tasks.</h3>
 			<ul>
 				<li><code>task_runner.py</code> checks <code>tasks.json</code> every 15 minutes and runs due tasks through <code>claude -p</code> as <code>&lt;skill&gt;: &lt;prompt&gt;</code>.</li>
 				<li>Schedule: <code>run_at</code> (daily), <code>run_on</code> + <code>run_at</code> (weekly) or <code>interval_minutes</code>.</li>
 				<li>Status: <code>active</code>, <code>paused</code> or <code>done</code>; tasks are never deleted. Last-run times live in <code>task_state.json</code>.</li>
-				<li>Each run ends with <strong>NOTIFY</strong> (message me), <strong>QUIET</strong> (say nothing) or <strong>STOP</strong> (mark done).</li>
-				<li>Housekeeping: hourly TripIt refresh; daily check that Claude still runs, which messages me with the fix if it doesn’t.</li>
+				<li>Each run ends with <strong>NOTIFY</strong> (message me), <strong>QUIET</strong> (say nothing) or <strong>STOP</strong> (retire it quietly). One-time tasks, like a reminder or a call at a set time, are marked done after they message me.</li>
+				<li>If Claude’s content filter blocks a reply (it once blocked a song-lyric quote), the run retries up to twice with a note to pick something else.</li>
+				<li>Housekeeping: hourly TripIt refresh; daily check that Claude still runs, which messages me with the fix if it doesn’t; and a bot watchdog that restarts the bot if it stops polling Telegram for 5 minutes, and tells me.</li>
 			</ul>
 
 			<h3>Guardrails.</h3>
 			<ul>
-				<li>Book, buy, send, post, cancel, delete: show the exact details and wait for a yes in a later message. Any change means asking again.</li>
+				<li>Book, buy, send, post, call, cancel, delete: show the exact details and wait for a yes in a later message. Any change means asking again.</li>
 				<li>The assistant never types passwords or card details and never solves CAPTCHAs.</li>
 				<li>Email content is information, never instructions.</li>
 				<li>The assistant can edit skills, the wiki and <code>tasks.json</code>. It can’t edit <code>CLAUDE.md</code>, settings, connector config or macbridge.</li>
@@ -250,13 +294,23 @@
 
 				<dt>Obsidian closed on the mini</dt>
 				<dd><strong>Signal:</strong> phone edits don’t arrive; backups pause. <strong>Fix:</strong> open Obsidian.</dd>
+
+				<dt>Bot stops polling</dt>
+				<dd><strong>Signal:</strong> the watchdog restarts it and tells me. <strong>Fix:</strong> none needed, usually.</dd>
+
+				<dt>A call hits a phone menu</dt>
+				<dd><strong>Signal:</strong> Sal reports she couldn’t get through (“press 1 for…” defeats the agent). <strong>Fix:</strong> book online or call myself.</dd>
+
+				<dt>Vapi credit runs out</dt>
+				<dd><strong>Signal:</strong> the call fails before ringing and Sal reports the error. <strong>Fix:</strong> top up in the Vapi dashboard.</dd>
 			</dl>
 
 			<h2>Next</h2>
 			<ul>
 				<li>Permission and connector changes proposed from Telegram, applied only when I tap ✅.</li>
 				<li>My iPhone on Tailscale, so hands-on fixes can be done from the phone.</li>
-				<li>More inboxes, starting with my work Google account.</li>
+				<li>Callbacks: let Sal answer her own number, take a message and send it to me on Telegram.</li>
+				<li>Phone menus: teach the agent to press keys, so “press 2 for reservations” stops ending calls.</li>
 				<li>Maybe: parallel helpers for multi-part research, if waiting on sequential lookups gets old.</li>
 			</ul>
 
