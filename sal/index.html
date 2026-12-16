@@ -133,11 +133,25 @@
 				I text her on Telegram, from my phone or laptop, like texting a friend. A small program on the Mac mini passes each message to Claude and sends the reply back. It only answers me.</p>
 
 			<ul>
-				<li><strong>Messages</strong> work like a conversation. “Book the second one” or “actually make it 8pm” just works, because she keeps the thread going until I’ve been quiet for two hours. Then she starts fresh, and the wiki carries anything that matters.</li>
+				<li><strong>Messages</strong> work like a conversation. “Book the second one” or “actually make it 8pm” just works, because she keeps track of the thread (more on that below).</li>
 				<li><strong>Photos:</strong> I sent her the avatar at the top of this page and asked her to keep it for blog posts. She put it on my website.</li>
 				<li><strong>Links:</strong> I pasted a theater’s page for a February show I'm interested in, and she updated the calendar entry with the door time, the show time and the bag policy.</li>
 				<li><strong>A few commands</strong> for when I need them: <code>/new</code> starts a fresh conversation, <code>/status</code> shows what’s running, and <code>/undo</code> reverses the last change she made to her own setup.</li>
 			</ul>
+
+			<h2>How Sal Keeps the Thread</h2>
+
+			<p>
+				This is the part that feels like magic. I never have to re-explain what we were talking about, even the next day. Three layers make that work.</p>
+
+			<ul>
+				<li><strong>The live conversation.</strong> While we’re going back and forth, every message continues the same Claude session, so she sees the whole thread: what she suggested, what I said, what she looked up. The session stays open until I’ve been quiet for two hours.</li>
+				<li><strong>The handoff.</strong> After that, my next message starts a fresh session, which would normally mean a blank slate. Instead, the bot keeps a rolling log of our last five exchanges and puts it at the top of the new session, along with the latest messages her scheduled jobs sent me, marked as background so she doesn’t answer them again. So if she asked at night “want me to call those two shops?”, I can say “yeah, call them” the next morning. Or I can reply to her birthday reminder hours after it arrived. Either way she knows exactly what I mean.</li>
+				<li><strong>The wiki.</strong> Anything worth keeping longer (a preference, a person, a booking) gets written down during the conversation, and every new session reads the pages it needs.</li>
+			</ul>
+
+			<p>
+				Starting fresh keeps her quick and focused, because she isn’t dragging days of old conversation around. The handoff means it never feels like starting over.</p>
 
 			<h2>What She Looks After</h2>
 
