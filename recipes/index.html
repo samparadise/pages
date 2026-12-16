@@ -19,7 +19,7 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="/styles.css?v=7">
-	<link rel="stylesheet" href="/recipes/recipe.css?v=4">
+	<link rel="stylesheet" href="/recipes/recipe.css?v=5">
 </head>
 <body>
 
@@ -45,7 +45,8 @@
 
 		<!-- One <section class="recipe-group"> per course, in this order: Mains, Soups & Stews, Salads, Sides,
 		     Sauces & Basics, Breakfast, Appetizers & Snacks, Desserts, Drinks. Inside, one <li> per recipe, alphabetical. Only include
-		     groups that have recipes. data-search holds extra words to match (tags, key ingredients).
+		     groups that have recipes. The script below also sorts each group by title and makes the h2s
+		     collapsible toggles (all collapsed on load, opened by a search). data-search holds extra words to match (tags, key ingredients).
 		     Recipes Sam hasn't made yet get data-status="try" on the <li> and a
 		     <span class="recipe-flag">Want to try</span> after the title; remove both once he's made it. -->
 
@@ -342,6 +343,39 @@
 		var chips = document.querySelectorAll(".recipe-filter button");
 		var items = document.querySelectorAll(".recipe-list li");
 		var filter = "all";
+		var groups = document.querySelectorAll(".recipe-group");
+
+		// Keep each group in alphabetical order by title, whatever order the HTML is in
+		groups.forEach(function (g) {
+			var ul = g.querySelector(".recipe-list");
+			var lis = Array.prototype.slice.call(ul.children);
+			function title(li) { return li.querySelector(".recipe-list-title").firstChild.textContent.trim(); }
+			lis.sort(function (a, b) {
+				return title(a).localeCompare(title(b), "en", { numeric: true, sensitivity: "base" });
+			});
+			lis.forEach(function (li) { ul.appendChild(li); });
+		});
+
+		// Collapsible groups: the heading becomes a toggle; everything starts collapsed
+		groups.forEach(function (g, i) {
+			var h2 = g.querySelector("h2");
+			var ul = g.querySelector(".recipe-list");
+			ul.id = ul.id || "recipe-group-" + i;
+			var btn = document.createElement("button");
+			btn.type = "button";
+			btn.className = "recipe-group-toggle";
+			btn.setAttribute("aria-controls", ul.id);
+			btn.innerHTML = '<span class="group-name"></span><span class="group-count"></span><span class="chevron" aria-hidden="true">&#9656;</span>';
+			btn.querySelector(".group-name").textContent = h2.textContent;
+			h2.textContent = "";
+			h2.appendChild(btn);
+			g.classList.add("is-collapsible");
+			g.dataset.open = "false";
+			btn.addEventListener("click", function () {
+				g.dataset.open = g.dataset.open === "true" ? "false" : "true";
+				apply();
+			});
+		});
 
 		// Count for each chip: all, tried, try (want to try)
 		var counts = { all: items.length, tried: 0, "try": 0 };
@@ -365,6 +399,12 @@
 				});
 				g.hidden = shown === 0;
 				if (shown) any = true;
+				// While searching, open every group with a match; otherwise use the group's own state
+				var open = !!q || g.dataset.open === "true";
+				g.querySelector(".recipe-list").hidden = !open;
+				var btn = g.querySelector(".recipe-group-toggle");
+				btn.setAttribute("aria-expanded", open ? "true" : "false");
+				btn.querySelector(".group-count").textContent = shown;
 			});
 			empty.hidden = any;
 		}
@@ -378,6 +418,8 @@
 				apply();
 			});
 		});
+
+		apply();
 
 		// Open straight to a filter with /recipes/#try or /recipes/#tried
 		var start = location.hash.replace("#", "");

@@ -353,6 +353,55 @@ html, body {
 	margin: 0 0 8px;
 }
 
+/* Collapsible course groups on the index: the h2 holds a toggle button (added by the index script).
+   Groups start collapsed; typing a search opens every group with a match. */
+.recipe-group.is-collapsible {
+	margin-bottom: 0;
+	border-bottom: 1px solid #262626;
+}
+
+.recipe-group.is-collapsible h2 {
+	margin: 0;
+}
+
+.recipe-group-toggle {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	gap: 10px;
+	padding: 14px 0;
+	background: none;
+	border: 0;
+	font: inherit;
+	color: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+.recipe-group-toggle .group-count {
+	font-size: 0.85rem;
+	font-weight: 400;
+	color: #9e9e9e;
+}
+
+.recipe-group-toggle .chevron {
+	margin-left: auto;
+	color: #9e9e9e;
+	transition: transform 0.15s ease;
+}
+
+.recipe-group-toggle[aria-expanded="true"] .chevron {
+	transform: rotate(90deg);
+}
+
+.recipe-group.is-collapsible .recipe-list {
+	margin-bottom: 16px;
+}
+
+.recipe-group.is-collapsible .recipe-list[hidden] {
+	display: none;
+}
+
 .recipe-list {
 	list-style: none;
 	padding: 0;
