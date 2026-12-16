@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Recipes — Samparadise</title>
+	<link rel="canonical" href="https://samparadise.com/recipes/">
+	<meta name="robots" content="noindex">
+	<meta name="description" content="Sam's recipe collection.">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Samparadise">
+	<meta property="og:title" content="Recipes">
+	<meta property="og:description" content="Sam's recipe collection.">
+	<meta property="og:url" content="https://samparadise.com/recipes/">
+	<meta name="twitter:card" content="summary">
+	<link rel="icon" type="image/png" href="/img/sam-ico.png">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css?v=7">
+	<link rel="stylesheet" href="/recipes/recipe.css?v=4">
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+		<div class="container">
+			<a class="navbar-brand" href="/">Samparadise</a>
+		</div>
+	</nav>
+
+	<main class="recipe-page">
+
+		<p class="recipe-kicker">Samparadise</p>
+		<h1 class="recipe-title">Recipes</h1>
+		<p class="recipe-summary">Things I cook and like enough to keep.</p>
+
+		<input class="recipe-search" type="search" placeholder="Search recipes" aria-label="Search recipes">
+
+		<div class="recipe-filter" role="group" aria-label="Filter recipes">
+			<button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+			<button type="button" data-filter="tried" aria-pressed="false">Tried <span class="count"></span></button>
+			<button type="button" data-filter="try" aria-pressed="false">Want to try <span class="count"></span></button>
+		</div>
+
+		<!-- One <section class="recipe-group"> per course, in this order: Mains, Soups & Stews, Salads, Sides,
+		     Sauces & Basics, Breakfast, Appetizers & Snacks, Desserts, Drinks. Inside, one <li> per recipe, alphabetical. Only include
+		     groups that have recipes. data-search holds extra words to match (tags, key ingredients).
+		     Recipes Sam hasn't made yet get data-status="try" on the <li> and a
+		     <span class="recipe-flag">Want to try</span> after the title; remove both once he's made it. -->
+
+		<section class="recipe-group">
+			<h2>Mains</h2>
+			<ul class="recipe-list">
+				<li data-search="pizza dough no yeast quick kid favorite baking powder">
+					<a href="/recipes/15-minute-pizza-dough/">
+						<span class="recipe-list-title">15-Minute Pizza Dough (No Yeast)</span>
+						<span class="recipe-list-meta">30 min · No yeast · Kid favorite</span>
+					</a>
+				</li>
+				<li data-search="cauliflower parm parmesan vegetarian casserole entertaining mozzarella tomato">
+					<a href="/recipes/cauliflower-parmesan/">
+						<span class="recipe-list-title">Cauliflower Parmesan</span>
+						<span class="recipe-list-meta">1 hr 45 min · Vegetarian · Entertaining</span>
+					</a>
+				</li>
+				<li data-search="chicken thighs hot honey cast iron spicy weeknight cholula">
+					<a href="/recipes/crispy-hot-honey-chicken-thighs/">
+						<span class="recipe-list-title">Crispy Hot Honey Chicken Thighs</span>
+						<span class="recipe-list-meta">30 min · Cast iron · Spicy</span>
+					</a>
+				</li>
+				<li data-search="fish en papillote cod parchment slow-carb slow carb mediterranean weeknight entertaining">
+					<a href="/recipes/fish-en-papillote/">
+						<span class="recipe-list-title">Fish en Papillote (Mediterranean Style)</span>
+						<span class="recipe-list-meta">30 min · Slow-carb · Weeknight</span>
+					</a>
+				</li>
+				<li data-search="jerk chicken grill grilled habanero spicy party caribbean make ahead">
+					<a href="/recipes/grilled-jerk-chicken/">
+						<span class="recipe-list-title">Grilled Jerk Chicken</span>
+						<span class="recipe-list-meta">Serves 24 · Grill · Marinate a day</span>
+					</a>
+				</li>
+				<li data-search="stir fry keto low carb slow-carb slow carb chicken pork wok asian broccoli soy ginger">
+					<a href="/recipes/keto-chicken-pork-stir-fry/">
+						<span class="recipe-list-title">Keto Chicken or Pork Stir Fry</span>
+						<span class="recipe-list-meta">15 min + marinating · Slow-carb · Wok</span>
+					</a>
+				</li>
+				<li data-search="tuna broccoli casserole low carb keto slow-carb slow carb cauliflower cheddar">
+					<a href="/recipes/low-carb-tuna-broccoli-casserole/">
+						<span class="recipe-list-title">Low-Carb Tuna Broccoli Casserole</span>
+						<span class="recipe-list-meta">1 hr · Slow-carb · Casserole</span>
+					</a>
+				</li>
+				<li data-search="marcel shell shells pasta sausage broccolini ricotta lemon kid favorite weeknight">
+					<a href="/recipes/marcel-the-shell-pasta/">
+						<span class="recipe-list-title">Marcel the Shell Pasta with Sausage and Broccolini</span>
+						<span class="recipe-list-meta">35 min · Kid favorite · Pasta</span>
+					</a>
+				</li>
+				<li data-status="try" data-search="marry me risotto sun-dried tomato sundried cream parmesan date night want to try rice">
+					<a href="/recipes/marry-me-risotto/">
+						<span class="recipe-list-title">Marry Me Risotto <span class="recipe-flag">Want to try</span></span>
+						<span class="recipe-list-meta">1 hr · Date night · Serves 4</span>
+					</a>
+				</li>
+				<li data-search="shrimp and grits charleston lowcountry andouille bacon southern seafood entertaining">
+					<a href="/recipes/charleston-shrimp-and-grits/">
+						<span class="recipe-list-title">Old Charleston-Style Shrimp and Grits</span>
+						<span class="recipe-list-meta">1 hr 15 min · Serves 8 · Southern</span>
+					</a>
+				</li>
+				<li data-search="one pan lemon basil chicken skillet weeknight pan sauce">
+					<a href="/recipes/one-pan-lemon-basil-chicken/">
+						<span class="recipe-list-title">One-Pan Lemon Basil Chicken</span>
+						<span class="recipe-list-meta">30 min · One pan · Weeknight</span>
+					</a>
+				</li>
+				<li data-search="one pot mushroom pesto pasta linguine mascarpone vegetarian weeknight creamy">
+					<a href="/recipes/one-pot-mushroom-pesto-pasta/">
+						<span class="recipe-list-title">One-Pot Creamy Mushroom Pesto Pasta</span>
+						<span class="recipe-list-meta">25 min · One pot · Vegetarian</span>
+					</a>
+				</li>
+				<li data-search="paleo shepherds shepherd's pie cottage beef bison cauliflower mash low carb casserole">
+					<a href="/recipes/paleo-shepherds-pie/">
+						<span class="recipe-list-title">Paleo Shepherd's Pie</span>
+						<span class="recipe-list-meta">1 hr · Paleo · Cauliflower mash</span>
+					</a>
+				</li>
+				<li data-search="panko pork chops baked sheet pan weeknight kid friendly">
+					<a href="/recipes/panko-pork-chops/">
+						<span class="recipe-list-title">Panko Pork Chops</span>
+						<span class="recipe-list-meta">40 min · Sheet pan · Weeknight</span>
+					</a>
+				</li>
+				<li data-search="pineapple fried rice shrimp wok asian thai entertaining not spicy">
+					<a href="/recipes/pineapple-fried-rice/">
+						<span class="recipe-list-title">Pineapple Fried Rice</span>
+						<span class="recipe-list-meta">25 min · Wok · Not spicy</span>
+					</a>
+				</li>
+				<li data-search="scallion oil poached fish cod halibut white fish slow-carb slow carb quick breakfast">
+					<a href="/recipes/scallion-oil-poached-fish/">
+						<span class="recipe-list-title">Scallion Oil Poached Fish</span>
+						<span class="recipe-list-meta">25 min · Slow-carb · One pan</span>
+					</a>
+				</li>
+				<li data-search="pasta cheese cheddar cast iron kid favorite weeknight">
+					<a href="/recipes/skillet-mac-and-cheese/">
+						<span class="recipe-list-title">Skillet Mac and Cheese</span>
+						<span class="recipe-list-meta">30 min · Cast iron · Kid favorite</span>
+					</a>
+				</li>
+				<li data-status="try" data-search="cheese enchiladas chili gravy tex-mex tex mex vegetarian kid friendly want to try">
+					<a href="/recipes/cheese-enchiladas-chili-gravy/">
+						<span class="recipe-list-title">Tex-Mex Cheese Enchiladas with Chili Gravy <span class="recipe-flag">Want to try</span></span>
+						<span class="recipe-list-meta">50 min · Tex-Mex · Serves 4</span>
+					</a>
+				</li>
+				<li data-search="thai green curry chicken coconut milk basil lime asian entertaining wok spicy">
+					<a href="/recipes/thai-green-chicken-curry/">
+						<span class="recipe-list-title">Thai Green Chicken Curry</span>
+						<span class="recipe-list-meta">55 min · Serves 6 · Entertaining</span>
+					</a>
+				</li>
+				<li data-search="wild mushroom risotto arborio porcini chanterelle shiitake entertaining date night rice">
+					<a href="/recipes/wild-mushroom-risotto/">
+						<span class="recipe-list-title">Wild Mushroom Risotto</span>
+						<span class="recipe-list-meta">1 hr 15 min · Serves 6 · Entertaining</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Soups &amp; Stews</h2>
+			<ul class="recipe-list">
+				<li data-search="green pea soup peas zucchini avocado blender vitamix vegan no stove">
+					<a href="/recipes/green-pea-soup/">
+						<span class="recipe-list-title">Green Pea Soup</span>
+						<span class="recipe-list-meta">15 min · Blender · Vegan</span>
+					</a>
+				</li>
+				<li data-search="chicken and dumplings dumpling stew soup comfort food southern">
+					<a href="/recipes/chicken-and-dumplings/">
+						<span class="recipe-list-title">Old-Fashioned Chicken and Dumplings</span>
+						<span class="recipe-list-meta">1 hr 20 min · Comfort food · Stew</span>
+					</a>
+				</li>
+				<li data-search="texas chili bison turkey beer coffee cocoa beans dutch oven game day make ahead">
+					<a href="/recipes/texas-chili/">
+						<span class="recipe-list-title">Texas Chili</span>
+						<span class="recipe-list-meta">3 hr · Bison · Freezes well</span>
+					</a>
+				</li>
+				<li data-search="tom yum gai soup thai hot and sour chicken lemongrass galangal lime spicy asian">
+					<a href="/recipes/tom-yum-gai/">
+						<span class="recipe-list-title">Tom Yum Gai</span>
+						<span class="recipe-list-meta">45 min · Thai · Spicy</span>
+					</a>
+				</li>
+				<li data-search="turkey soup noodle egg noodles thanksgiving leftovers leeks carrots peas">
+					<a href="/recipes/turkey-noodle-soup/">
+						<span class="recipe-list-title">Turkey Soup with Egg Noodles and Vegetables</span>
+						<span class="recipe-list-meta">45 min · Thanksgiving leftovers · Serves 8</span>
+					</a>
+				</li>
+				<li data-search="white chicken chili green chilies cannellini beans rotisserie chicken cream cheese weeknight kid friendly">
+					<a href="/recipes/white-chicken-chili/">
+						<span class="recipe-list-title">White Chicken Chili</span>
+						<span class="recipe-list-meta">50 min · Weeknight · Serves 6</span>
+					</a>
+				</li>
+				<li data-search="winter vegetable chili vegetarian parsnips carrots hominy kidney beans chipotle make ahead">
+					<a href="/recipes/winter-vegetable-chili/">
+						<span class="recipe-list-title">Winter Vegetable Chili</span>
+						<span class="recipe-list-meta">45 min · Vegetarian · Easy</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Salads</h2>
+			<ul class="recipe-list">
+				<li data-search="tuna salad dean deluca sandwich lunch no cook mayo">
+					<a href="/recipes/dean-and-deluca-tuna-salad/">
+						<span class="recipe-list-title">Dean &amp; DeLuca Tuna Salad</span>
+						<span class="recipe-list-meta">15 min · No cook · Lunch</span>
+					</a>
+				</li>
+				<li data-search="caesar salad scratch anchovy romaine classic steakhouse tableside entertaining">
+					<a href="/recipes/scratch-caesar-salad/">
+						<span class="recipe-list-title">Scratch Caesar Salad</span>
+						<span class="recipe-list-meta">25 min · Classic · Entertaining</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Sides</h2>
+			<ul class="recipe-list">
+				<li data-search="orange chile broccoli roasted side vegetable slow-carb slow carb vegetarian asian sesame">
+					<a href="/recipes/orange-chile-broccoli/">
+						<span class="recipe-list-title">Orange-Chile Broccoli</span>
+						<span class="recipe-list-meta">30 min · Slow-carb · Vegetarian</span>
+					</a>
+				</li>
+				<li data-search="rice peas dill basmati indian garam masala side madhur jaffrey">
+					<a href="/recipes/rice-with-peas-and-dill/">
+						<span class="recipe-list-title">Rice with Peas and Dill</span>
+						<span class="recipe-list-meta">45 min · Indian · Basmati</span>
+					</a>
+				</li>
+				<li data-search="cornbread corn bread skillet cast iron side bread quick kid friendly">
+					<a href="/recipes/skillet-cornbread/">
+						<span class="recipe-list-title">Simple Skillet Cornbread</span>
+						<span class="recipe-list-meta">30 min · Cast iron · Quick</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Sauces &amp; Basics</h2>
+			<ul class="recipe-list">
+				<li data-search="simple tomato sauce marinara red sauce pasta make ahead freezes vegetarian">
+					<a href="/recipes/simple-tomato-sauce/">
+						<span class="recipe-list-title">Simple Tomato Sauce</span>
+						<span class="recipe-list-meta">45 min · Makes 5 cups · Freezes well</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Breakfast</h2>
+			<ul class="recipe-list">
+				<li data-search="breakfast burritos bean egg black beans chipotle freezer make ahead kid favorite spicy">
+					<a href="/recipes/spicy-bean-and-egg-burritos/">
+						<span class="recipe-list-title">Spicy Bean &amp; Egg Burritos</span>
+						<span class="recipe-list-meta">Makes 8 · Freezer · Make ahead</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Appetizers &amp; Snacks</h2>
+			<ul class="recipe-list">
+				<li data-search="sausage balls keto low carb slow-carb slow carb appetizer breakfast party cheddar almond">
+					<a href="/recipes/keto-sausage-balls/">
+						<span class="recipe-list-title">Keto Sausage Balls</span>
+						<span class="recipe-list-meta">35 min · Slow-carb · Breakfast too</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Desserts</h2>
+			<ul class="recipe-list">
+				<li data-search="pie lime key lime graham cracker make ahead classic">
+					<a href="/recipes/key-lime-pie/">
+						<span class="recipe-list-title">Key Lime Pie</span>
+						<span class="recipe-list-meta">Graham cracker crust · Make ahead</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<section class="recipe-group">
+			<h2>Drinks</h2>
+			<ul class="recipe-list">
+				<li data-search="eggnog egg nog rum holiday christmas cocktail make ahead">
+					<a href="/recipes/amazingly-good-eggnog/">
+						<span class="recipe-list-title">Amazingly Good Eggnog</span>
+						<span class="recipe-list-meta">Holiday · Rum · Make ahead</span>
+					</a>
+				</li>
+				<li data-search="mezcal paloma cocktail grapefruit lime frozen batch tequila">
+					<a href="/recipes/mezcal-paloma/">
+						<span class="recipe-list-title">Mezcal Paloma</span>
+						<span class="recipe-list-meta">Cocktail · Frozen or rocks · Batch</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+
+		<p class="recipe-empty" hidden>No recipes match.</p>
+
+	</main>
+
+	<script>
+	(function () {
+		var box = document.querySelector(".recipe-search");
+		var empty = document.querySelector(".recipe-empty");
+		var chips = document.querySelectorAll(".recipe-filter button");
+		var items = document.querySelectorAll(".recipe-list li");
+		var filter = "all";
+
+		// Count for each chip: all, tried, try (want to try)
+		var counts = { all: items.length, tried: 0, "try": 0 };
+		items.forEach(function (li) { counts[li.dataset.status === "try" ? "try" : "tried"]++; });
+		chips.forEach(function (c) {
+			var n = c.querySelector(".count");
+			if (n) n.textContent = counts[c.dataset.filter];
+		});
+
+		function apply() {
+			var q = box.value.trim().toLowerCase();
+			var any = false;
+			document.querySelectorAll(".recipe-group").forEach(function (g) {
+				var shown = 0;
+				g.querySelectorAll("li").forEach(function (li) {
+					var status = li.dataset.status === "try" ? "try" : "tried";
+					var hit = (filter === "all" || filter === status) &&
+						(!q || (li.textContent + " " + (li.dataset.search || "")).toLowerCase().indexOf(q) !== -1);
+					li.hidden = !hit;
+					if (hit) shown++;
+				});
+				g.hidden = shown === 0;
+				if (shown) any = true;
+			});
+			empty.hidden = any;
+		}
+
+		box.addEventListener("input", apply);
+		chips.forEach(function (c) {
+			c.addEventListener("click", function () {
+				filter = c.dataset.filter;
+				chips.forEach(function (o) { o.setAttribute("aria-pressed", o === c ? "true" : "false"); });
+				history.replaceState(null, "", filter === "all" ? location.pathname : "#" + filter);
+				apply();
+			});
+		});
+
+		// Open straight to a filter with /recipes/#try or /recipes/#tried
+		var start = location.hash.replace("#", "");
+		chips.forEach(function (c) { if (c.dataset.filter === start) c.click(); });
+	})();
+	</script>
+</body>
+</html>

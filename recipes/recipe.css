@@ -1,0 +1,517 @@
+/* Recipe pages: samparadise.com/recipes/<id>/
+   Shared by every recipe. Load after /styles.css. Dark on screen to match the site,
+   black on white when printed. Page structure: see .claude/CLAUDE.md, "Add a recipe". */
+
+/* styles.css pins html/body to 100% height, which makes the body the scroller. Recipe pages
+   scroll the normal way so the phone toolbar collapses and printing isn't cut off. */
+html, body {
+	height: auto;
+}
+
+.recipe-page {
+	max-width: 820px;
+	margin: 0 auto;
+	padding: 96px 24px 80px;
+	color: #e0e0e0;
+}
+
+.recipe-kicker {
+	font-family: "Cutive Mono", monospace;
+	color: #95e1d3;
+	font-size: 0.85rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	margin: 0 0 8px;
+}
+
+.recipe-title {
+	font-size: 2.4rem;
+	font-weight: 800;
+	line-height: 1.15;
+	margin: 0 0 12px;
+	color: #fff;
+}
+
+.recipe-summary {
+	font-size: 1.1rem;
+	color: #bdbdbd;
+	margin: 0 0 20px;
+	max-width: 62ch;
+}
+
+.recipe-photo {
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+	margin: 0 0 24px;
+}
+
+/* Times and servings */
+.recipe-facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0;
+	margin: 0 0 16px;
+	padding: 0;
+	list-style: none;
+	border: 1px solid #333;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.recipe-facts li {
+	flex: 1 1 0;
+	min-width: 100px;
+	padding: 12px 16px;
+	border-right: 1px solid #333;
+}
+
+.recipe-facts li:last-child {
+	border-right: 0;
+}
+
+.recipe-facts .label {
+	display: block;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: #9e9e9e;
+}
+
+.recipe-facts .value {
+	display: block;
+	font-weight: 700;
+	font-size: 1.05rem;
+	color: #fff;
+}
+
+.recipe-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 20px;
+	padding: 0;
+	list-style: none;
+}
+
+.recipe-tags li {
+	font-size: 0.8rem;
+	padding: 3px 10px;
+	border-radius: 999px;
+	border: 1px solid rgba(149, 225, 211, 0.4);
+	color: #95e1d3;
+}
+
+/* Print / Share / Keep screen on */
+.recipe-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 0 0 32px;
+}
+
+.recipe-actions button {
+	font: inherit;
+	font-size: 0.9rem;
+	font-weight: 700;
+	padding: 8px 16px;
+	border-radius: 6px;
+	border: 1px solid #444;
+	background: #1e1e1e;
+	color: #e0e0e0;
+	cursor: pointer;
+}
+
+.recipe-actions button:hover {
+	border-color: #95e1d3;
+	color: #95e1d3;
+}
+
+.recipe-actions button[aria-pressed="true"] {
+	background: #95e1d3;
+	border-color: #95e1d3;
+	color: #121212;
+}
+
+.recipe-actions .recipe-status {
+	align-self: center;
+	font-size: 0.85rem;
+	color: #95e1d3;
+}
+
+/* Ingredients beside steps on wide screens, stacked on phones */
+.recipe-main {
+	display: grid;
+	grid-template-columns: minmax(220px, 1fr) 2fr;
+	gap: 40px;
+	align-items: start;
+}
+
+.recipe-main h2,
+.recipe-notes h2 {
+	font-size: 1.25rem;
+	font-weight: 800;
+	color: #ffe66d;
+	margin: 0 0 12px;
+}
+
+.recipe-main h3 {
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: #bdbdbd;
+	margin: 20px 0 8px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.recipe-ingredients ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.recipe-ingredients li {
+	padding: 6px 0;
+	border-bottom: 1px solid #262626;
+}
+
+.recipe-ingredients label {
+	display: flex;
+	gap: 10px;
+	align-items: baseline;
+	cursor: pointer;
+}
+
+.recipe-ingredients input {
+	accent-color: #95e1d3;
+	flex: none;
+	transform: translateY(2px);
+}
+
+.recipe-ingredients input:checked + span {
+	color: #6b6b6b;
+	text-decoration: line-through;
+}
+
+.recipe-steps ol {
+	list-style: none;
+	counter-reset: step;
+	padding: 0;
+	margin: 0;
+}
+
+.recipe-steps li {
+	counter-increment: step;
+	position: relative;
+	padding: 0 0 18px 44px;
+	cursor: pointer;
+}
+
+.recipe-steps li::before {
+	content: counter(step);
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	text-align: center;
+	border-radius: 50%;
+	background: #222;
+	border: 1px solid #95e1d3;
+	color: #95e1d3;
+	font-weight: 800;
+	font-size: 0.9rem;
+}
+
+.recipe-steps li.done {
+	color: #6b6b6b;
+}
+
+.recipe-steps li.done::before {
+	content: "✓";
+	background: #95e1d3;
+	color: #121212;
+}
+
+.recipe-notes {
+	margin-top: 32px;
+	padding-top: 24px;
+	border-top: 1px solid #333;
+}
+
+.recipe-notes ul {
+	padding-left: 20px;
+}
+
+.recipe-notes li {
+	margin-bottom: 8px;
+}
+
+.recipe-source {
+	margin-top: 32px;
+	font-size: 0.9rem;
+	color: #9e9e9e;
+}
+
+/* Back link on recipe pages */
+.recipe-back {
+	display: inline-block;
+	margin-bottom: 24px;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.9rem;
+	text-decoration: none;
+}
+
+.recipe-back:hover {
+	color: #ffe66d !important;
+}
+
+/* Index page: /recipes/ */
+.recipe-search {
+	width: 100%;
+	max-width: 420px;
+	margin: 0 0 32px;
+	padding: 10px 14px;
+	font: inherit;
+	color: #e0e0e0;
+	background: #1e1e1e;
+	border: 1px solid #444;
+	border-radius: 6px;
+}
+
+.recipe-search:focus {
+	outline: none;
+	border-color: #95e1d3;
+}
+
+/* All / Tried / Want to try filter chips on the index */
+.recipe-filter {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: -16px 0 32px;
+}
+
+.recipe-filter button {
+	font: inherit;
+	font-size: 0.85rem;
+	font-weight: 700;
+	padding: 6px 14px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	background: #1e1e1e;
+	color: #e0e0e0;
+	cursor: pointer;
+}
+
+.recipe-filter button .count {
+	font-weight: 400;
+	color: #9e9e9e;
+	margin-left: 2px;
+}
+
+.recipe-filter button[aria-pressed="true"] {
+	background: #95e1d3;
+	border-color: #95e1d3;
+	color: #121212;
+}
+
+.recipe-filter button[aria-pressed="true"] .count {
+	color: #121212;
+}
+
+/* "Want to try" flag: recipes Sam hasn't made yet (index list and recipe page) */
+.recipe-flag {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 8px;
+	padding: 1px 9px;
+	border-radius: 999px;
+	border: 1px dashed #ffe66d;
+	color: #ffe66d;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	white-space: nowrap;
+}
+
+.recipe-page > .recipe-flag {
+	margin: 0 0 12px;
+	font-size: 0.8rem;
+}
+
+.recipe-group {
+	margin-bottom: 32px;
+}
+
+.recipe-group h2 {
+	font-size: 1.25rem;
+	font-weight: 800;
+	color: #ffe66d;
+	margin: 0 0 8px;
+}
+
+.recipe-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.recipe-list li {
+	border-bottom: 1px solid #262626;
+}
+
+.recipe-list a {
+	display: block;
+	padding: 12px 0;
+	text-decoration: none;
+}
+
+.recipe-list-title {
+	display: block;
+	font-size: 1.1rem;
+	font-weight: 700;
+	color: #fff;
+}
+
+.recipe-list a:hover .recipe-list-title {
+	color: #95e1d3;
+}
+
+.recipe-list-meta {
+	display: block;
+	font-size: 0.85rem;
+	color: #9e9e9e;
+}
+
+.recipe-empty {
+	color: #9e9e9e;
+}
+
+.recipe-equipment {
+	margin-top: 12px;
+	font-size: 0.9rem;
+	color: #9e9e9e;
+}
+
+.recipe-page a {
+	color: #95e1d3;
+}
+
+.recipe-print-url {
+	display: none;
+}
+
+@media (max-width: 680px) {
+	.recipe-page {
+		padding: 80px 16px 60px;
+	}
+	.recipe-title {
+		font-size: 1.9rem;
+	}
+	.recipe-main {
+		grid-template-columns: 1fr;
+		gap: 28px;
+	}
+	.recipe-facts {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+	.recipe-facts li {
+		min-width: 0;
+		border-right: 0;
+	}
+	.recipe-facts li:nth-child(odd) {
+		border-right: 1px solid #333;
+	}
+	.recipe-facts li:nth-child(-n+2) {
+		border-bottom: 1px solid #333;
+	}
+}
+
+/* Printing: one clean page, black on white, no buttons or menus */
+@media print {
+	@page {
+		margin: 0.6in;
+	}
+	html, body {
+		background: #fff !important;
+		color: #000 !important;
+		height: auto;
+		overflow: visible;
+	}
+	.recipe-flag {
+		color: #000 !important;
+		border-color: #000 !important;
+	}
+	nav, .recipe-actions, .back-link, .recipe-back, .recipe-search, .recipe-filter {
+		display: none !important;
+	}
+	.recipe-page {
+		max-width: none;
+		padding: 0;
+		color: #000;
+		font-size: 11pt;
+	}
+	.recipe-kicker, .recipe-summary, .recipe-facts .label, .recipe-source,
+	.recipe-main h3, .recipe-tags li {
+		color: #444 !important;
+	}
+	.recipe-title, .recipe-facts .value, .recipe-main h2, .recipe-notes h2 {
+		color: #000 !important;
+	}
+	.recipe-title {
+		font-size: 22pt;
+	}
+	.recipe-photo {
+		max-height: 2.5in;
+		width: auto;
+	}
+	.recipe-facts, .recipe-facts li, .recipe-ingredients li, .recipe-notes {
+		border-color: #ccc !important;
+	}
+	.recipe-tags li {
+		border-color: #ccc;
+	}
+	.recipe-ingredients input {
+		display: none;
+	}
+	.recipe-ingredients input:checked + span,
+	.recipe-steps li.done {
+		color: #000 !important;
+		text-decoration: none;
+	}
+	.recipe-ingredients li {
+		padding: 4px 0;
+	}
+	.recipe-ingredients label span::before {
+		content: "☐  ";
+	}
+	.recipe-steps li {
+		padding-bottom: 10px;
+		break-inside: avoid;
+	}
+	.recipe-steps li::before,
+	.recipe-steps li.done::before {
+		content: counter(step);
+		background: #fff;
+		border-color: #000;
+		color: #000;
+	}
+	.recipe-main {
+		grid-template-columns: 1fr 2fr;
+		gap: 28px;
+	}
+	.recipe-page a {
+		color: #000;
+		text-decoration: none;
+	}
+	.recipe-print-url {
+		display: block;
+		margin-top: 16px;
+		font-size: 9pt;
+		color: #666;
+	}
+}
