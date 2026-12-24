@@ -5,7 +5,8 @@
 		{"title": "Lonesome Dove", "year": "1985", "kind": "Novel", "by": "Larry McMurtry", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Sprawling cowboy adventure. Fantastic."},
 		{"title": "The Master and Margarita", "year": "1967", "kind": "Novel", "by": "Mikhail Bulgakov", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Loved it. One of my favorite books ever."},
 		{"title": "Fear and Loathing in Las Vegas", "year": "1971", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Maybe my favorite book ever. Besides Catcher in the Rye."},
-		{"title": "The Catcher in the Rye", "year": "1951", "kind": "Novel", "by": "J. D. Salinger", "status": "done", "done": "2026-12-24", "note": "One of my favorite books ever."}
+		{"title": "The Catcher in the Rye", "year": "1951", "kind": "Novel", "by": "J. D. Salinger", "status": "done", "done": "2026-12-24", "note": "One of my favorite books ever."},
+		{"title": "Hell's Angels", "year": "1966", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 4, "note": "Great raw documentary."}
 	],
 	"suggestions": [
 		{"title": "Leviathan Wakes", "year": "2011", "kind": "Novel", "by": "James S. A. Corey", "why": "Book one of The Expanse, which you're watching; the books go further."},
@@ -14,7 +15,7 @@
 		{"title": "Project Hail Mary", "year": "2021", "kind": "Novel", "by": "Andy Weir", "why": "A science teacher wakes up alone on a spaceship. Pure fun, fast."},
 		{"title": "Ham on Rye", "year": "1982", "kind": "Novel", "by": "Charles Bukowski", "why": "Bukowski's best book: his rough Depression-era boyhood, told straight."},
 		{"title": "A Confederacy of Dunces", "year": "1980", "kind": "Novel", "by": "John Kennedy Toole", "why": "Ignatius J. Reilly loose in New Orleans. If Holden Caulfield and Raoul Duke had a very large, very rude cousin."},
-		{"title": "Hell's Angels", "year": "1966", "kind": "Book", "by": "Hunter S. Thompson", "why": "Thompson's first book: a year riding with the Angels, before it all went gonzo."}
+		{"title": "The Electric Kool-Aid Acid Test", "year": "1968", "kind": "Book", "by": "Tom Wolfe", "why": "Wolfe rides along with Ken Kesey's Merry Pranksters (and runs into the Hell's Angels). New Journalism at its wildest, the other half of Thompson's era."}
 	],
 	"skipped": []
 }
