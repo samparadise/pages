@@ -67,7 +67,8 @@
 
 		if (it.status === "done") {
 			var verdict = el("span", "shelf-verdict");
-			if (it.stars) verdict.appendChild(el("span", "shelf-stars", stars(it.stars)));
+			// On Sam's phone the stars on the right show (and change) the rating instead
+			if (it.stars && !me) verdict.appendChild(el("span", "shelf-stars", stars(it.stars)));
 			if (it.note) verdict.appendChild(el("span", "shelf-note", it.note));
 			if (it.done) verdict.appendChild(el("span", "shelf-date", it.done));
 			body.appendChild(verdict);
@@ -76,24 +77,26 @@
 		}
 		li.appendChild(body);
 
-		if (me && it.status !== "done") li.appendChild(controls(li, it, isSuggestion));
+		if (me) li.appendChild(controls(li, it, isSuggestion));
 		return li;
 	}
 
 	function controls(li, it, isSuggestion) {
 		var c = el("div", "shelf-controls");
-		var rate = el("div", "shelf-rate");
-		rate.setAttribute("aria-label", "Seen it? Rate it");
+		var done = it.status === "done";
+		var rate = el("div", "shelf-rate" + (done && it.stars ? " is-rated" : ""));
+		rate.setAttribute("aria-label", done ? "Change your rating" : "Seen it? Rate it");
 		for (var i = 1; i <= 5; i++) {
 			(function (n) {
-				var b = el("button", null, "☆");
+				var b = el("button", done && it.stars >= n ? "on" : null, done && it.stars >= n ? "★" : "☆");
 				b.type = "button";
-				b.title = "Seen it: " + n + "/5";
+				b.title = (done ? "Rate it " : "Seen it: ") + n + "/5";
 				b.addEventListener("click", function () { openForm(li, it, "rate", n); });
 				rate.appendChild(b);
 			})(i);
 		}
 		c.appendChild(rate);
+		if (done) return c;
 		var btns = el("div", "shelf-btns");
 		if (isSuggestion) {
 			var add = el("button", "shelf-mini", "+ List");
@@ -149,6 +152,7 @@
 			note = el("textarea", "shelf-note-input");
 			note.rows = 2;
 			note.placeholder = mode === "rate" ? "What did you think? (optional)" : "Why not? (optional)";
+			if (mode === "rate" && it.note) note.value = it.note;
 			form.appendChild(note);
 		}
 

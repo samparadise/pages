@@ -85,6 +85,11 @@
 	color: #6b6b6b;
 }
 
+/* Already rated (Watched/Read items): filled stars show the rating; tap to change it */
+.shelf-rate button.on {
+	color: #ffe66d;
+}
+
 .shelf-btns {
 	display: flex;
 	gap: 6px;
