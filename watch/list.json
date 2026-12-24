@@ -3,7 +3,7 @@
 	"items": [
 		{"title": "The Expanse", "year": "2015–2022", "kind": "TV", "where": "Prime Video", "why": "Hard-ish sci-fi; picked after Severance and Pluribus.", "added": "2026-11-21", "status": "now"},
 		{"title": "Wild Horse Nine", "year": "2026", "kind": "Movie", "by": "Martin McDonagh", "where": "Not streaming yet", "why": "Waiting for the home release.", "added": "2026-12-16", "status": "todo"},
-		{"title": "The Only Living Pickpocket in New York", "year": "2026", "kind": "Movie", "by": "Noah Segan", "where": "Rent on Amazon or Apple TV", "why": "John Turturro.", "added": "2026-11-18", "status": "todo"},
+		{"title": "The Only Living Pickpocket in New York", "year": "2026", "kind": "Movie", "by": "Noah Segan", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Fantastic. Recommend."},
 		{"title": "Upgrade", "year": "2018", "kind": "Movie", "by": "Leigh Whannell", "where": "Netflix, or rent on Amazon", "why": "Revenge sci-fi: an AI chip does the fighting.", "added": "2026-12-11", "status": "todo"},
 		{"title": "Serenity", "year": "2005", "kind": "Movie", "by": "Joss Whedon", "why": "The film follow-up to Firefly.", "added": "2026-12-10", "status": "todo"},
 		{"title": "Paradise", "kind": "TV", "where": "Hulu", "added": "2026-05-06", "status": "todo"},
@@ -14,6 +14,7 @@
 		{"title": "Pluribus", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Very good."}
 	],
 	"suggestions": [
+		{"title": "The Night Of", "year": "2016", "kind": "TV", "where": "HBO Max", "why": "More Turturro in New York: an eight-part crime story where he plays a scrappy, eczema-plagued defense lawyer. Since you loved Pickpocket."},
 		{"title": "Silo", "year": "2023–", "kind": "TV", "where": "Apple TV", "why": "A sealed world full of secrets; the closest thing to Severance's slow-burn mystery."},
 		{"title": "Slow Horses", "year": "2022–", "kind": "TV", "where": "Apple TV", "why": "Spies who screwed up, led by a filthy, brilliant Gary Oldman. Dark and funny."},
 		{"title": "In Bruges", "year": "2008", "kind": "Movie", "by": "Martin McDonagh", "why": "McDonagh's best, to hold you over until Wild Horse Nine."},
