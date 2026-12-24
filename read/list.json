@@ -5,7 +5,7 @@
 		{"title": "Lonesome Dove", "year": "1985", "kind": "Novel", "by": "Larry McMurtry", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Sprawling cowboy adventure. Fantastic."},
 		{"title": "The Master and Margarita", "year": "1967", "kind": "Novel", "by": "Mikhail Bulgakov", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Loved it. One of my favorite books ever."},
 		{"title": "Fear and Loathing in Las Vegas", "year": "1971", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Maybe my favorite book ever. Besides Catcher in the Rye."},
-		{"title": "The Catcher in the Rye", "year": "1951", "kind": "Novel", "by": "J. D. Salinger", "status": "done", "done": "2026-12-24", "note": "One of my favorite books ever."},
+		{"title": "The Catcher in the Rye", "year": "1951", "kind": "Novel", "by": "J. D. Salinger", "status": "done", "done": "2026-12-24", "stars": 5, "note": "One of my favorite books ever. Formative."},
 		{"title": "Hell's Angels", "year": "1966", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 4, "note": "Great raw documentary."}
 	],
 	"suggestions": [
