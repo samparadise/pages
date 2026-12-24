@@ -9,7 +9,7 @@
 		{"title": "Paradise", "kind": "TV", "where": "Hulu", "added": "2026-05-06", "status": "todo"},
 		{"title": "Mr Inbetween", "kind": "TV", "added": "2026-05-06", "status": "todo"},
 		{"title": "Industry", "kind": "TV", "where": "HBO Max", "added": "2026-05-06", "status": "todo"},
-		{"title": "You Can See Everything", "year": "2026", "kind": "Documentary", "where": "Saw it in the theater", "status": "done", "done": "2026-12-11", "note": "Good, not great."},
+		{"title": "You Can See Everything", "year": "2026", "kind": "Documentary", "where": "Saw it in the theater", "status": "done", "done": "2026-12-11", "stars": 3, "note": "Good, not great. Seemed like it had an agenda. Interesting if you don't know the story."},
 		{"title": "Severance", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Awesome."},
 		{"title": "Pluribus", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Very good."}
 	],
