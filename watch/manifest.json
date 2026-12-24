@@ -1,0 +1,10 @@
+{
+	"name": "To Watch",
+	"short_name": "Watch",
+	"start_url": "/watch/?me",
+	"scope": "/watch/",
+	"display": "standalone",
+	"background_color": "#121212",
+	"theme_color": "#121212",
+	"icons": [{"src": "/img/apps/watch.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
