@@ -1,0 +1,149 @@
+/* Watch and read lists (/watch/, /read/). Load after /styles.css and /recipes/recipe.css,
+   whose index styles (search, filter chips, list titles, flags) these pages reuse. */
+
+.shelf-item {
+	display: flex;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 12px 0;
+	border-bottom: 1px solid #262626;
+}
+
+.shelf-body {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.shelf-why,
+.shelf-verdict {
+	display: block;
+	margin-top: 4px;
+	font-size: 0.92rem;
+	color: #cfcfcf;
+}
+
+.shelf-stars {
+	color: #ffe66d;
+	letter-spacing: 0.05em;
+	margin-right: 8px;
+}
+
+.shelf-note {
+	font-style: italic;
+}
+
+.shelf-date {
+	margin-left: 8px;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.75rem;
+	color: #7a7a7a;
+}
+
+.shelf-item[data-status="done"] .recipe-list-title {
+	color: #bdbdbd;
+}
+
+/* Sam-only: the check button and its little form (shown after visiting once with ?me) */
+.shelf-check {
+	flex: 0 0 auto;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	border: 1px solid #555;
+	background: #1e1e1e;
+	color: #95e1d3;
+	font-size: 1rem;
+	cursor: pointer;
+}
+
+.shelf-check:hover {
+	border-color: #95e1d3;
+}
+
+.shelf-form {
+	flex: 1 0 100%;
+	padding: 12px;
+	border: 1px solid #333;
+	border-radius: 8px;
+	background: #181818;
+}
+
+.shelf-form-label {
+	margin: 0 0 6px;
+	font-size: 0.85rem;
+	color: #9e9e9e;
+}
+
+.shelf-star-pick button {
+	background: none;
+	border: 0;
+	padding: 0 4px;
+	font-size: 1.6rem;
+	color: #ffe66d;
+	cursor: pointer;
+}
+
+.shelf-note-input {
+	display: block;
+	width: 100%;
+	margin: 8px 0;
+	padding: 8px 10px;
+	font: inherit;
+	font-size: 0.95rem;
+	color: #e0e0e0;
+	background: #1e1e1e;
+	border: 1px solid #444;
+	border-radius: 6px;
+}
+
+.shelf-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.shelf-actions button {
+	font: inherit;
+	font-size: 0.85rem;
+	font-weight: 700;
+	padding: 6px 14px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	background: #1e1e1e;
+	color: #e0e0e0;
+	cursor: pointer;
+}
+
+.shelf-actions .shelf-send:not(.shelf-secondary) {
+	background: #95e1d3;
+	border-color: #95e1d3;
+	color: #121212;
+}
+
+/* Sal's suggestions, below the line */
+.shelf-suggest {
+	margin-top: 48px;
+	padding-top: 20px;
+	border-top: 1px dashed #444;
+}
+
+.shelf-suggest h2 {
+	font-size: 1.25rem;
+	font-weight: 800;
+	color: #ffe66d;
+	margin: 0 0 4px;
+}
+
+.shelf-suggest-intro {
+	margin: 0 0 8px;
+	font-size: 0.9rem;
+	color: #9e9e9e;
+}
+
+.shelf-updated {
+	margin-top: 32px;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.75rem;
+	color: #7a7a7a;
+}

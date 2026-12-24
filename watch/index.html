@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>To Watch — Samparadise</title>
+	<link rel="canonical" href="https://samparadise.com/watch/">
+	<meta name="robots" content="noindex">
+	<meta name="description" content="Movies and shows on Sam's list.">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Samparadise">
+	<meta property="og:title" content="To Watch">
+	<meta property="og:description" content="Movies and shows on Sam's list.">
+	<meta property="og:url" content="https://samparadise.com/watch/">
+	<meta name="twitter:card" content="summary">
+	<link rel="icon" type="image/png" href="/img/sam-ico.png">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cutive+Mono&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css?v=7">
+	<link rel="stylesheet" href="/recipes/recipe.css?v=5">
+	<link rel="stylesheet" href="/shelf/shelf.css?v=1">
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+		<div class="container">
+			<a class="navbar-brand" href="/">Samparadise</a>
+		</div>
+	</nav>
+
+	<main class="recipe-page">
+
+		<a href="/" class="back-link">← samparadise.com</a>
+
+		<p class="recipe-kicker">Samparadise</p>
+		<h1 class="recipe-title">To Watch</h1>
+		<p class="recipe-summary">Movies and shows I want to see, and what I thought of the ones I did. Also: <a href="/read/">To Read</a>.</p>
+
+		<input class="recipe-search" type="search" placeholder="Search" aria-label="Search the list">
+
+		<div class="recipe-filter" role="group" aria-label="Filter">
+			<button type="button" data-filter="todo" aria-pressed="true">To watch <span class="count"></span></button>
+			<button type="button" data-filter="done" aria-pressed="false">Watched <span class="count"></span></button>
+			<button type="button" data-filter="all" aria-pressed="false">All <span class="count"></span></button>
+		</div>
+
+		<ul class="list-unstyled" id="shelf-list"></ul>
+		<p class="recipe-empty" hidden>Nothing here.</p>
+
+		<section class="shelf-suggest" id="shelf-suggest-wrap" hidden>
+			<h2>You might like</h2>
+			<p class="shelf-suggest-intro">Sal's picks, based on what's above.</p>
+			<ul class="list-unstyled" id="shelf-suggestions"></ul>
+		</section>
+
+		<p class="shelf-updated" id="shelf-updated"></p>
+	</main>
+
+	<script>
+		window.SHELF = { file: "/watch/list.json", verb: "Watched", nowLabel: "Watching", listName: "watch" };
+	</script>
+	<script src="/shelf/shelf.js?v=1"></script>
+</body>
+</html>
