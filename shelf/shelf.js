@@ -1,14 +1,17 @@
 /* Watch and read lists: samparadise.com/watch/ and samparadise.com/read/
-   Shared by both. The page sets window.SHELF = { file, todoLabel, doneLabel, verb }, and the list
-   lives in that page's list.json (Sal keeps it in sync with Sam's brain list):
+   Shared by both. The page sets window.SHELF = { file, verb, nowLabel, listName, findLabel, find },
+   and the list lives in that page's list.json (Sal keeps it in sync with Sam's brain list):
    {
      "updated": "YYYY-MM-DD",
-     "items": [{ "title", "year", "kind", "by", "where", "why", "added",
+     "items": [{ "title", "year", "kind", "by", "where", "why", "added", "link",
                  "status": "todo" | "now" | "done", "done": "YYYY-MM-DD", "stars": 1-5, "note" }],
-     "suggestions": [{ "title", "year", "kind", "by", "where", "why" }]
+     "suggestions": [{ "title", "year", "kind", "by", "where", "why", "link" }],
+     "skipped": [{ "title", "year", "note" }]   // not shown; keeps Sal from suggesting them again
    }
-   Ticking off: open the page once with ?me on Sam's phone, and each item gets a check button that
-   drafts a Telegram message to Sal (stars + a note). Sal updates list.json from that message. */
+   "link" overrides the "where to watch / find it" link; by default it's cfg.find + the title.
+   Sam's controls: open the page once with ?me on his phone (?notme hides them). Every unrated item
+   gets 5 stars (seen it: rate it), a skip button (not interested) and, on suggestions, an add
+   button. Each drafts a Telegram message to Sal, who updates list.json from it. */
 (function () {
 	var cfg = window.SHELF;
 	var params = new URLSearchParams(location.search);
@@ -36,8 +39,8 @@
 		return s;
 	}
 
-	function meta(it) {
-		return [it.year, it.kind, it.by, it.where].filter(Boolean).join(" · ");
+	function name(it) {
+		return it.title + (it.year ? " (" + String(it.year).split(/[–-]/)[0] + ")" : "");
 	}
 
 	function row(it, isSuggestion) {
@@ -49,8 +52,19 @@
 		var title = el("span", "recipe-list-title", it.title);
 		if (it.status === "now") title.appendChild(el("span", "recipe-flag", cfg.nowLabel));
 		body.appendChild(title);
-		var m = meta(it);
-		if (m) body.appendChild(el("span", "recipe-list-meta", m));
+
+		var m = el("span", "recipe-list-meta", [it.year, it.kind, it.by, it.where].filter(Boolean).join(" · "));
+		var href = it.link || (cfg.find ? cfg.find + encodeURIComponent(it.title) : "");
+		if (href && it.status !== "done") {
+			var a = el("a", "shelf-find", cfg.findLabel + " ↗");
+			a.href = href;
+			a.target = "_blank";
+			a.rel = "noopener";
+			if (m.textContent) m.appendChild(document.createTextNode(" · "));
+			m.appendChild(a);
+		}
+		if (m.childNodes.length) body.appendChild(m);
+
 		if (it.status === "done") {
 			var verdict = el("span", "shelf-verdict");
 			if (it.stars) verdict.appendChild(el("span", "shelf-stars", stars(it.stars)));
@@ -62,84 +76,111 @@
 		}
 		li.appendChild(body);
 
-		if (me && it.status !== "done") {
-			var btn = el("button", "shelf-check", "✓");
-			btn.type = "button";
-			btn.title = isSuggestion ? "Add to my list, or mark done" : "Mark done";
-			btn.addEventListener("click", function () { openForm(li, it, isSuggestion); });
-			li.appendChild(btn);
-		}
+		if (me && it.status !== "done") li.appendChild(controls(li, it, isSuggestion));
 		return li;
 	}
 
-	function openForm(li, it, isSuggestion) {
-		var old = document.querySelector(".shelf-form");
-		if (old) old.remove();
-		var form = el("div", "shelf-form");
-		var picked = 0;
-		var starRow = el("div", "shelf-star-pick");
+	function controls(li, it, isSuggestion) {
+		var c = el("div", "shelf-controls");
+		var rate = el("div", "shelf-rate");
+		rate.setAttribute("aria-label", "Seen it? Rate it");
 		for (var i = 1; i <= 5; i++) {
 			(function (n) {
 				var b = el("button", null, "☆");
 				b.type = "button";
-				b.setAttribute("aria-label", n + " stars");
-				b.addEventListener("click", function () {
-					picked = picked === n ? 0 : n;
-					Array.prototype.forEach.call(starRow.children, function (c, j) {
-						c.textContent = j < picked ? "★" : "☆";
-					});
-				});
-				starRow.appendChild(b);
+				b.title = "Seen it: " + n + "/5";
+				b.addEventListener("click", function () { openForm(li, it, "rate", n); });
+				rate.appendChild(b);
 			})(i);
 		}
-		var note = el("textarea", "shelf-note-input");
-		note.rows = 2;
-		note.placeholder = "What did you think? (optional)";
+		c.appendChild(rate);
+		var btns = el("div", "shelf-btns");
+		if (isSuggestion) {
+			var add = el("button", "shelf-mini", "+ List");
+			add.type = "button";
+			add.title = "Add to my list";
+			add.addEventListener("click", function () { openForm(li, it, "add"); });
+			btns.appendChild(add);
+		}
+		var skip = el("button", "shelf-mini", "Skip");
+		skip.type = "button";
+		skip.title = "Not interested";
+		skip.addEventListener("click", function () { openForm(li, it, "skip"); });
+		btns.appendChild(skip);
+		c.appendChild(btns);
+		return c;
+	}
+
+	function openForm(li, it, mode, preset) {
+		var old = document.querySelector(".shelf-form");
+		if (old) old.remove();
+		var form = el("div", "shelf-form");
+		var picked = preset || 0;
+		var labels = {
+			rate: "Seen it. Tap to change the stars, and say what you thought.",
+			skip: "Not interested? Say why if you like (it helps the suggestions).",
+			add: "Add it to your list?"
+		};
+		form.appendChild(el("p", "shelf-form-label", labels[mode]));
+
+		var starRow = null;
+		if (mode === "rate") {
+			starRow = el("div", "shelf-star-pick");
+			var paint = function () {
+				Array.prototype.forEach.call(starRow.children, function (b, j) {
+					b.textContent = j < picked ? "★" : "☆";
+				});
+			};
+			for (var i = 1; i <= 5; i++) {
+				(function (n) {
+					var b = el("button", null, "☆");
+					b.type = "button";
+					b.setAttribute("aria-label", n + " stars");
+					b.addEventListener("click", function () { picked = n; paint(); });
+					starRow.appendChild(b);
+				})(i);
+			}
+			paint();
+			form.appendChild(starRow);
+		}
+
+		var note = null;
+		if (mode !== "add") {
+			note = el("textarea", "shelf-note-input");
+			note.rows = 2;
+			note.placeholder = mode === "rate" ? "What did you think? (optional)" : "Why not? (optional)";
+			form.appendChild(note);
+		}
+
 		var actions = el("div", "shelf-actions");
 		var send = el("button", "shelf-send", "Send to Sal");
 		send.type = "button";
-		var add = null;
-		if (isSuggestion) {
-			add = el("button", "shelf-send shelf-secondary", "Add to my list");
-			add.type = "button";
-		}
 		var cancel = el("button", "shelf-secondary", "Cancel");
 		cancel.type = "button";
-
-		function telegram(text) {
+		send.addEventListener("click", function () {
+			var extra = note && note.value.trim() ? " — " + note.value.trim() : "";
+			var text;
+			if (mode === "rate") text = cfg.verb + ": " + name(it) + (picked ? " — " + picked + "/5" : "") + extra;
+			else if (mode === "skip") text = "Skip (" + cfg.listName + "): " + name(it) + extra;
+			else text = "Add to my " + cfg.listName + " list: " + name(it);
 			var url = "https://t.me/share/url?url=" + encodeURIComponent(location.origin + location.pathname) +
 				"&text=" + encodeURIComponent(text);
 			window.open(url, "_blank");
 			form.remove();
-		}
-		send.addEventListener("click", function () {
-			var text = cfg.verb + ": " + it.title + (it.year ? " (" + it.year + ")" : "");
-			if (picked) text += " — " + picked + "/5";
-			if (note.value.trim()) text += " — " + note.value.trim();
-			telegram(text);
-		});
-		if (add) add.addEventListener("click", function () {
-			telegram("Add to my " + cfg.listName + " list: " + it.title + (it.year ? " (" + it.year + ")" : ""));
 		});
 		cancel.addEventListener("click", function () { form.remove(); });
-
-		form.appendChild(el("p", "shelf-form-label", isSuggestion ? "Done it already? Rate it, or add it to your list." : "Done? Rate it and say what you thought."));
-		form.appendChild(starRow);
-		form.appendChild(note);
 		actions.appendChild(send);
-		if (add) actions.appendChild(add);
 		actions.appendChild(cancel);
 		form.appendChild(actions);
 		li.appendChild(form);
-		note.focus();
+		if (note) note.focus();
 	}
 
 	function apply() {
 		var q = box.value.trim().toLowerCase();
 		var shown = 0;
 		Array.prototype.forEach.call(listEl.children, function (li) {
-			var s = li.dataset.status;
-			var bucket = s === "done" ? "done" : "todo";
+			var bucket = li.dataset.status === "done" ? "done" : "todo";
 			var hit = (filter === "all" || filter === bucket) && (!q || li.dataset.search.indexOf(q) !== -1);
 			li.hidden = !hit;
 			if (hit) shown++;
@@ -166,6 +207,7 @@
 			(data.suggestions || []).forEach(function (it) { sugEl.appendChild(row(it, true)); });
 			document.getElementById("shelf-suggest-wrap").hidden = !(data.suggestions || []).length;
 			if (data.updated) document.getElementById("shelf-updated").textContent = "Updated " + data.updated;
+			if (me) document.body.classList.add("shelf-me");
 
 			var counts = { todo: 0, done: 0, all: items.length };
 			items.forEach(function (it) { counts[it.status === "done" ? "done" : "todo"]++; });

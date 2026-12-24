@@ -20,5 +20,6 @@
 		{"title": "Hell or High Water", "year": "2016", "kind": "Movie", "by": "David Mackenzie", "why": "West Texas bank robbers and Jeff Bridges, with a Red Dirt soundtrack feel."},
 		{"title": "Ex Machina", "year": "2014", "kind": "Movie", "by": "Alex Garland", "why": "If Upgrade lands: the smarter, quieter AI movie."},
 		{"title": "Dark", "year": "2017–2020", "kind": "TV", "where": "Netflix", "why": "German time-travel puzzle box; rewards the attention Severance does."}
-	]
+	],
+	"skipped": []
 }

@@ -10,5 +10,6 @@
 		{"title": "Project Hail Mary", "year": "2021", "kind": "Novel", "by": "Andy Weir", "why": "A science teacher wakes up alone on a spaceship. Pure fun, fast."},
 		{"title": "Ham on Rye", "year": "1982", "kind": "Novel", "by": "Charles Bukowski", "why": "Bukowski's best book: his rough Depression-era boyhood, told straight."},
 		{"title": "Fear and Loathing in Las Vegas", "year": "1971", "kind": "Book", "by": "Hunter S. Thompson", "why": "Thompson at full speed. Short, savage and very funny."}
-	]
+	],
+	"skipped": []
 }
