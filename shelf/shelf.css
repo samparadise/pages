@@ -346,6 +346,67 @@ body.shelf-open {
 	color: #95e1d3;
 }
 
+.shelf-chip.is-fav {
+	border-color: #f38181;
+	color: #f38181;
+}
+
+.shelf-chip.is-trash {
+	border-style: dashed;
+	color: #9e9e9e;
+}
+
+/* Favorites: ♥ after the title, and the ♥ pill (sits a little apart from the status pills) */
+.shelf-heart {
+	margin-left: 6px;
+	color: #f38181;
+	font-size: 0.9em;
+}
+
+.recipe-filter .shelf-fav-chip {
+	margin-left: auto;
+	color: #f38181;
+}
+
+.recipe-filter .shelf-fav-chip[aria-pressed="true"] {
+	background: #f38181;
+	border-color: #f38181;
+	color: #121212;
+}
+
+/* Panel buttons for finished items: ♥ Favorite / 🗑 Wouldn't recommend */
+.shelf-marks {
+	margin-top: 8px;
+	flex-wrap: wrap;
+}
+
+.shelf-mini.is-on {
+	border-color: #f38181;
+	color: #f38181;
+}
+
+/* "Wouldn't recommend": folded section under the list */
+.shelf-trash {
+	margin-top: 20px;
+}
+
+.shelf-trash > summary {
+	cursor: pointer;
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: #9e9e9e;
+	padding: 6px 0;
+}
+
+.shelf-trash > summary .count {
+	font-weight: 400;
+	margin-left: 2px;
+}
+
+.shelf-trash .recipe-list-title {
+	color: #8a8a8a;
+}
+
 .shelf-panel-note {
 	margin: 8px 0 0;
 	font-style: italic;

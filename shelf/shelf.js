@@ -4,11 +4,15 @@
    {
      "updated": "YYYY-MM-DD",
      "items": [{ "title", "year", "kind", "by", "where", "why", "added", "link",
-                 "status": "todo" | "now" | "done", "done": "YYYY-MM-DD", "stars": 1-5, "note" }],
+                 "status": "todo" | "now" | "done", "done": "YYYY-MM-DD", "stars": 1-5, "note",
+                 "mark": "fav" | "trash" }],   // mark: done items only. fav = Sam's best (♥, top of
+                                                // Done); trash = "Wouldn't recommend" (folded away)
      "suggestions": [{ "title", "year", "kind", "by", "where", "why", "link" }],
      "skipped": [{ "title", "year", "note" }]   // not shown; keeps Sal from suggesting them again
    }
    "link" overrides the "where to watch / find it" link; by default it's cfg.find + the title.
+   Pills: To watch / Watching / Done (any mix; default To watch + Watching) and ♥ (favorites only).
+   Hash: #done, #todo+done, #favorites (the default view has no hash).
    Sam's controls: open the page once with ?me on his phone (?notme hides them). Every unrated item
    gets 5 stars (seen it: rate it), a skip button (not interested) and, on suggestions, an add
    button. Each drafts a Telegram message to Sal, who updates list.json from it.
@@ -36,9 +40,45 @@
 	var listEl = document.getElementById("shelf-list");
 	var sugEl = document.getElementById("shelf-suggestions");
 	var box = document.querySelector(".recipe-search");
-	var chips = Array.prototype.slice.call(document.querySelectorAll(".recipe-filter button"));
+	var chips = Array.prototype.slice.call(document.querySelectorAll(".recipe-filter button[data-filter]"));
+	var favChip = document.querySelector(".recipe-filter button[data-fav]");
 	var empty = document.querySelector(".recipe-empty");
-	var filter = "todo";
+	var STATUSES = ["todo", "now", "done"];
+	var active = { todo: true, now: true, done: false };
+	var favOnly = false;
+
+	// Folded "Wouldn't recommend" section, under the list
+	var trash = document.createElement("details");
+	trash.className = "shelf-trash";
+	trash.hidden = true;
+	var trashSum = document.createElement("summary");
+	trashSum.appendChild(document.createTextNode("Wouldn't recommend "));
+	var trashCount = document.createElement("span");
+	trashCount.className = "count";
+	trashSum.appendChild(trashCount);
+	trash.appendChild(trashSum);
+	var trashEl = document.createElement("ul");
+	trashEl.className = "list-unstyled";
+	trash.appendChild(trashEl);
+	listEl.parentNode.insertBefore(trash, listEl.nextSibling);
+	var trashOpenedBySearch = false;
+
+	function stateHash() {
+		if (favOnly) return "#favorites";
+		var on = STATUSES.filter(function (k) { return active[k]; }).join("+");
+		return on === "todo+now" ? "" : "#" + on;
+	}
+
+	function readHash() {
+		var h = location.hash.replace("#", "");
+		if (!h || /^item=/.test(h)) return;
+		if (h === "favorites") { favOnly = true; return; }
+		if (h === "all") h = "todo+now+done";
+		var parts = h.split("+").filter(function (k) { return STATUSES.indexOf(k) !== -1; });
+		if (!parts.length) return;
+		active = { todo: false, now: false, done: false };
+		parts.forEach(function (k) { active[k] = true; });
+	}
 
 	function el(tag, cls, text) {
 		var e = document.createElement(tag);
@@ -81,6 +121,8 @@
 	function row(it, isSuggestion) {
 		var li = el("li", "shelf-item");
 		li.dataset.status = isSuggestion ? "suggestion" : (it.status || "todo");
+		var mark = !isSuggestion && it.status === "done" ? it.mark : "";
+		if (mark) li.dataset.mark = mark;
 		li.dataset.search = [it.title, it.by, it.kind, it.where, it.why, it.note].join(" ").toLowerCase();
 		bySlug[slug(it)] = { it: it, suggestion: isSuggestion };
 
@@ -100,6 +142,11 @@
 		});
 		var title = el("span", "recipe-list-title", it.title);
 		if (it.status === "now") title.appendChild(el("span", "recipe-flag", cfg.nowLabel));
+		if (mark === "fav") {
+			var heart = el("span", "shelf-heart", "♥");
+			heart.title = "Favorite";
+			title.appendChild(heart);
+		}
 		title.appendChild(el("span", "shelf-more", "›"));
 		body.appendChild(title);
 
@@ -253,6 +300,23 @@
 			"&text=" + encodeURIComponent(text), "_blank");
 	}
 
+	// Sam-only, on finished items: ♥ Favorite / 🗑 Wouldn't recommend (tap again to undo)
+	function markButtons(it) {
+		var wrap = el("div", "shelf-btns shelf-marks");
+		[["fav", "♥ Favorite", "Favorite", "Not a favorite"],
+		 ["trash", "🗑 Wouldn't recommend", "Wouldn't recommend", "Take off Wouldn't recommend"]].forEach(function (m) {
+			var on = it.mark === m[0];
+			var b = el("button", "shelf-mini" + (on ? " is-on" : ""), m[1]);
+			b.type = "button";
+			b.setAttribute("aria-pressed", on ? "true" : "false");
+			b.addEventListener("click", function () {
+				sendToSal((on ? m[3] : m[2]) + " (" + cfg.listName + "): " + name(it));
+			});
+			wrap.appendChild(b);
+		});
+		return wrap;
+	}
+
 	function fill(it, isSuggestion) {
 		var d = (details.items || {})[slug(it)] || {};
 		panel.textContent = "";
@@ -280,6 +344,8 @@
 		else if (it.status === "done") {
 			st.appendChild(el("span", "shelf-chip", cfg.verb + (it.done ? " " + it.done : "")));
 			if (it.stars) st.appendChild(el("span", "shelf-stars", stars(it.stars)));
+			if (it.mark === "fav") st.appendChild(el("span", "shelf-chip is-fav", "♥ Favorite"));
+			if (it.mark === "trash") st.appendChild(el("span", "shelf-chip is-trash", "Wouldn't recommend"));
 		} else st.appendChild(el("span", "shelf-chip", "On the list" + (it.added ? " since " + it.added : "")));
 		panel.appendChild(st);
 		if (it.status === "done" && it.note) panel.appendChild(el("p", "shelf-panel-note", "“" + it.note + "”"));
@@ -291,6 +357,7 @@
 		if (me) {
 			var ctl = el("div", "shelf-panel-controls");
 			ctl.appendChild(controls(ctl, it, isSuggestion));
+			if (!isSuggestion && it.status === "done") ctl.appendChild(markButtons(it));
 			panel.appendChild(ctl);
 		}
 
@@ -416,7 +483,7 @@
 		if (old) old.remove();
 		if (fromUser) {
 			if (pushed) history.back();
-			else history.replaceState(null, "", location.pathname + location.search + (filter === "todo" ? "" : "#" + filter));
+			else history.replaceState(null, "", location.pathname + location.search + stateHash());
 		}
 		pushed = false;
 		if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
@@ -437,17 +504,34 @@
 
 	function apply() {
 		var q = box.value.trim().toLowerCase();
-		var shown = 0;
+		var shown = 0, trashShown = 0;
+		function match(li) { return !q || li.dataset.search.indexOf(q) !== -1; }
 		Array.prototype.forEach.call(listEl.children, function (li) {
-			var bucket = li.dataset.status === "done" ? "done" : "todo";
-			var hit = (filter === "all" || filter === bucket) && (!q || li.dataset.search.indexOf(q) !== -1);
-			li.hidden = !hit;
-			if (hit) shown++;
+			var ok = favOnly ? li.dataset.mark === "fav" : !!active[li.dataset.status];
+			li.hidden = !(ok && match(li));
+			if (!li.hidden) shown++;
 		});
+		Array.prototype.forEach.call(trashEl.children, function (li) {
+			li.hidden = !(active.done && !favOnly && match(li));
+			if (!li.hidden) trashShown++;
+		});
+		trash.hidden = trashShown === 0;
+		trashCount.textContent = trashShown;
+		// A search that hits something in the folded section opens it
+		if (q && trashShown && !trash.open) { trash.open = true; trashOpenedBySearch = true; }
+		if (!q && trashOpenedBySearch) { trash.open = false; trashOpenedBySearch = false; }
 		Array.prototype.forEach.call(sugEl.children, function (li) {
-			li.hidden = !!q && li.dataset.search.indexOf(q) === -1;
+			li.hidden = !match(li);
 		});
-		empty.hidden = shown > 0;
+		empty.textContent = favOnly && !q ? "No favorites yet." : "Nothing here.";
+		empty.hidden = shown + trashShown > 0;
+	}
+
+	function paintChips() {
+		chips.forEach(function (c) {
+			c.setAttribute("aria-pressed", !favOnly && active[c.dataset.filter] ? "true" : "false");
+		});
+		if (favChip) favChip.setAttribute("aria-pressed", favOnly ? "true" : "false");
 	}
 
 	var getDetails = cfg.details
@@ -461,42 +545,75 @@
 			var data = both[0];
 			details = both[1] || {};
 			var items = data.items || [];
-			// In progress first, then to-do (newest added first), then done (most recent first)
+			// In progress first, then to-do (newest added first), then done: favorites first, then
+			// the rest (most recent first). "Wouldn't recommend" goes in the folded section.
 			var rank = { now: 0, todo: 1, done: 2 };
 			items.sort(function (a, b) {
 				var ra = rank[a.status || "todo"], rb = rank[b.status || "todo"];
 				if (ra !== rb) return ra - rb;
-				if (ra === 2) return (b.done || "").localeCompare(a.done || "");
+				if (ra === 2) {
+					var fa = a.mark === "fav" ? 0 : 1, fb = b.mark === "fav" ? 0 : 1;
+					if (fa !== fb) return fa - fb;
+					return (b.done || "").localeCompare(a.done || "");
+				}
 				return (b.added || "").localeCompare(a.added || "");
 			});
-			items.forEach(function (it) { listEl.appendChild(row(it, false)); });
+			items.forEach(function (it) {
+				var isTrash = it.status === "done" && it.mark === "trash";
+				(isTrash ? trashEl : listEl).appendChild(row(it, false));
+			});
 			(data.suggestions || []).forEach(function (it) { sugEl.appendChild(row(it, true)); });
 			document.getElementById("shelf-suggest-wrap").hidden = !(data.suggestions || []).length;
 			if (data.updated) document.getElementById("shelf-updated").textContent = "Updated " + data.updated;
 			if (me) document.body.classList.add("shelf-me");
 
-			var counts = { todo: 0, done: 0, all: items.length };
-			items.forEach(function (it) { counts[it.status === "done" ? "done" : "todo"]++; });
+			var counts = { todo: 0, now: 0, done: 0, fav: 0 };
+			items.forEach(function (it) {
+				var k = STATUSES.indexOf(it.status) !== -1 ? it.status : "todo";
+				counts[k]++;
+				if (k === "done" && it.mark === "fav") counts.fav++;
+			});
 			chips.forEach(function (c) {
 				var n = c.querySelector(".count");
 				if (n) n.textContent = counts[c.dataset.filter];
 			});
+			if (favChip) {
+				var fn = favChip.querySelector(".count");
+				if (fn) fn.textContent = counts.fav;
+			}
 
-			var start = location.hash.replace("#", "");
-			if (counts[start] !== undefined) filter = start;
-			chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.filter === filter ? "true" : "false"); });
+			readHash();
+			paintChips();
 			apply();
 			var hit = itemFromHash();
 			if (hit) openPanel(hit.it, hit.suggestion, false);
 		});
 
 	box.addEventListener("input", apply);
+	function changed() {
+		paintChips();
+		history.replaceState(null, "", location.pathname + location.search + stateHash());
+		apply();
+	}
+	// Status pills toggle independently (any mix); the last one on can't be turned off.
+	// Tapping one while ♥ is on leaves favorites and shows just that status.
 	chips.forEach(function (c) {
 		c.addEventListener("click", function () {
-			filter = c.dataset.filter;
-			chips.forEach(function (o) { o.setAttribute("aria-pressed", o === c ? "true" : "false"); });
-			history.replaceState(null, "", location.pathname + location.search + (filter === "todo" ? "" : "#" + filter));
-			apply();
+			var k = c.dataset.filter;
+			if (favOnly) {
+				favOnly = false;
+				active = { todo: false, now: false, done: false };
+				active[k] = true;
+			} else {
+				var on = STATUSES.filter(function (x) { return active[x]; });
+				if (active[k] && on.length === 1) return;
+				active[k] = !active[k];
+			}
+			changed();
 		});
+	});
+	if (favChip) favChip.addEventListener("click", function () {
+		favOnly = !favOnly;
+		changed();
 	});
 })();
