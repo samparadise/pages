@@ -1,6 +1,8 @@
 {
-	"updated": "2026-12-24",
+	"updated": "2026-12-25",
 	"items": [
+		{"title": "Ex Machina", "year": "2014", "kind": "Movie", "by": "Alex Garland", "status": "done", "done": "2026-12-25", "stars": 5, "note": "A watch-once-every-year movie. Like Blade Runner.", "mark": "fav"},
+		{"title": "Blade Runner", "year": "1982", "kind": "Movie", "by": "Ridley Scott", "status": "done", "done": "2026-12-25", "note": "A watch-once-every-year movie.", "mark": "fav"},
 		{"title": "The Expanse", "year": "2015–2022", "kind": "TV", "where": "Prime Video", "why": "Hard-ish sci-fi; picked after Severance and Pluribus.", "added": "2026-11-21", "status": "now"},
 		{"title": "Wild Horse Nine", "year": "2026", "kind": "Movie", "by": "Martin McDonagh", "where": "Not streaming yet", "why": "Waiting for the home release.", "added": "2026-12-16", "status": "todo"},
 		{"title": "The Only Living Pickpocket in New York", "year": "2026", "kind": "Movie", "by": "Noah Segan", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Fantastic. Recommend."},
@@ -19,7 +21,6 @@
 		{"title": "Slow Horses", "year": "2022–", "kind": "TV", "where": "Apple TV", "why": "Spies who screwed up, led by a filthy, brilliant Gary Oldman. Dark and funny."},
 		{"title": "In Bruges", "year": "2008", "kind": "Movie", "by": "Martin McDonagh", "why": "McDonagh's best, to hold you over until Wild Horse Nine."},
 		{"title": "Hell or High Water", "year": "2016", "kind": "Movie", "by": "David Mackenzie", "why": "West Texas bank robbers and Jeff Bridges, with a Red Dirt soundtrack feel."},
-		{"title": "Ex Machina", "year": "2014", "kind": "Movie", "by": "Alex Garland", "why": "If Upgrade lands: the smarter, quieter AI movie."},
 		{"title": "Dark", "year": "2017–2020", "kind": "TV", "where": "Netflix", "why": "German time-travel puzzle box; rewards the attention Severance does."}
 	],
 	"skipped": []
