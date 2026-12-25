@@ -3,6 +3,11 @@
 	"items": [
 		{"title": "Ex Machina", "year": "2014", "kind": "Movie", "by": "Alex Garland", "status": "done", "done": "2026-12-25", "stars": 5, "note": "A watch-once-every-year movie. Like Blade Runner.", "mark": "fav"},
 		{"title": "Blade Runner", "year": "1982", "kind": "Movie", "by": "Ridley Scott", "status": "done", "done": "2026-12-25", "note": "A watch-once-every-year movie.", "mark": "fav"},
+		{"title": "Jiro Dreams of Sushi", "year": "2011", "kind": "Documentary", "by": "David Gelb", "status": "done", "stars": 5, "note": "Phenomenal. Recommend.", "mark": "fav"},
+		{"title": "Man on Wire", "year": "2008", "kind": "Documentary", "by": "James Marsh", "status": "done", "stars": 5, "note": "Phenomenal. Recommend.", "mark": "fav"},
+		{"title": "The Deer Hunter", "year": "1978", "kind": "Movie", "by": "Michael Cimino", "status": "done", "stars": 5, "note": "Phenomenal. Recommend.", "mark": "fav"},
+		{"title": "Swingers", "year": "1996", "kind": "Movie", "by": "Doug Liman", "status": "done", "stars": 5, "note": "Phenomenal. Recommend. Watch it before Made.", "mark": "fav"},
+		{"title": "Made", "year": "2001", "kind": "Movie", "by": "Jon Favreau", "status": "done", "stars": 5, "note": "Phenomenal. Recommend. Watch Swingers first.", "mark": "fav"},
 		{"title": "The Expanse", "year": "2015–2022", "kind": "TV", "where": "Prime Video", "why": "Hard-ish sci-fi; picked after Severance and Pluribus.", "added": "2026-11-21", "status": "now"},
 		{"title": "Wild Horse Nine", "year": "2026", "kind": "Movie", "by": "Martin McDonagh", "where": "Not streaming yet", "why": "Waiting for the home release.", "added": "2026-12-16", "status": "todo"},
 		{"title": "The Only Living Pickpocket in New York", "year": "2026", "kind": "Movie", "by": "Noah Segan", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Fantastic. Recommend."},
