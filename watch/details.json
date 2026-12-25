@@ -400,6 +400,28 @@
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ex_Machina_(film)"}]
 		},
+		"blade-runner-1982": {
+			"checked": "2026-12-25",
+			"genre": "Sci-fi noir",
+			"length": "1h 57m (The Final Cut; other cuts run a few minutes longer)",
+			"creators": "Directed by Ridley Scott; based on Philip K. Dick's Do Androids Dream of Electric Sheep?",
+			"cast": ["Harrison Ford", "Rutger Hauer", "Sean Young", "Edward James Olmos", "Daryl Hannah"],
+			"synopsis": "Los Angeles, 2019: a rain-soaked, neon-lit city. A burned-out ex-cop called a blade runner is pulled back to hunt down four replicants, artificial humans who have escaped an off-world colony and come to Earth looking for the man who made them.",
+			"critics": "Mixed on release, now treated as one of the great science fiction films: admired for its look, its mood and Vangelis's score, and for asking what makes someone human.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "89%", "url": "https://www.rottentomatoes.com/m/blade_runner"},
+				{"name": "Metacritic", "value": "84", "url": "https://www.metacritic.com/movie/blade-runner/"}
+			],
+			"watch": [
+				{"service": "Amazon, Fandango at Home", "how": "rent or buy (not on a streaming subscription right now)", "url": "https://www.justwatch.com/us/movie/blade-runner"}
+			],
+			"similar": [
+				{"title": "Blade Runner 2049", "year": "2017", "why": "Denis Villeneuve's sequel, as patient and beautiful as the original"},
+				{"title": "Gattaca", "year": "1997", "why": "Quiet, stylish sci-fi about who counts as fully human"},
+				{"title": "Arrival", "year": "2016", "why": "Thoughtful, melancholy sci-fi from the director of 2049"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Blade_Runner"}]
+		},
 		"dark-2017": {
 			"checked": "2026-12-25",
 			"genre": "Time-travel mystery thriller (German)",
