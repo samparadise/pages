@@ -18,6 +18,7 @@
    {
      "updated": "YYYY-MM-DD",
      "items": { "<slug>": { "checked": "YYYY-MM-DD", "genre", "length", "creators", "cast": [],
+                "pages", "published", "formats" (books, instead of "length"),
                 "synopsis", "critics", "scores": [{ "name", "value", "url" }],
                 "watch": [{ "service", "how", "url" }], "similar": [{ "title", "year", "why" }],
                 "links": [{ "label", "url" }] } }
@@ -293,10 +294,12 @@
 			panel.appendChild(ctl);
 		}
 
-		var facts = [d.genre, d.length].filter(Boolean).join(" · ");
-		if (facts || (d.cast && d.cast.length)) {
+		var facts = [d.genre, d.length || d.pages].filter(Boolean).join(" · ");
+		if (facts || d.published || d.formats || (d.cast && d.cast.length)) {
 			var f = section(panel, null);
 			if (facts) f.appendChild(el("p", "shelf-panel-facts", facts));
+			if (d.published) f.appendChild(el("p", "shelf-panel-cast", "Published " + d.published));
+			if (d.formats) f.appendChild(el("p", "shelf-panel-cast", d.formats));
 			if (d.cast && d.cast.length) f.appendChild(el("p", "shelf-panel-cast", "With " + d.cast.join(", ")));
 		}
 
