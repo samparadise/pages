@@ -365,6 +365,8 @@ body.shelf-open {
 
 .recipe-filter .shelf-fav-chip {
 	margin-left: auto;
+	padding-left: 12px;
+	padding-right: 12px;
 	color: #f38181;
 }
 
