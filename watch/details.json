@@ -422,6 +422,124 @@
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Blade_Runner"}]
 		},
+		"jiro-dreams-of-sushi-2011": {
+			"checked": "2026-12-25",
+			"genre": "Documentary, food",
+			"length": "1h 21m",
+			"creators": "Directed by David Gelb",
+			"cast": ["Jiro Ono", "Yoshikazu Ono"],
+			"synopsis": "Jiro Ono, in his eighties, runs a ten-seat sushi counter in a Tokyo subway station that earned three Michelin stars. The film follows his obsessive daily pursuit of perfection, the suppliers he relies on, and his elder son, who is waiting to take over.",
+			"critics": "Near-universal praise for a calm, beautifully shot portrait of craft and devotion that works as much as a film about work and fathers as about food.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "99%", "url": "https://www.rottentomatoes.com/m/jiro_dreams_of_sushi"},
+				{"name": "Metacritic", "value": "77", "url": "https://www.metacritic.com/movie/jiro-dreams-of-sushi/"}
+			],
+			"watch": [
+				{"service": "Prime Video", "how": "included", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
+				{"service": "Tubi, The Roku Channel, YouTube", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
+				{"service": "Kanopy, Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"}
+			],
+			"similar": [
+				{"title": "Chef's Table", "year": "2015", "why": "From the same director: each episode a portrait of an obsessive chef"},
+				{"title": "Somm", "year": "2012", "why": "Devotion and absurdly high standards, this time for the master sommelier exam"},
+				{"title": "Searching for Sugar Man", "year": "2012", "why": "Another small documentary that lands like a great story"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Jiro_Dreams_of_Sushi"}]
+		},
+		"man-on-wire-2008": {
+			"checked": "2026-12-25",
+			"genre": "Documentary",
+			"length": "1h 34m",
+			"creators": "Directed by James Marsh",
+			"cast": ["Philippe Petit", "Jean-Louis Blondeau", "Annie Allix"],
+			"synopsis": "In August 1974, French high-wire artist Philippe Petit and a small crew sneak into the unfinished World Trade Center and string a cable between the Twin Towers. Told like a heist film, with interviews, archive footage and reenactments of the planning and the walk.",
+			"critics": "Critics loved it almost without exception: thrilling, funny and poetic, and it won the Oscar for Best Documentary Feature.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "100%", "url": "https://www.rottentomatoes.com/m/man_on_wire"},
+				{"name": "Metacritic", "value": "89", "url": "https://www.metacritic.com/movie/man-on-wire/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "included", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
+				{"service": "The Roku Channel, YouTube, Tubi", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
+				{"service": "Kanopy, Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/man-on-wire"}
+			],
+			"similar": [
+				{"title": "Free Solo", "year": "2018", "why": "Another impossible feat you can barely watch, on El Capitan"},
+				{"title": "Project Nim", "year": "2011", "why": "James Marsh's next documentary, just as gripping"},
+				{"title": "The Walk", "year": "2015", "why": "Robert Zemeckis's dramatized version of the same walk"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Man_on_Wire"}]
+		},
+		"the-deer-hunter-1978": {
+			"checked": "2026-12-25",
+			"genre": "War drama",
+			"length": "3h 3m",
+			"creators": "Directed by Michael Cimino",
+			"cast": ["Robert De Niro", "Christopher Walken", "John Savage", "John Cazale", "Meryl Streep"],
+			"synopsis": "Three steelworker friends from a Pennsylvania mill town go from a big wedding and a last deer hunt to the Vietnam War, and the film follows what the war does to them and to the people waiting at home.",
+			"critics": "Hailed as a towering American film for its performances and its long, patient look at friendship and trauma; it won five Oscars including Best Picture.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "86%", "url": "https://www.rottentomatoes.com/m/the_deer_hunter"},
+				{"name": "Metacritic", "value": "90", "url": "https://www.metacritic.com/movie/the-deer-hunter/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "included, leaving around Dec 30", "url": "https://www.justwatch.com/us/movie/the-deer-hunter"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/the-deer-hunter"}
+			],
+			"similar": [
+				{"title": "Apocalypse Now", "year": "1979", "why": "The other great Vietnam film of its moment"},
+				{"title": "The Godfather Part II", "year": "1974", "why": "De Niro and John Cazale, a few years earlier"},
+				{"title": "Coming Home", "year": "1978", "why": "The same year's other Oscar-winning film about Vietnam vets coming home"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Deer_Hunter"}]
+		},
+		"swingers-1996": {
+			"checked": "2026-12-25",
+			"genre": "Comedy",
+			"length": "1h 36m",
+			"creators": "Directed by Doug Liman; written by Jon Favreau",
+			"cast": ["Jon Favreau", "Vince Vaughn", "Ron Livingston", "Heather Graham"],
+			"synopsis": "Mike, a struggling comic who moved to Los Angeles, can't get over the girlfriend he left in New York. His smooth-talking friend Trent and the guys drag him through Vegas trips, swing clubs and late-night parties, trying to get him back in the game.",
+			"critics": "A sharp, funny, low-budget breakout that made stars of Favreau and Vaughn; critics loved its dialogue and its honest take on heartbreak.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "87%", "url": "https://www.rottentomatoes.com/m/swingers"},
+				{"name": "Metacritic", "value": "71", "url": "https://www.metacritic.com/movie/swingers/"}
+			],
+			"watch": [
+				{"service": "MGM+", "how": "included", "url": "https://www.justwatch.com/us/movie/swingers"},
+				{"service": "Kanopy", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/swingers"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/swingers"}
+			],
+			"similar": [
+				{"title": "Diner", "year": "1982", "why": "The original hang-out movie: friends, talk and growing up"},
+				{"title": "Clerks", "year": "1994", "why": "Another talky, no-budget indie that launched a career"},
+				{"title": "Chef", "year": "2014", "why": "Favreau writing and starring again, warm and funny"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Swingers_(1996_film)"}]
+		},
+		"made-2001": {
+			"checked": "2026-12-25",
+			"genre": "Crime comedy",
+			"length": "1h 35m",
+			"creators": "Written and directed by Jon Favreau",
+			"cast": ["Jon Favreau", "Vince Vaughn", "Sean Combs", "Famke Janssen", "Faizon Love"],
+			"synopsis": "Bobby, a part-time boxer, and his loudmouth best friend Ricky take a job from a small-time mob boss and fly to New York to run an errand. Ricky's mouth keeps making everything worse.",
+			"critics": "More divided than Swingers, but most enjoyed Favreau and Vaughn's chemistry, and Vaughn's motor-mouthed Ricky in particular.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "69%", "url": "https://www.rottentomatoes.com/m/made"},
+				{"name": "Metacritic", "value": "62", "url": "https://www.metacritic.com/movie/made/"}
+			],
+			"watch": [
+				{"service": "Fandango at Home Free, Tubi", "how": "free with ads (Tubi leaving around Jan 1)", "url": "https://www.justwatch.com/us/movie/made"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/made"}
+			],
+			"similar": [
+				{"title": "Go", "year": "1999", "why": "Doug Liman's next one after Swingers: one wild night, three stories"},
+				{"title": "Get Shorty", "year": "1995", "why": "Small-time crooks, big talk, very funny"},
+				{"title": "Chef", "year": "2014", "why": "Favreau and friends again, much sunnier"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Made_(2001_film)"}]
+		},
 		"dark-2017": {
 			"checked": "2026-12-25",
 			"genre": "Time-travel mystery thriller (German)",
