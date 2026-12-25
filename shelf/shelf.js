@@ -11,7 +11,20 @@
    "link" overrides the "where to watch / find it" link; by default it's cfg.find + the title.
    Sam's controls: open the page once with ?me on his phone (?notme hides them). Every unrated item
    gets 5 stars (seen it: rate it), a skip button (not interested) and, on suggestions, an add
-   button. Each drafts a Telegram message to Sal, who updates list.json from it. */
+   button. Each drafts a Telegram message to Sal, who updates list.json from it.
+
+   Info panel: tapping an item opens a panel (bottom sheet on phones, side panel on wider screens)
+   built from the item plus its entry in cfg.details (that page's details.json, optional):
+   {
+     "updated": "YYYY-MM-DD",
+     "items": { "<slug>": { "checked": "YYYY-MM-DD", "genre", "length", "creators", "cast": [],
+                "synopsis", "critics", "scores": [{ "name", "value", "url" }],
+                "watch": [{ "service", "how", "url" }], "similar": [{ "title", "year", "why" }],
+                "links": [{ "label", "url" }] } }
+   }
+   <slug> is the title, lowercased, non-letters/digits turned into "-", plus "-" and the first
+   four-digit year if there is one: "The Expanse" 2015–2022 → "the-expanse-2015". All text is set
+   with textContent and only https links are rendered. Deep link: /watch/#item=<slug>. */
 (function () {
 	var cfg = window.SHELF;
 	var params = new URLSearchParams(location.search);
@@ -43,14 +56,50 @@
 		return it.title + (it.year ? " (" + String(it.year).split(/[–-]/)[0] + ")" : "");
 	}
 
+	function slug(it) {
+		var y = String(it.year || "").match(/\d{4}/);
+		var s = String(it.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+		return y ? s + "-" + y[0] : s;
+	}
+
+	function safeUrl(u) {
+		return typeof u === "string" && /^https:\/\//i.test(u) ? u : "";
+	}
+
+	function link(text, href, cls) {
+		var a = el("a", cls || "shelf-find", text);
+		a.href = href;
+		a.target = "_blank";
+		a.rel = "noopener";
+		return a;
+	}
+
+	var details = {};
+	var bySlug = {};
+
 	function row(it, isSuggestion) {
 		var li = el("li", "shelf-item");
 		li.dataset.status = isSuggestion ? "suggestion" : (it.status || "todo");
 		li.dataset.search = [it.title, it.by, it.kind, it.where, it.why, it.note].join(" ").toLowerCase();
+		bySlug[slug(it)] = { it: it, suggestion: isSuggestion };
 
 		var body = el("div", "shelf-body");
+		body.setAttribute("role", "button");
+		body.tabIndex = 0;
+		body.setAttribute("aria-label", "More about " + it.title);
+		body.addEventListener("click", function (e) {
+			if (e.target.closest("a, button")) return;
+			openPanel(it, isSuggestion, true);
+		});
+		body.addEventListener("keydown", function (e) {
+			if ((e.key === "Enter" || e.key === " ") && e.target === body) {
+				e.preventDefault();
+				openPanel(it, isSuggestion, true);
+			}
+		});
 		var title = el("span", "recipe-list-title", it.title);
 		if (it.status === "now") title.appendChild(el("span", "recipe-flag", cfg.nowLabel));
+		title.appendChild(el("span", "shelf-more", "›"));
 		body.appendChild(title);
 
 		var m = el("span", "recipe-list-meta", [it.year, it.kind, it.by, it.where].filter(Boolean).join(" · "));
@@ -180,6 +229,209 @@
 		if (note) note.focus();
 	}
 
+	/* ---- Info panel ---- */
+	var backdrop = el("div", "shelf-backdrop");
+	var panel = el("aside", "shelf-panel");
+	panel.setAttribute("role", "dialog");
+	panel.setAttribute("aria-modal", "true");
+	panel.setAttribute("aria-hidden", "true");
+	panel.tabIndex = -1;
+	document.body.appendChild(backdrop);
+	document.body.appendChild(panel);
+	var openSlug = null, pushed = false, lastFocus = null;
+
+	function section(parent, heading) {
+		var s = el("section", "shelf-panel-section");
+		if (heading) s.appendChild(el("h3", null, heading));
+		parent.appendChild(s);
+		return s;
+	}
+
+	function sendToSal(text) {
+		window.open("https://t.me/share/url?url=" + encodeURIComponent(location.origin + location.pathname) +
+			"&text=" + encodeURIComponent(text), "_blank");
+	}
+
+	function fill(it, isSuggestion) {
+		var d = (details.items || {})[slug(it)] || {};
+		panel.textContent = "";
+
+		var head = el("div", "shelf-panel-head");
+		var close = el("button", "shelf-panel-close", "×");
+		close.type = "button";
+		close.setAttribute("aria-label", "Close");
+		close.addEventListener("click", function () { closePanel(true); });
+		head.appendChild(el("p", "shelf-panel-kicker", [it.kind, it.year].filter(Boolean).join(" · ")));
+		head.appendChild(close);
+		panel.appendChild(head);
+
+		var h = el("h2", "shelf-panel-title", it.title);
+		h.id = "shelf-panel-title";
+		panel.setAttribute("aria-labelledby", h.id);
+		panel.appendChild(h);
+		var who = d.creators || it.by;
+		if (who) panel.appendChild(el("p", "shelf-panel-by", who));
+
+		// Where it stands on Sam's list
+		var st = el("div", "shelf-panel-status");
+		if (isSuggestion) st.appendChild(el("span", "shelf-chip", "Sal's suggestion"));
+		else if (it.status === "now") st.appendChild(el("span", "shelf-chip is-now", cfg.nowLabel));
+		else if (it.status === "done") {
+			st.appendChild(el("span", "shelf-chip", cfg.verb + (it.done ? " " + it.done : "")));
+			if (it.stars) st.appendChild(el("span", "shelf-stars", stars(it.stars)));
+		} else st.appendChild(el("span", "shelf-chip", "On the list" + (it.added ? " since " + it.added : "")));
+		panel.appendChild(st);
+		if (it.status === "done" && it.note) panel.appendChild(el("p", "shelf-panel-note", "“" + it.note + "”"));
+		if (it.why) {
+			var w = section(panel, isSuggestion ? "Why Sal picked it" : "Why it's here");
+			w.appendChild(el("p", null, it.why));
+		}
+
+		if (me) {
+			var ctl = el("div", "shelf-panel-controls");
+			ctl.appendChild(controls(ctl, it, isSuggestion));
+			panel.appendChild(ctl);
+		}
+
+		var facts = [d.genre, d.length].filter(Boolean).join(" · ");
+		if (facts || (d.cast && d.cast.length)) {
+			var f = section(panel, null);
+			if (facts) f.appendChild(el("p", "shelf-panel-facts", facts));
+			if (d.cast && d.cast.length) f.appendChild(el("p", "shelf-panel-cast", "With " + d.cast.join(", ")));
+		}
+
+		if (d.synopsis) section(panel, "The story").appendChild(el("p", null, d.synopsis));
+
+		if (d.critics || (d.scores && d.scores.length)) {
+			var c = section(panel, "What critics say");
+			if (d.critics) c.appendChild(el("p", null, d.critics));
+			if (d.scores && d.scores.length) {
+				var sc = el("div", "shelf-scores");
+				d.scores.forEach(function (s) {
+					var inner = el("span", "shelf-score");
+					inner.appendChild(el("b", null, s.value));
+					inner.appendChild(document.createTextNode(" " + s.name));
+					var u = safeUrl(s.url);
+					if (u) {
+						var a = link("", u, "shelf-score-link");
+						a.appendChild(inner);
+						sc.appendChild(a);
+					} else sc.appendChild(inner);
+				});
+				c.appendChild(sc);
+			}
+		}
+
+		var wh = section(panel, cfg.whereLabel || cfg.findLabel);
+		if (d.watch && d.watch.length) {
+			var ul = el("ul", "shelf-watch list-unstyled");
+			d.watch.forEach(function (x) {
+				var li = el("li");
+				var u = safeUrl(x.url);
+				if (u) li.appendChild(link(x.service, u));
+				else li.appendChild(el("span", null, x.service));
+				if (x.how) li.appendChild(el("span", "shelf-how", " · " + x.how));
+				ul.appendChild(li);
+			});
+			wh.appendChild(ul);
+		} else if (it.where) wh.appendChild(el("p", null, it.where));
+		var find = safeUrl(it.link) || (cfg.find ? cfg.find + encodeURIComponent(it.title) : "");
+		var fp = el("p", "shelf-panel-small");
+		if (d.checked) fp.appendChild(document.createTextNode("Checked " + d.checked + ". "));
+		if (find) fp.appendChild(link((cfg.findName ? "Search " + cfg.findName : cfg.findLabel) + " ↗", find));
+		if (fp.childNodes.length) wh.appendChild(fp);
+
+		if (d.similar && d.similar.length) {
+			var sm = section(panel, "If you like this");
+			var sl = el("ul", "shelf-similar list-unstyled");
+			d.similar.forEach(function (x) {
+				var li = el("li");
+				var nm = x.title + (x.year ? " (" + x.year + ")" : "");
+				var t = el("div", "shelf-similar-title");
+				var known = bySlug[slug(x)];
+				if (known) {
+					var b = el("button", "shelf-linklike", nm);
+					b.type = "button";
+					b.addEventListener("click", function () { openPanel(known.it, known.suggestion, false); });
+					t.appendChild(b);
+				} else t.appendChild(el("span", null, nm));
+				if (me && !known) {
+					var add = el("button", "shelf-mini", "+ List");
+					add.type = "button";
+					add.title = "Add to my list";
+					add.addEventListener("click", function () { sendToSal("Add to my " + cfg.listName + " list: " + nm); });
+					t.appendChild(add);
+				}
+				li.appendChild(t);
+				if (x.why) li.appendChild(el("span", "shelf-why", x.why));
+				sl.appendChild(li);
+			});
+			sm.appendChild(sl);
+		}
+
+		if (d.links && d.links.length) {
+			var lk = el("p", "shelf-panel-links");
+			d.links.forEach(function (x) {
+				var u = safeUrl(x.url);
+				if (!u) return;
+				if (lk.childNodes.length) lk.appendChild(document.createTextNode(" · "));
+				lk.appendChild(link(x.label + " ↗", u));
+			});
+			if (lk.childNodes.length) panel.appendChild(lk);
+		}
+
+		if (!d.synopsis) panel.appendChild(el("p", "shelf-panel-small", "More details coming soon."));
+		panel.scrollTop = 0;
+	}
+
+	function openPanel(it, isSuggestion, push) {
+		var s = slug(it);
+		fill(it, isSuggestion);
+		if (!openSlug) lastFocus = document.activeElement;
+		var hash = "#item=" + s;
+		if (push && location.hash !== hash) {
+			history[openSlug && pushed ? "replaceState" : "pushState"](null, "", location.pathname + location.search + hash);
+			pushed = true;
+		} else if (!push && openSlug && location.hash !== hash) {
+			history.replaceState(null, "", location.pathname + location.search + hash);
+		}
+		openSlug = s;
+		document.body.classList.add("shelf-open");
+		panel.setAttribute("aria-hidden", "false");
+		requestAnimationFrame(function () { panel.classList.add("is-open"); backdrop.classList.add("is-open"); });
+		panel.focus({ preventScroll: true });
+	}
+
+	function closePanel(fromUser) {
+		if (!openSlug) return;
+		openSlug = null;
+		panel.classList.remove("is-open");
+		backdrop.classList.remove("is-open");
+		panel.setAttribute("aria-hidden", "true");
+		document.body.classList.remove("shelf-open");
+		var old = document.querySelector(".shelf-form");
+		if (old) old.remove();
+		if (fromUser) {
+			if (pushed) history.back();
+			else history.replaceState(null, "", location.pathname + location.search + (filter === "todo" ? "" : "#" + filter));
+		}
+		pushed = false;
+		if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+	}
+
+	function itemFromHash() {
+		var m = location.hash.match(/^#item=(.+)$/);
+		return m ? bySlug[decodeURIComponent(m[1])] : null;
+	}
+
+	backdrop.addEventListener("click", function () { closePanel(true); });
+	document.addEventListener("keydown", function (e) { if (e.key === "Escape" && openSlug) closePanel(true); });
+	window.addEventListener("popstate", function () {
+		var hit = itemFromHash();
+		if (hit) openPanel(hit.it, hit.suggestion, false);
+		else { pushed = false; closePanel(false); }
+	});
+
 	function apply() {
 		var q = box.value.trim().toLowerCase();
 		var shown = 0;
@@ -195,9 +447,16 @@
 		empty.hidden = shown > 0;
 	}
 
-	fetch(cfg.file + "?v=" + Date.now())
-		.then(function (r) { return r.json(); })
-		.then(function (data) {
+	var getDetails = cfg.details
+		? fetch(cfg.details + "?v=" + Date.now())
+			.then(function (r) { return r.ok ? r.json() : {}; })
+			.catch(function () { return {}; })
+		: Promise.resolve({});
+
+	Promise.all([fetch(cfg.file + "?v=" + Date.now()).then(function (r) { return r.json(); }), getDetails])
+		.then(function (both) {
+			var data = both[0];
+			details = both[1] || {};
 			var items = data.items || [];
 			// In progress first, then to-do (newest added first), then done (most recent first)
 			var rank = { now: 0, todo: 1, done: 2 };
@@ -224,6 +483,8 @@
 			if (counts[start] !== undefined) filter = start;
 			chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.filter === filter ? "true" : "false"); });
 			apply();
+			var hit = itemFromHash();
+			if (hit) openPanel(hit.it, hit.suggestion, false);
 		});
 
 	box.addEventListener("input", apply);

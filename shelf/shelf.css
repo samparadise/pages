@@ -192,6 +192,268 @@
 	color: #9e9e9e;
 }
 
+/* Tappable rows that open the info panel */
+.shelf-body[role="button"] {
+	cursor: pointer;
+	border-radius: 6px;
+	outline-offset: 4px;
+}
+
+.shelf-body[role="button"]:hover .recipe-list-title {
+	color: #95e1d3;
+}
+
+.shelf-more {
+	margin-left: 6px;
+	color: #6b6b6b;
+	font-weight: 400;
+}
+
+/* Info panel: side panel on wide screens, bottom sheet on phones */
+.shelf-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.55);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.2s ease;
+	z-index: 1040;
+}
+
+.shelf-backdrop.is-open {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.shelf-panel {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: min(460px, 100%);
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	padding: 18px 24px 40px;
+	background: #161616;
+	border-left: 1px solid #2c2c2c;
+	color: #e0e0e0;
+	transform: translateX(100%);
+	visibility: hidden;
+	transition: transform 0.25s ease, visibility 0s linear 0.25s;
+	z-index: 1050;
+	outline: none;
+}
+
+.shelf-panel.is-open {
+	transform: none;
+	visibility: visible;
+	transition: transform 0.25s ease;
+}
+
+@media (max-width: 640px) {
+	.shelf-panel {
+		top: auto;
+		left: 0;
+		width: 100%;
+		max-height: 88vh;
+		border-left: 0;
+		border-top: 1px solid #2c2c2c;
+		border-radius: 16px 16px 0 0;
+		padding: 10px 20px calc(32px + env(safe-area-inset-bottom));
+		transform: translateY(100%);
+	}
+
+	.shelf-panel::before {
+		content: "";
+		display: block;
+		width: 40px;
+		height: 4px;
+		margin: 0 auto 10px;
+		border-radius: 2px;
+		background: #444;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.shelf-panel,
+	.shelf-backdrop {
+		transition: none;
+	}
+}
+
+body.shelf-open {
+	overflow: hidden;
+}
+
+.shelf-panel-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.shelf-panel-kicker {
+	margin: 0;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.8rem;
+	color: #9e9e9e;
+	text-transform: uppercase;
+}
+
+.shelf-panel-close {
+	background: none;
+	border: 0;
+	font-size: 1.8rem;
+	line-height: 1;
+	color: #9e9e9e;
+	cursor: pointer;
+	padding: 0 4px;
+}
+
+.shelf-panel-close:hover {
+	color: #fff;
+}
+
+.shelf-panel-title {
+	font-size: 1.6rem;
+	font-weight: 800;
+	margin: 4px 0 2px;
+	color: #fff;
+}
+
+.shelf-panel-by {
+	margin: 0 0 10px;
+	color: #bdbdbd;
+}
+
+.shelf-panel-status {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.shelf-chip {
+	font-size: 0.75rem;
+	font-weight: 700;
+	padding: 2px 10px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	color: #bdbdbd;
+}
+
+.shelf-chip.is-now {
+	border-color: #95e1d3;
+	color: #95e1d3;
+}
+
+.shelf-panel-note {
+	margin: 8px 0 0;
+	font-style: italic;
+	color: #cfcfcf;
+}
+
+.shelf-panel-controls {
+	margin-top: 12px;
+}
+
+.shelf-panel-controls .shelf-controls {
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.shelf-panel-section {
+	margin-top: 18px;
+}
+
+.shelf-panel-section h3 {
+	font-size: 0.8rem;
+	font-weight: 800;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #ffe66d;
+	margin: 0 0 6px;
+}
+
+.shelf-panel-section p {
+	margin: 0 0 6px;
+	line-height: 1.5;
+}
+
+.shelf-panel-facts {
+	color: #cfcfcf;
+}
+
+.shelf-panel-cast {
+	font-size: 0.92rem;
+	color: #9e9e9e;
+}
+
+.shelf-scores {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 6px;
+}
+
+.shelf-score {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 6px;
+	background: #1f1f1f;
+	border: 1px solid #333;
+	font-size: 0.85rem;
+	color: #bdbdbd;
+}
+
+.shelf-score b {
+	color: #fff;
+}
+
+.shelf-score-link {
+	text-decoration: none;
+}
+
+.shelf-score-link:hover .shelf-score {
+	border-color: #95e1d3;
+}
+
+.shelf-watch li,
+.shelf-similar li {
+	padding: 4px 0;
+}
+
+.shelf-how {
+	color: #9e9e9e;
+}
+
+.shelf-similar-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 700;
+}
+
+.shelf-linklike {
+	background: none;
+	border: 0;
+	padding: 0;
+	font: inherit;
+	color: #95e1d3;
+	cursor: pointer;
+	text-align: left;
+}
+
+.shelf-panel-small {
+	font-size: 0.8rem;
+	color: #7a7a7a;
+}
+
+.shelf-panel-links {
+	margin-top: 22px;
+	font-size: 0.85rem;
+}
+
 .shelf-updated {
 	margin-top: 32px;
 	font-family: "Cutive Mono", monospace;

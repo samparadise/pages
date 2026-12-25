@@ -6,12 +6,12 @@
 		{"title": "The Only Living Pickpocket in New York", "year": "2026", "kind": "Movie", "by": "Noah Segan", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Fantastic. Recommend."},
 		{"title": "Serenity", "year": "2005", "kind": "Movie", "by": "Joss Whedon", "status": "done", "done": "2026-12-24", "stars": 4, "note": "Fun."},
 		{"title": "Upgrade", "year": "2018", "kind": "Movie", "by": "Leigh Whannell", "where": "Netflix, or rent on Amazon", "why": "Revenge sci-fi: an AI chip does the fighting.", "added": "2026-12-11", "status": "todo"},
-		{"title": "Paradise", "kind": "TV", "where": "Hulu", "added": "2026-05-06", "status": "todo"},
-		{"title": "Mr Inbetween", "kind": "TV", "added": "2026-05-06", "status": "todo"},
-		{"title": "Industry", "kind": "TV", "where": "HBO Max", "added": "2026-05-06", "status": "todo"},
+		{"title": "Paradise", "year": "2025–", "kind": "TV", "where": "Hulu", "added": "2026-05-06", "status": "todo"},
+		{"title": "Mr Inbetween", "year": "2018–2021", "kind": "TV", "where": "Hulu", "added": "2026-05-06", "status": "todo"},
+		{"title": "Industry", "year": "2020–", "kind": "TV", "where": "HBO Max", "added": "2026-05-06", "status": "todo"},
 		{"title": "You Can See Everything", "year": "2026", "kind": "Documentary", "where": "Saw it in the theater", "status": "done", "done": "2026-12-11", "stars": 3, "note": "Good, not great. Seemed like it had an agenda. Interesting if you don't know the story."},
-		{"title": "Severance", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Awesome."},
-		{"title": "Pluribus", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Very good."}
+		{"title": "Severance", "year": "2022–", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Awesome."},
+		{"title": "Pluribus", "year": "2025–", "kind": "TV", "where": "Apple TV", "status": "done", "done": "2026-11-21", "note": "Very good."}
 	],
 	"suggestions": [
 		{"title": "The Night Of", "year": "2016", "kind": "TV", "where": "HBO Max", "why": "More Turturro in New York: an eight-part crime story where he plays a scrappy, eczema-plagued defense lawyer. Since you loved Pickpocket."},
