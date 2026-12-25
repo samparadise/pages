@@ -1,0 +1,290 @@
+{
+	"updated": "2026-12-25",
+	"items": {
+		"hyperion-1989": {
+			"checked": "2026-12-25",
+			"genre": "Space opera",
+			"pages": "482 pages (Bantam paperback)",
+			"published": "1989, Doubleday",
+			"formats": "Paperback, Kindle, audiobook (full cast incl. Marc Vietor and Victor Bevine, 20h 44m)",
+			"synopsis": "On the eve of an interstellar war, seven strangers are sent on a last pilgrimage to the remote world of Hyperion, home of the Time Tombs and a lethal creature called the Shrike. As they travel, each one tells the story of what ties them to the planet, and together the stories make up a frame narrative modeled on The Canterbury Tales.",
+			"critics": "Widely counted among the great modern science fiction novels; it won both the Hugo and the Locus Award for best SF novel in 1990.",
+			"scores": [{"name": "Goodreads", "value": "4.28", "url": "https://www.goodreads.com/book/show/77566.Hyperion"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=hyperion+dan+simmons"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B004G60EHS"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/hyperion-dan-simmons/91c9fa80587a0c0b"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Hyperion-Audiobook/B002V5BLIW"}
+			],
+			"similar": [
+				{"title": "Dune", "year": "1965", "why": "The other huge, layered space epic of religion, empire and prophecy"},
+				{"title": "A Fire Upon the Deep", "year": "1992", "why": "Galaxy-spanning, idea-packed space opera that also won the Hugo"},
+				{"title": "Revelation Space", "year": "2000", "why": "Dark, gothic space opera built around an ancient mystery"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)"}]
+		},
+		"lonesome-dove-1985": {
+			"checked": "2026-12-25",
+			"genre": "Western",
+			"pages": "960 pages (Pocket Books paperback)",
+			"published": "1985, Simon & Schuster",
+			"formats": "Paperback, Kindle, audiobook (read by Will Patton, 35h 49m)",
+			"synopsis": "Two retired Texas Rangers, the talkative Gus McCrae and the stern Woodrow Call, are scraping by in a sleepy border town when they decide to drive a cattle herd north to unsettled Montana. The long trail brings together a large cast of cowboys, outlaws and settlers, and the book tells their story with humor and real heartbreak.",
+			"critics": "Often called the greatest Western novel ever written; it won the 1986 Pulitzer Prize for Fiction.",
+			"scores": [{"name": "Goodreads", "value": "4.61", "url": "https://www.goodreads.com/book/show/256008.Lonesome_Dove"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=lonesome+dove+mcmurtry"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B003NE6HD4"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/lonesome-dove-a-novel-larry-mcmurtry/f986a0857f3eba28"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Lonesome-Dove-Audiobook/B0FL8719VQ"}
+			],
+			"similar": [
+				{"title": "Blood Meridian", "year": "1985", "why": "The same year's other great Western, far darker and more violent"},
+				{"title": "True Grit", "year": "1968", "why": "Funny, tough frontier adventure with an unforgettable narrator"},
+				{"title": "All the Pretty Horses", "year": "1992", "why": "Young Texas cowboys riding into Mexico; lyrical and sad"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lonesome_Dove"}]
+		},
+		"the-master-and-margarita-1967": {
+			"checked": "2026-12-25",
+			"genre": "Satirical fantasy",
+			"pages": "372 pages (Vintage paperback, Burgin & O'Connor translation)",
+			"published": "Written in Russian 1928–1940; first published, censored, in 1966–67; widely read English translation by Pevear & Volokhonsky (Penguin, 1997)",
+			"formats": "Paperback, Kindle, audiobook (read by Julian Rhind-Tutt, 16h 52m, or George Guidall, 17h 4m)",
+			"synopsis": "The Devil arrives in 1930s Moscow as a foreign professor of black magic, with a retinue that includes a huge talking cat, and turns the city's literary and bureaucratic elite upside down. Alongside this runs the story of a persecuted writer, his devoted lover Margarita, and his novel about Pontius Pilate.",
+			"critics": "Regarded as one of the great Russian novels of the 20th century; Bulgakov wrote it in secret under Stalin and it went unpublished until more than 25 years after his death.",
+			"scores": [{"name": "Goodreads", "value": "4.27", "url": "https://www.goodreads.com/book/show/117833.The_Master_and_Margarita"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=master+and+margarita+bulgakov"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B0DPB11N7B"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/the-master-and-margarita-50th-anniversary-edition-penguin-classics-deluxe-edition-mikhail-bulgakov/f8cf4af8e2e3ef16"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/The-Master-and-Margarita-Audiobook/B002V02KPU"}
+			],
+			"similar": [
+				{"title": "Dead Souls", "year": "1842", "why": "Gogol's grotesque, very funny Russian satire, a clear influence on Bulgakov"},
+				{"title": "The Trial", "year": "1925", "why": "A nightmarish, absurd collision between one man and faceless authority"},
+				{"title": "The Satanic Verses", "year": "1988", "why": "Supernatural satire of religion and power with a devilish streak"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita"}]
+		},
+		"fear-and-loathing-in-las-vegas-1971": {
+			"checked": "2026-12-25",
+			"genre": "Gonzo journalism",
+			"pages": "204 pages (Vintage paperback)",
+			"published": "Serialized in Rolling Stone, November 1971; book 1972, Random House, illustrated by Ralph Steadman",
+			"formats": "Paperback, Kindle, audiobook (read by Ron McLarty, 6h)",
+			"synopsis": "Journalist Raoul Duke and his attorney Dr. Gonzo drive to Las Vegas, supposedly to cover a desert motorcycle race, with a trunk full of every drug they can find. What follows is a paranoid, hilarious and sometimes bleak binge through the casinos, and with it a eulogy for the hopes of the 1960s.",
+			"critics": "Thompson's best-known book and the defining work of gonzo journalism; early critics were split, but it's now treated as an American classic.",
+			"scores": [{"name": "Goodreads", "value": "4.06", "url": "https://www.goodreads.com/book/show/7745.Fear_and_Loathing_in_Las_Vegas"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=fear+and+loathing+in+las+vegas+thompson"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B003WUYQG4"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/fear-and-loathing-in-las-vegas-a-savage-journey-to-the-heart-of-the-american-dream-hunter-s-thompson/7ab47e7f75592614"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Fear-and-Loathing-in-Las-Vegas-Audiobook/B002V5B68M"}
+			],
+			"similar": [
+				{"title": "Fear and Loathing: On the Campaign Trail '72", "year": "1973", "why": "Thompson takes the gonzo method to a presidential race"},
+				{"title": "Dispatches", "year": "1977", "why": "Michael Herr's feverish, first-person account of Vietnam"},
+				{"title": "Naked Lunch", "year": "1959", "why": "The wildest drug-soaked American book before Thompson's"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Fear_and_Loathing_in_Las_Vegas"}]
+		},
+		"the-catcher-in-the-rye-1951": {
+			"checked": "2026-12-25",
+			"genre": "Coming-of-age novel",
+			"pages": "277 pages (Back Bay paperback)",
+			"published": "July 16, 1951, Little, Brown",
+			"formats": "Paperback, Kindle (no official audiobook on Audible)",
+			"synopsis": "Sixteen-year-old Holden Caulfield has just been expelled from prep school and spends a few aimless days in New York City before facing his parents. He narrates in a voice that is funny, bitter and lonely, raging at the phonies of the adult world while trying to hold on to something real.",
+			"critics": "One of the most famous American novels, with more than 65 million copies sold; it's on Time's and the Modern Library's best-novel lists, and for decades was among the most challenged books in US schools.",
+			"scores": [{"name": "Goodreads", "value": "3.80", "url": "https://www.goodreads.com/book/show/5107.The_Catcher_in_the_Rye"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=catcher+in+the+rye+salinger"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B07V8HFMTR"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/the-catcher-in-the-rye-j-d-salinger/23b672c993f96a10"}
+			],
+			"similar": [
+				{"title": "Franny and Zooey", "year": "1961", "why": "More Salinger: the Glass family and the same spiritual unease"},
+				{"title": "A Separate Peace", "year": "1959", "why": "Prep-school friendship, envy and lost innocence"},
+				{"title": "The Bell Jar", "year": "1963", "why": "A sharp, darkly funny young narrator falling apart in New York"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Catcher_in_the_Rye"}]
+		},
+		"hell-s-angels-1966": {
+			"checked": "2026-12-25",
+			"genre": "Gonzo journalism",
+			"pages": "348 pages (Ballantine paperback)",
+			"published": "1966–67, Random House (sources differ on the year)",
+			"formats": "Paperback, Kindle, audiobook (read by Scott Sowers, 10h 39m)",
+			"synopsis": "Thompson spent about a year riding and drinking with the Hells Angels in San Francisco and Oakland, and this is his first-hand account of the club at the height of its notoriety. He sets their real lives against the panic the press built up around them, until the relationship finally turns violent.",
+			"critics": "Thompson's first book and the one that made his name; reviews were strongly positive, though its handling of a gang rape was later criticized.",
+			"scores": [{"name": "Goodreads", "value": "3.97", "url": "https://www.goodreads.com/book/show/78485.Hell_s_Angels"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=hell%27s+angels+hunter+thompson"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B008IU9IVG"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/hell-s-angels-a-strange-and-terrible-saga-hunter-s-thompson/8cef9762a68729b1"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Hells-Angels-Audiobook/B007SN2HF8"}
+			],
+			"similar": [
+				{"title": "In Cold Blood", "year": "1966", "why": "The same year's landmark nonfiction novel about American violence"},
+				{"title": "Dispatches", "year": "1977", "why": "Raw, immersive reporting from inside a dangerous world"},
+				{"title": "Slouching Towards Bethlehem", "year": "1968", "why": "Didion's sharp-eyed essays on 1960s California falling apart"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hell%27s_Angels_(book)"}]
+		},
+		"leviathan-wakes-2011": {
+			"checked": "2026-12-25",
+			"genre": "Space opera",
+			"pages": "561 pages (Orbit paperback)",
+			"published": "June 2011, Orbit",
+			"formats": "Paperback, Kindle, audiobook (read by Jefferson Mays, 20h 56m)",
+			"synopsis": "Humanity has colonized the solar system, and Earth, Mars and the Belt are close to war. Jim Holden, executive officer of an ice-hauling ship, finds an abandoned vessel and suddenly holds a secret worth killing for. On Ceres, a burned-out detective named Miller is hunting a missing young woman, and the two cases turn out to be connected.",
+			"critics": "Book one of The Expanse (James S. A. Corey is the pen name of Daniel Abraham and Ty Franck); a finalist for the 2012 Hugo and Locus awards.",
+			"scores": [{"name": "Goodreads", "value": "4.31", "url": "https://www.goodreads.com/book/show/8855321-leviathan-wakes"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=leviathan+wakes+corey"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B0047Y171G"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/leviathan-wakes-james-s-a-corey/85370f589f2ef59f"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Leviathan-Wakes-Audiobook/B073H9PF2D"}
+			],
+			"similar": [
+				{"title": "Revelation Space", "year": "2000", "why": "Hard-edged space opera with a creeping cosmic mystery"},
+				{"title": "Altered Carbon", "year": "2002", "why": "Noir detective story in a hard SF future, like Miller's half of the book"},
+				{"title": "The Mote in God's Eye", "year": "1974", "why": "Classic first-contact thriller with realistic ships and politics"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Leviathan_Wakes"}]
+		},
+		"one-hundred-years-of-solitude-1967": {
+			"checked": "2026-12-25",
+			"genre": "Magical realism",
+			"pages": "417 pages (Harper paperback, Rabassa translation)",
+			"published": "1967, Editorial Sudamericana, Buenos Aires; English translation by Gregory Rabassa, 1970",
+			"formats": "Paperback, Kindle, audiobook (read by John Lee, 14h 4m)",
+			"synopsis": "Over seven generations, the Buendía family founds, rules and haunts the isolated town of Macondo, where miracles and ghosts are part of everyday life. The novel follows their loves, wars and obsessions as the outside world slowly closes in.",
+			"critics": "García Márquez's masterpiece and a defining book of the Latin American Boom, with more than 50 million copies sold; it won the Rómulo Gallegos Prize, and he won the Nobel in 1982.",
+			"scores": [{"name": "Goodreads", "value": "4.12", "url": "https://www.goodreads.com/book/show/320.One_Hundred_Years_of_Solitude"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=one+hundred+years+of+solitude+marquez"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B0BFK4THKQ"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/one-hundred-years-of-solitude-gabriel-garcia-marquez/29a31d33543e8540"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/One-Hundred-Years-of-Solitude-Audiobook/B00EF8DG68"}
+			],
+			"similar": [
+				{"title": "Pedro Páramo", "year": "1955", "why": "Short, haunting ghost-town novel that inspired García Márquez"},
+				{"title": "The House of the Spirits", "year": "1982", "why": "Multi-generation family saga steeped in magical realism"},
+				{"title": "Love in the Time of Cholera", "year": "1985", "why": "García Márquez again, warmer and more romantic"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude"}]
+		},
+		"the-son-2013": {
+			"checked": "2026-12-25",
+			"genre": "Western family saga",
+			"pages": "592 pages (Ecco hardcover)",
+			"published": "May 28, 2013, Ecco",
+			"formats": "Hardcover, paperback, Kindle, audiobook (read by Will Patton, Kate Mulgrew, Scott Shepherd and Clifton Collins, 17h 48m)",
+			"synopsis": "The story of a Texas dynasty told through three voices across 150 years. Eli McCullough is taken captive by Comanches as a boy in the 1840s, his son Peter is troubled by how the family's land was won, and his great-granddaughter Jeanne Anne runs an oil empire in the late 20th century.",
+			"critics": "Praised as a sweeping, brutal epic of Texas; it was a finalist for the 2014 Pulitzer Prize for Fiction and became a 2017 TV series with Pierce Brosnan.",
+			"scores": [{"name": "Goodreads", "value": "4.04", "url": "https://www.goodreads.com/book/show/15938846-the-son"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=the+son+philipp+meyer"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B009NF6YLM"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/the-son-philipp-meyer/872d40fab06bed26"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/The-Son-Audiobook/B00CICMBTG"}
+			],
+			"similar": [
+				{"title": "Blood Meridian", "year": "1985", "why": "Unflinching violence on the Texas-Mexico frontier"},
+				{"title": "Empire of the Summer Moon", "year": "2010", "why": "Nonfiction history of the Comanches and the fight for Texas"},
+				{"title": "News of the World", "year": "2016", "why": "A girl returned from Kiowa captivity, crossing 1870s Texas"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Son_(Meyer_novel)"}]
+		},
+		"project-hail-mary-2021": {
+			"checked": "2026-12-25",
+			"genre": "Hard science fiction",
+			"pages": "476 pages (Ballantine hardcover)",
+			"published": "May 4, 2021, Ballantine Books",
+			"formats": "Hardcover, paperback, Kindle, audiobook (read by Ray Porter, 16h 10m)",
+			"synopsis": "A man wakes up alone on a spaceship far from Earth with no memory of who he is or why he's there. Bit by bit he works out that he's a schoolteacher turned scientist, sent on a last-ditch mission to save humanity from a microbe that is dimming the Sun, and that he may not be the only one out there.",
+			"critics": "A huge popular hit and Weir's best-reviewed novel; it won the 2021 Goodreads Choice Award for science fiction and the Audie for Audiobook of the Year, and was a 2022 Hugo finalist. The film came out in March 2026.",
+			"scores": [{"name": "Goodreads", "value": "4.51", "url": "https://www.goodreads.com/book/show/54493401-project-hail-mary"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=project+hail+mary+weir"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B08FHBV4ZX"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/project-hail-mary-a-novel-andy-weir/00f52c9d7f2ed7f2"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Project-Hail-Mary-Audiobook/B08G9PRS1K"}
+			],
+			"similar": [
+				{"title": "The Martian", "year": "2011", "why": "Weir's first book: science-driven survival with a wisecracking hero"},
+				{"title": "Children of Time", "year": "2015", "why": "Big-idea SF about meeting a truly alien intelligence"},
+				{"title": "Rendezvous with Rama", "year": "1973", "why": "Classic hard SF about exploring an alien mystery"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Project_Hail_Mary"}]
+		},
+		"ham-on-rye-1982": {
+			"checked": "2026-12-25",
+			"genre": "Semi-autobiographical novel",
+			"pages": "288 pages (Ecco paperback)",
+			"published": "September 1982, Black Sparrow Press",
+			"formats": "Paperback, Kindle, audiobook (read by Christian Baskous, 7h 38m)",
+			"synopsis": "Bukowski's alter ego Henry Chinaski grows up in Depression-era Los Angeles with a brutal father, a face scarred by acne and a growing taste for drink. The book follows him from early childhood through an angry, lonely adolescence, told in blunt prose that is often very funny.",
+			"critics": "Often called Bukowski's best novel; a cult favorite rather than a prize-winner.",
+			"scores": [{"name": "Goodreads", "value": "4.13", "url": "https://www.goodreads.com/book/show/38501.Ham_on_Rye"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=ham+on+rye+bukowski"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B000SEHJGQ"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/ham-on-rye-a-novel-charles-bukowski/f5a7d4e0a23445ac"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Ham-on-Rye-Audiobook/B00E65HTJA"}
+			],
+			"similar": [
+				{"title": "Ask the Dust", "year": "1939", "why": "John Fante's LA novel, which Bukowski championed as a major influence"},
+				{"title": "Post Office", "year": "1971", "why": "Chinaski as an adult, grinding through a postal job"},
+				{"title": "Factotum", "year": "1975", "why": "More Chinaski, drifting from one dead-end job to the next"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ham_on_Rye"}]
+		},
+		"a-confederacy-of-dunces-1980": {
+			"checked": "2026-12-25",
+			"genre": "Comic novel",
+			"pages": "394 pages (Grove Press paperback, foreword by Walker Percy)",
+			"published": "1980, Louisiana State University Press (posthumous)",
+			"formats": "Paperback, Kindle, audiobook (read by Barrett Whitener, 13h 32m)",
+			"synopsis": "Ignatius J. Reilly is an enormous, overeducated, deeply lazy man who lives with his mother in early-1960s New Orleans and despises the modern world. When he's forced to get a job, his crusades at a pants factory and behind a hot-dog cart set off a farce involving the whole city's oddballs.",
+			"critics": "A beloved comic classic that won the 1981 Pulitzer Prize for Fiction, more than a decade after Toole's death; his mother and Walker Percy got it published.",
+			"scores": [{"name": "Goodreads", "value": "3.89", "url": "https://www.goodreads.com/book/show/310612.A_Confederacy_of_Dunces"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=confederacy+of+dunces+toole"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B008UX2UIO"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/a-confederacy-of-dunces-john-kennedy-toole/8a796e6957fdc17e"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/A-Confederacy-of-Dunces-Audiobook/B002V0KKHK"}
+			],
+			"similar": [
+				{"title": "Catch-22", "year": "1961", "why": "Absurdist American comedy about a world gone mad"},
+				{"title": "Lucky Jim", "year": "1954", "why": "A classic comic novel about a hapless, scheming antihero"},
+				{"title": "The Moviegoer", "year": "1961", "why": "Walker Percy's own New Orleans novel about a man adrift"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/A_Confederacy_of_Dunces"}]
+		},
+		"the-electric-kool-aid-acid-test-1968": {
+			"checked": "2026-12-25",
+			"genre": "New Journalism",
+			"pages": "416 pages (Bantam paperback)",
+			"published": "August 1968, Farrar, Straus and Giroux",
+			"formats": "Paperback, Kindle, audiobook (read by Luke Daniels, 13h 37m)",
+			"synopsis": "Tom Wolfe follows novelist Ken Kesey and his Merry Pranksters as they cross America in a painted school bus, throw LSD-fueled Acid Tests and try to push consciousness past its limits. Written in Wolfe's explosive, typographically wild style, it's a portrait of the counterculture just before it went mainstream.",
+			"critics": "A landmark of New Journalism and one of the essential accounts of how the hippie movement began, though some reviewers found Wolfe too dazzled by Kesey.",
+			"scores": [{"name": "Goodreads", "value": "3.92", "url": "https://www.goodreads.com/book/show/7442.The_Electric_Kool_Aid_Acid_Test"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=electric+kool-aid+acid+test+wolfe"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B0046A9M7M"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/the-electric-kool-aid-acid-test-tom-wolfe/feca0bcff6fa1782"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/The-Electric-Kool-Aid-Acid-Test-Audiobook/B07N944QPK"}
+			],
+			"similar": [
+				{"title": "One Flew Over the Cuckoo's Nest", "year": "1962", "why": "Ken Kesey's own novel, the book that made him famous"},
+				{"title": "Slouching Towards Bethlehem", "year": "1968", "why": "Didion's cooler, darker look at the same Haight-Ashbury scene"},
+				{"title": "The Right Stuff", "year": "1979", "why": "Wolfe's style turned on test pilots and the first astronauts"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Electric_Kool-Aid_Acid_Test"}]
+		}
+	}
+}
