@@ -263,6 +263,31 @@
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Desolation_Angels_(novel)"}]
 		},
+		"range-2019": {
+			"checked": "2026-12-26",
+			"genre": "Nonfiction (popular science / business)",
+			"pages": "368 pages (Riverhead paperback, 2021)",
+			"published": "May 28, 2019, Riverhead Books (US); Macmillan (UK)",
+			"formats": "Hardcover, paperback, Kindle, audiobook (read by Will Damron, 10h 46m)",
+			"synopsis": "Epstein pushes back on the idea that the surest route to excellence is to start early and specialize hard, setting Roger Federer's wide early sampling of sports against Tiger Woods' early focus on golf. He argues that narrow, repetitive practice works in predictable fields like chess, but that messy real-world problems favor people who range widely, start late, switch paths and borrow ideas from other fields.",
+			"critics": "Reviewers praised its storytelling and use of evidence, often reading it as a rebuttal to the 10,000-hour rule, and it became a #1 New York Times bestseller shortlisted for the FT & McKinsey Business Book of the Year.",
+			"scores": [{"name": "Goodreads", "value": "4.12", "url": "https://www.goodreads.com/book/show/41795733-range"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=range+david+epstein"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B07H1ZYWTM"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/range-why-generalists-triumph-in-a-specialized-world-david-epstein/966e9c6e1ddd6889?ean=9780735214507"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Range-Audiobook/1984888439"}
+			],
+			"similar": [
+				{"title": "Outliers", "year": "2008", "why": "Gladwell's case for the 10,000-hour rule, the idea Range argues against"},
+				{"title": "Peak: Secrets from the New Science of Expertise", "year": "2016", "why": "Anders Ericsson's research on deliberate practice, the specialist side of the debate"},
+				{"title": "Think Again", "year": "2021", "why": "Adam Grant on staying flexible and rethinking what you believe, close in spirit to Range"}
+			],
+			"links": [
+				{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Range:_Why_Generalists_Triumph_in_a_Specialized_World"},
+				{"label": "Penguin Random House", "url": "https://www.penguinrandomhouse.com/books/550188/range-by-david-epstein/9780735214491"}
+			]
+		},
 		"jesus-son-1992": {
 			"checked": "2026-12-26",
 			"genre": "Short story collection",
@@ -368,7 +393,7 @@
 			"similar": [
 				{"title": "How Music Works", "year": "2012", "why": "Byrne's earlier book, the same curious, wide-ranging mind turned on music"},
 				{"title": "Where Good Ideas Come From", "year": "2010", "why": "Steven Johnson on the conditions that let breakthroughs happen"},
-				{"title": "Range", "year": "2019", "why": "David Epstein's case for generalists and outsiders, the people Byrne says wake ideas up"}
+				{"title": "The Structure of Scientific Revolutions", "year": "1962", "why": "Thomas Kuhn on why new ideas get ignored until the old way of thinking breaks"}
 			],
 			"links": [{"label": "Publisher's page", "url": "https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/9780593655276"}]
 		}
