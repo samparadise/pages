@@ -708,6 +708,100 @@
 				{"title": "Predestination", "year": "2014", "why": "Ethan Hawke time-travel thriller that folds back on itself in ways you won't see coming"}
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)"}]
+		},
+		"austin-powers-international-man-of-mystery-1997": {
+			"checked": "2026-12-26",
+			"genre": "Spy spoof comedy",
+			"length": "1h 29m",
+			"creators": "Directed by Jay Roach; written by Mike Myers",
+			"cast": ["Mike Myers", "Elizabeth Hurley", "Michael York", "Robert Wagner", "Seth Green"],
+			"synopsis": "Austin Powers, a swinging 1960s British secret agent, is frozen so he can one day face his nemesis Dr. Evil again. Thirty years later both of them are thawed out, and Austin has to stop Dr. Evil's world-ransom scheme while catching up on how much the world has changed.",
+			"critics": "Critics were split, enjoying Mike Myers in both lead roles and the loving 60s spy parody more than the hit-and-miss gags, but it grew into a big cult hit on home video and led to two sequels.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "71%", "url": "https://www.rottentomatoes.com/m/austin_powers_international_man_of_mystery"},
+				{"name": "Metacritic", "value": "51", "url": "https://www.metacritic.com/movie/austin-powers-international-man-of-mystery/"},
+				{"name": "IMDb", "value": "7.0", "url": "https://www.imdb.com/title/tt0118655/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://www.justwatch.com/us/movie/austin-powers-international-man-of-mystery"},
+				{"service": "Pluto TV", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/austin-powers-international-man-of-mystery"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/austin-powers-international-man-of-mystery"}
+			],
+			"similar": [
+				{"title": "Austin Powers: The Spy Who Shagged Me", "year": "1999", "why": "The bigger, sillier sequel, with Mini-Me added to the mix"},
+				{"title": "Wayne's World", "year": "1992", "why": "Mike Myers' first big movie, just as quotable"},
+				{"title": "Top Secret!", "year": "1984", "why": "The Airplane! team's rapid-fire spoof of spy movies"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Austin_Powers:_International_Man_of_Mystery"}]
+		},
+		"boogie-nights-1997": {
+			"checked": "2026-12-26",
+			"genre": "Drama",
+			"length": "2h 35m",
+			"creators": "Written and directed by Paul Thomas Anderson",
+			"cast": ["Mark Wahlberg", "Julianne Moore", "Burt Reynolds", "John C. Reilly", "Don Cheadle"],
+			"synopsis": "In the San Fernando Valley in the late 1970s, a teenage nightclub dishwasher is discovered by a porn director and reinvents himself as the star Dirk Diggler. The film follows him and the makeshift family of the director's crew through the highs of the disco years and into the 1980s.",
+			"critics": "Critics hailed it as a dazzling, big-hearted ensemble film and the arrival of a major director; it earned Oscar nominations for Burt Reynolds, Julianne Moore and Anderson's screenplay, and Reynolds won the Golden Globe.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/m/boogie_nights"},
+				{"name": "Metacritic", "value": "87", "url": "https://www.metacritic.com/movie/boogie-nights/"},
+				{"name": "IMDb", "value": "7.9", "url": "https://www.imdb.com/title/tt0118749/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/pushing-thirteen"}
+			],
+			"similar": [
+				{"title": "Magnolia", "year": "1999", "why": "Anderson's next film: another sprawling Valley ensemble with many of the same actors"},
+				{"title": "Goodfellas", "year": "1990", "why": "The rise-and-fall story told with the same restless camera and wall-to-wall soundtrack"},
+				{"title": "The People vs. Larry Flynt", "year": "1996", "why": "Another sharp, funny look at the adult-entertainment business and the people in it"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boogie_Nights"}]
+		},
+		"your-friends-neighbors-1998": {
+			"checked": "2026-12-26",
+			"genre": "Black comedy",
+			"length": "1h 40m",
+			"creators": "Written and directed by Neil LaBute",
+			"cast": ["Jason Patric", "Ben Stiller", "Catherine Keener", "Aaron Eckhart", "Amy Brenneman"],
+			"synopsis": "Two unhappy couples and a couple of single friends in an unnamed American city drift into affairs with one another. As the cheating spreads, everyone's selfishness and cruelty come out into the open, none more than that of one friend who treats women as a game.",
+			"critics": "Most critics admired it as a sharp, uncomfortable comedy about sexual politics (Roger Ebert gave it four stars), while others found its characters too cold to sit through.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "75%", "url": "https://www.rottentomatoes.com/m/your_friends_and_neighbors"},
+				{"name": "Metacritic", "value": "70", "url": "https://www.metacritic.com/movie/your-friends-neighbors/"},
+				{"name": "IMDb", "value": "6.3", "url": "https://www.imdb.com/title/tt0119517/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/your-friends-and-neighbors"}
+			],
+			"similar": [
+				{"title": "The Shape of Things", "year": "2003", "why": "LaBute again: a seemingly sweet romance that turns into a cruel experiment"},
+				{"title": "Closer", "year": "2004", "why": "Four people swapping partners and wounding each other with brutally honest dialogue"},
+				{"title": "Happiness", "year": "1998", "why": "Todd Solondz's pitch-black comedy about lonely, cruel suburbanites from the same year"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Your_Friends_%26_Neighbors_(film)"}]
+		},
+		"your-friends-neighbors-2025": {
+			"checked": "2026-12-26",
+			"genre": "Dark comedy crime drama",
+			"length": "2 seasons, 19 episodes; renewed for season 3 (no date yet)",
+			"creators": "Created by Jonathan Tropper",
+			"cast": ["Jon Hamm", "Amanda Peet", "Olivia Munn", "Hoon Lee", "James Marsden"],
+			"synopsis": "Andrew \"Coop\" Cooper, a hedge fund manager in a wealthy New York suburb, loses his job in the middle of a divorce and can't afford the life everyone expects him to keep up. So he starts quietly stealing from his rich neighbors' homes, and learns how much his friends are hiding too.",
+			"critics": "Critics were mixed to positive on the first season and warmer on the second, with Jon Hamm's performance the common highlight, and season two was nominated for the Emmy for Outstanding Drama Series.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "84%", "url": "https://www.rottentomatoes.com/tv/your_friends_and_neighbors"},
+				{"name": "Metacritic", "value": "65", "url": "https://www.metacritic.com/tv/your-friends-neighbors/"},
+				{"name": "IMDb", "value": "7.6", "url": "https://www.imdb.com/title/tt30459041/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/your-friends-and-neighbors"}
+			],
+			"similar": [
+				{"title": "Weeds", "year": "2005", "why": "A suburban parent turns to crime to keep the family's comfortable life going"},
+				{"title": "Ozark", "year": "2017", "why": "A finance guy sinks deeper into crime while trying to protect his family"},
+				{"title": "Mad Men", "year": "2007", "why": "Jon Hamm as another polished man whose life is a performance"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Your_Friends_%26_Neighbors_(TV_series)"}]
 		}
 	}
 }
