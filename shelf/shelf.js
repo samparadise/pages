@@ -1,5 +1,7 @@
 /* Watch and read lists: samparadise.com/watch/ and samparadise.com/read/
-   Shared by both. The page sets window.SHELF = { file, verb, nowLabel, listName, findLabel, find },
+   Shared by both. The page sets window.SHELF = { file, verb, nowLabel, listName, findLabel, find, stars },
+   stars: false (the read page) drops star ratings: finished items are just done, with ♥ for
+   favorites; the "✓ Read it" form sends "Read: X (year) — ♥ Favorite — note" (♥ part optional).
    and the list lives in that page's list.json (Sal keeps it in sync with Sam's brain list):
    {
      "updated": "YYYY-MM-DD",
@@ -32,6 +34,7 @@
    with textContent and only https links are rendered. Deep link: /watch/#item=<slug>. */
 (function () {
 	var cfg = window.SHELF;
+	var useStars = cfg.stars !== false;
 	var params = new URLSearchParams(location.search);
 	if (params.has("me")) localStorage.setItem("shelf-me", "1");
 	if (params.has("notme")) localStorage.removeItem("shelf-me");
@@ -165,7 +168,7 @@
 		if (it.status === "done") {
 			var verdict = el("span", "shelf-verdict");
 			// On Sam's phone the stars on the right show (and change) the rating instead
-			if (it.stars && !me) verdict.appendChild(el("span", "shelf-stars", stars(it.stars)));
+			if (it.stars && !me && useStars) verdict.appendChild(el("span", "shelf-stars", stars(it.stars)));
 			if (it.note) verdict.appendChild(el("span", "shelf-note", it.note));
 			if (it.done) verdict.appendChild(el("span", "shelf-date", it.done));
 			body.appendChild(verdict);
@@ -181,6 +184,17 @@
 	function controls(li, it, isSuggestion) {
 		var c = el("div", "shelf-controls");
 		var done = it.status === "done";
+		if (!useStars) {
+			// No stars (books): a "Read it" button; favorites are set with the ♥ in the form or panel
+			if (done) return c;
+			var fin = el("button", "shelf-mini", "✓ " + cfg.verb + " it");
+			fin.type = "button";
+			fin.title = "Finished it";
+			fin.addEventListener("click", function () { openForm(li, it, "rate"); });
+			var row1 = el("div", "shelf-btns");
+			row1.appendChild(fin);
+			c.appendChild(row1);
+		}
 		var rate = el("div", "shelf-rate" + (done && it.stars ? " is-rated" : ""));
 		rate.setAttribute("aria-label", done ? "Change your rating" : "Seen it? Rate it");
 		for (var i = 1; i <= 5; i++) {
@@ -192,7 +206,7 @@
 				rate.appendChild(b);
 			})(i);
 		}
-		c.appendChild(rate);
+		if (useStars) c.appendChild(rate);
 		if (done) return c;
 		var btns = el("div", "shelf-btns");
 		if (isSuggestion) {
@@ -217,14 +231,27 @@
 		var form = el("div", "shelf-form");
 		var picked = preset || 0;
 		var labels = {
-			rate: "Seen it. Tap to change the stars, and say what you thought.",
+			rate: useStars ? "Seen it. Tap to change the stars, and say what you thought."
+				: "Finished it? Say what you thought, and tap ♥ if it's a favorite.",
 			skip: "Not interested? Say why if you like (it helps the suggestions).",
 			add: "Add it to your list?"
 		};
 		form.appendChild(el("p", "shelf-form-label", labels[mode]));
 
-		var starRow = null;
-		if (mode === "rate") {
+		var starRow = null, fav = false;
+		if (mode === "rate" && !useStars) {
+			var favBtn = el("button", "shelf-mini", "♥ Favorite");
+			favBtn.type = "button";
+			favBtn.setAttribute("aria-pressed", "false");
+			favBtn.addEventListener("click", function () {
+				fav = !fav;
+				favBtn.classList.toggle("is-on", fav);
+				favBtn.setAttribute("aria-pressed", fav ? "true" : "false");
+			});
+			var favRow = el("div", "shelf-btns");
+			favRow.appendChild(favBtn);
+			form.appendChild(favRow);
+		} else if (mode === "rate") {
 			starRow = el("div", "shelf-star-pick");
 			var paint = function () {
 				Array.prototype.forEach.call(starRow.children, function (b, j) {
@@ -261,7 +288,8 @@
 		send.addEventListener("click", function () {
 			var extra = note && note.value.trim() ? " — " + note.value.trim() : "";
 			var text;
-			if (mode === "rate") text = cfg.verb + ": " + name(it) + (picked ? " — " + picked + "/5" : "") + extra;
+			if (mode === "rate" && !useStars) text = cfg.verb + ": " + name(it) + (fav ? " — ♥ Favorite" : "") + extra;
+			else if (mode === "rate") text = cfg.verb + ": " + name(it) + (picked ? " — " + picked + "/5" : "") + extra;
 			else if (mode === "skip") text = "Skip (" + cfg.listName + "): " + name(it) + extra;
 			else text = "Add to my " + cfg.listName + " list: " + name(it);
 			var url = "https://t.me/share/url?url=" + encodeURIComponent(location.origin + location.pathname) +
@@ -343,7 +371,7 @@
 		else if (it.status === "now") st.appendChild(el("span", "shelf-chip is-now", cfg.nowLabel));
 		else if (it.status === "done") {
 			st.appendChild(el("span", "shelf-chip", cfg.verb + (it.done ? " " + it.done : "")));
-			if (it.stars) st.appendChild(el("span", "shelf-stars", stars(it.stars)));
+			if (it.stars && useStars) st.appendChild(el("span", "shelf-stars", stars(it.stars)));
 			if (it.mark === "fav") st.appendChild(el("span", "shelf-chip is-fav", "♥ Favorite"));
 			if (it.mark === "trash") st.appendChild(el("span", "shelf-chip is-trash", "Wouldn't recommend"));
 		} else st.appendChild(el("span", "shelf-chip", "On the list" + (it.added ? " since " + it.added : "")));

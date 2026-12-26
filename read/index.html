@@ -48,8 +48,8 @@
 		<input class="recipe-search" type="search" placeholder="Search" aria-label="Search the list">
 
 		<div class="recipe-filter" role="group" aria-label="Filter">
-			<button type="button" data-filter="todo" aria-pressed="true">To read <span class="count"></span></button>
-			<button type="button" data-filter="now" aria-pressed="true">Reading <span class="count"></span></button>
+			<button type="button" data-filter="todo" aria-pressed="true">Want to Read <span class="count"></span></button>
+			<button type="button" data-filter="now" aria-pressed="true">Currently Reading <span class="count"></span></button>
 			<button type="button" data-filter="done" aria-pressed="false">Done <span class="count"></span></button>
 			<button type="button" data-fav class="shelf-fav-chip" aria-pressed="false" aria-label="Favorites only" title="Favorites">♥</button>
 		</div>
@@ -58,8 +58,8 @@
 		<p class="recipe-empty" hidden>Nothing here.</p>
 
 		<section class="shelf-suggest" id="shelf-suggest-wrap" hidden>
-			<h2>You might like</h2>
-			<p class="shelf-suggest-intro">Sal's picks, based on what's above.</p>
+			<h2>Other Suggestions</h2>
+			<p class="shelf-suggest-intro">Picks based on what's above.</p>
 			<ul class="list-unstyled" id="shelf-suggestions"></ul>
 		</section>
 
@@ -68,9 +68,9 @@
 	</main>
 
 	<script>
-		window.SHELF = { file: "/read/list.json", details: "/read/details.json", verb: "Read", nowLabel: "Reading", listName: "read",
+		window.SHELF = { file: "/read/list.json", details: "/read/details.json", verb: "Read", nowLabel: "Currently Reading", listName: "read", stars: false,
 			findLabel: "Goodreads", findName: "Goodreads", whereLabel: "Where to get it", find: "https://www.goodreads.com/search?q=" };
 	</script>
-	<script src="/shelf/shelf.js?v=6"></script>
+	<script src="/shelf/shelf.js?v=7"></script>
 </body>
 </html>
