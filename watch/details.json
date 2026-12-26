@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-25",
+	"updated": "2026-12-26",
 	"items": {
 		"the-expanse-2015": {
 			"checked": "2026-12-25",
@@ -377,6 +377,29 @@
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hell_or_High_Water_(film)"}]
 		},
+		"primer-2004": {
+			"checked": "2026-12-26",
+			"genre": "Sci-fi thriller",
+			"length": "1h 17m",
+			"creators": "Written, directed, produced, edited and scored by Shane Carruth",
+			"cast": ["Shane Carruth", "David Sullivan", "Casey Gooden", "Anand Upadhyaya"],
+			"synopsis": "Two engineers tinkering with a side project in a suburban garage stumble onto something that seems to have very strange, very powerful properties. As they try to work out what they've made and how to use it, the discovery starts to put real strain on their friendship.",
+			"critics": "Critics praised its originality and its realistic, jargon-heavy take on science, though many found the dense, tangled plot hard to follow, and it won the Grand Jury Prize for U.S. drama at Sundance in 2004.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "72%", "url": "https://www.rottentomatoes.com/m/primer"},
+				{"name": "Metacritic", "value": "68", "url": "https://www.metacritic.com/movie/primer/"},
+				{"name": "IMDb", "value": "6.7", "url": "https://www.imdb.com/title/tt0390384/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/primer"}
+			],
+			"similar": [
+				{"title": "Coherence", "year": "2013", "why": "Low-budget, talky indie where friends turn on each other as reality comes apart"},
+				{"title": "Timecrimes", "year": "2007", "why": "Tight, tricky Spanish time-loop thriller made on a small budget"},
+				{"title": "Pi", "year": "1998", "why": "Gritty, cerebral debut about a math obsession that gets out of hand"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Primer_(film)"}]
+		},
 		"ex-machina-2014": {
 			"checked": "2026-12-25",
 			"genre": "Sci-fi psychological thriller",
@@ -559,7 +582,7 @@
 			"similar": [
 				{"title": "1899", "year": "2022", "why": "Same creators: a puzzle-box mystery aboard a migrant ship (one season only)"},
 				{"title": "Devs", "year": "2020", "why": "Alex Garland miniseries about determinism and a secretive quantum lab"},
-				{"title": "Primer", "year": "2004", "why": "Low-budget time-travel film famous for its intricate, knotted plot"}
+				{"title": "Predestination", "year": "2014", "why": "Ethan Hawke time-travel thriller that folds back on itself in ways you won't see coming"}
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)"}]
 		}
