@@ -1,19 +1,22 @@
 {
-	"updated": "2026-12-25",
+	"updated": "2026-12-26",
 	"items": [
 		{"title": "Hyperion", "year": "1989", "kind": "Novel", "by": "Dan Simmons", "why": "First of the Hyperion Cantos: pilgrims, a time-bending monster, sci-fi Canterbury Tales.", "added": "2026-05-06", "status": "now"},
 		{"title": "Sleeping Beauties", "year": "2026", "kind": "Book", "by": "David Byrne", "why": "A Christmas present I'm very excited about: why good ideas go dormant and how they wake up.", "added": "2026-12-25", "status": "todo"},
 		{"title": "Lonesome Dove", "year": "1985", "kind": "Novel", "by": "Larry McMurtry", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Sprawling cowboy adventure. Fantastic."},
 		{"title": "The Master and Margarita", "year": "1967", "kind": "Novel", "by": "Mikhail Bulgakov", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Loved it. One of my favorite books ever."},
-		{"title": "Fear and Loathing in Las Vegas", "year": "1971", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Maybe my favorite book ever. Besides Catcher in the Rye."},
-		{"title": "The Catcher in the Rye", "year": "1951", "kind": "Novel", "by": "J. D. Salinger", "status": "done", "done": "2026-12-24", "stars": 5, "note": "One of my favorite books ever. Formative."},
+		{"title": "Fear and Loathing in Las Vegas", "year": "1971", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 5, "note": "Maybe my favorite book ever. Besides Catcher in the Rye.", "mark": "fav"},
+		{"title": "The Catcher in the Rye", "year": "1951", "kind": "Novel", "by": "J. D. Salinger", "status": "done", "done": "2026-12-24", "stars": 5, "note": "One of my favorite books ever. Formative.", "mark": "fav"},
+		{"title": "American Psycho", "year": "1991", "kind": "Novel", "by": "Bret Easton Ellis", "status": "done", "note": "One of my favorite books of all time.", "mark": "fav"},
+		{"title": "On the Road", "year": "1957", "kind": "Novel", "by": "Jack Kerouac", "status": "done", "note": "One of my favorite books of all time.", "mark": "fav"},
+		{"title": "Desolation Angels", "year": "1965", "kind": "Novel", "by": "Jack Kerouac", "status": "done", "note": "One of my favorite books of all time.", "mark": "fav"},
 		{"title": "Hell's Angels", "year": "1966", "kind": "Book", "by": "Hunter S. Thompson", "status": "done", "done": "2026-12-24", "stars": 4, "note": "Great raw documentary."}
 	],
 	"suggestions": [
 		{"title": "Leviathan Wakes", "year": "2011", "kind": "Novel", "by": "James S. A. Corey", "why": "Book one of The Expanse, which you're watching; the books go further."},
 		{"title": "One Hundred Years of Solitude", "year": "1967", "kind": "Novel", "by": "Gabriel García Márquez", "why": "Since The Master and Margarita is a favorite: the other great novel where the impossible is treated as everyday."},
 		{"title": "The Son", "year": "2013", "kind": "Novel", "by": "Philipp Meyer", "why": "Three generations of a Texas family, from a boy taken by the Comanche to the oil boom. The closest thing to Lonesome Dove's sweep."},
-		{"title": "Project Hail Mary", "year": "2021", "kind": "Novel", "by": "Andy Weir", "why": "A science teacher wakes up alone on a spaceship. Pure fun, fast."},
+		{"title": "Jesus' Son", "year": "1992", "kind": "Stories", "by": "Denis Johnson", "why": "Linked stories from a drifting, wrecked narrator in the Midwest. Short, funny and strange, with some of the On the Road and Fear and Loathing spirit."},
 		{"title": "Ham on Rye", "year": "1982", "kind": "Novel", "by": "Charles Bukowski", "why": "Bukowski's best book: his rough Depression-era boyhood, told straight."},
 		{"title": "A Confederacy of Dunces", "year": "1980", "kind": "Novel", "by": "John Kennedy Toole", "why": "Ignatius J. Reilly loose in New Orleans. If Holden Caulfield and Raoul Duke had a very large, very rude cousin."},
 		{"title": "The Electric Kool-Aid Acid Test", "year": "1968", "kind": "Book", "by": "Tom Wolfe", "why": "Wolfe rides along with Ken Kesey's Merry Pranksters (and runs into the Hell's Angels). New Journalism at its wildest, the other half of Thompson's era."}
