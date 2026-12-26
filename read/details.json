@@ -238,7 +238,7 @@
 			"similar": [
 				{"title": "The Dharma Bums", "year": "1958", "why": "Kerouac's follow-up, trading highways for mountains and Zen"},
 				{"title": "Travels with Charley", "year": "1962", "why": "Steinbeck's own cross-country search for America"},
-				{"title": "Zen and the Art of Motorcycle Maintenance", "year": "1974", "why": "A motorcycle road trip that becomes a search for meaning"}
+				{"title": "Into the Wild", "year": "1996", "why": "Jon Krakauer's true story of a young man who gave it all up to drift across America"}
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/On_the_Road"}]
 		},
@@ -396,6 +396,50 @@
 				{"title": "The Structure of Scientific Revolutions", "year": "1962", "why": "Thomas Kuhn on why new ideas get ignored until the old way of thinking breaks"}
 			],
 			"links": [{"label": "Publisher's page", "url": "https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/9780593655276"}]
+		},
+		"zen-and-the-art-of-motorcycle-maintenance-1974": {
+			"checked": "2026-12-26",
+			"genre": "Philosophical fiction / autobiographical novel",
+			"pages": "448 pages (Mariner Books Classics paperback)",
+			"published": "April 1974, William Morrow; Pirsig's manuscript was turned down 121 times before Morrow took it",
+			"formats": "Paperback, Kindle, audiobook (read by Zachary Quinto, 14h 41m)",
+			"synopsis": "In the summer of 1968 an unnamed narrator rides a motorcycle from Minnesota toward California with his eleven-year-old son Chris, joined for the first stretch by his friends John and Sylvia Sutherland. Along the way he delivers roadside lectures he calls Chautauquas on caring for machines, on rational versus romantic ways of seeing, and on what Quality really is. All the while he is shadowed by Phaedrus, the brilliant and troubled man he used to be.",
+			"critics": "It sold more than 5 million copies and is often called the best-selling philosophy book ever; The New York Times called it \"intellectual entertainment of the highest order.\"",
+			"scores": [{"name": "Goodreads", "value": "3.78", "url": "https://www.goodreads.com/book/show/629.Zen_and_the_Art_of_Motorcycle_Maintenance"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=zen+and+the+art+of+motorcycle+maintenance+pirsig"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B0026772N8"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/zen-and-the-art-of-motorcycle-maintenance-an-inquiry-into-values-robert-m-pirsig/7aaff54d9fac049b?ean=9780061673733"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Zen-and-the-Art-of-Motorcycle-Maintenance-Audiobook/B0HHKXZTRC"}
+			],
+			"similar": [
+				{"title": "Lila: An Inquiry into Morals", "year": "1991", "why": "Pirsig's sequel, which takes his Metaphysics of Quality on a sailboat trip down the Hudson"},
+				{"title": "Shop Class as Soulcraft", "year": "2009", "why": "Matthew Crawford, a philosopher who became a motorcycle mechanic, on the meaning of skilled handwork"},
+				{"title": "Blue Highways", "year": "1982", "why": "William Least Heat-Moon's back-roads loop around America, a road trip that turns inward"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance"}]
+		},
+		"the-hitchhiker-s-guide-to-the-galaxy-1979": {
+			"checked": "2026-12-26",
+			"genre": "Comic science fiction",
+			"pages": "832 pages (all five in The Ultimate Hitchhiker's Guide, Del Rey paperback)",
+			"published": "October 12, 1979, Pan Books (UK), adapted from Adams's BBC radio comedy; the five novels were collected as The Ultimate Hitchhiker's Guide to the Galaxy (Del Rey, 2002)",
+			"formats": "Paperback omnibus, Kindle omnibus, audiobooks (book one read by Stephen Fry, 5h 51m; books two to five read by Martin Freeman, 22h 47m in all)",
+			"synopsis": "Arthur Dent's very bad Thursday begins with bulldozers outside his house and ends with Earth demolished by the bureaucratic Vogons to make room for a hyperspace bypass. His friend Ford Prefect, who turns out to be an alien researcher for the Hitchhiker's Guide to the Galaxy, rescues him moments before, and the two set off across a ridiculous universe. The \"trilogy in five parts\" is The Hitchhiker's Guide to the Galaxy (1979), The Restaurant at the End of the Universe (1980), Life, the Universe and Everything (1982), So Long, and Thanks for All the Fish (1984) and Mostly Harmless (1992).",
+			"critics": "One of the best-loved comic novels in English; book one sold 250,000 copies in its first three months and came fourth in the BBC's Big Read poll of 2003.",
+			"scores": [{"name": "Goodreads (omnibus)", "value": "4.38", "url": "https://www.goodreads.com/book/show/13.The_Ultimate_Hitchhiker_s_Guide_to_the_Galaxy"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=hitchhiker%27s+guide+to+the+galaxy+douglas+adams"},
+				{"service": "Kindle (omnibus)", "how": "buy", "url": "https://www.amazon.com/dp/B0043M4ZH0"},
+				{"service": "Bookshop.org (omnibus)", "how": "buy", "url": "https://bookshop.org/p/books/the-ultimate-hitchhiker-s-guide-to-the-galaxy-five-novels-in-one-outrageous-volume-douglas-adams/ab387bd6eead30cc?ean=9780345453747"},
+				{"service": "Audible (book one, Stephen Fry)", "how": "audiobook", "url": "https://www.audible.com/pd/The-Hitchhikers-Guide-to-the-Galaxy-Audiobook/B002VA9SWS"}
+			],
+			"similar": [
+				{"title": "Dirk Gently's Holistic Detective Agency", "year": "1987", "why": "Adams again, with the same absurd logic applied to a time-twisting murder mystery"},
+				{"title": "Good Omens", "year": "1990", "why": "Pratchett and Gaiman's very British comedy about the end of the world"},
+				{"title": "The Sirens of Titan", "year": "1959", "why": "Vonnegut's darkly funny space odyssey about the meaning of life, a favorite of Adams"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)"}]
 		}
 	}
 }
