@@ -47,9 +47,8 @@
 		<input class="recipe-search" type="search" placeholder="Search recipes" aria-label="Search recipes">
 
 		<div class="recipe-filter" role="group" aria-label="Filter recipes">
-			<button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
-			<button type="button" data-filter="tried" aria-pressed="false">Tried <span class="count"></span></button>
-			<button type="button" data-filter="try" aria-pressed="false">Want to try <span class="count"></span></button>
+			<button type="button" data-filter="keeper" aria-pressed="true">Keepers <span class="count"></span></button>
+			<button type="button" data-filter="try" aria-pressed="true">Want to try <span class="count"></span></button>
 		</div>
 
 		<!-- One <section class="recipe-group"> per course, in this order: Mains, Soups & Stews, Salads, Sides,
@@ -158,9 +157,9 @@
 						<span class="recipe-list-meta">25 min · Wok · Not spicy</span>
 					</a>
 				</li>
-				<li data-status="try" data-search="rigatoni vodka sauce penne alla vodka sausage peas pasta christmas holiday festive crowd kid friendly parmesan cream want to try">
+				<li data-search="rigatoni vodka sauce penne alla vodka sausage peas pasta christmas holiday festive crowd kid friendly parmesan cream make ahead">
 					<a href="/recipes/rigatoni-alla-vodka-sausage-peas/">
-						<span class="recipe-list-title">Rigatoni alla Vodka with Sausage and Peas <span class="recipe-flag">Want to try</span></span>
+						<span class="recipe-list-title">Rigatoni alla Vodka with Sausage and Peas</span>
 						<span class="recipe-list-meta">50 min · Festive · Serves 6</span>
 					</a>
 				</li>
@@ -376,7 +375,10 @@
 		var empty = document.querySelector(".recipe-empty");
 		var chips = document.querySelectorAll(".recipe-filter button");
 		var items = document.querySelectorAll(".recipe-list li");
-		var filter = "all";
+		// Pills work like the watch/read pages: each one toggles, both on by default, and the last one
+		// on can't be turned off. Every recipe without data-status="try" is a keeper.
+		var active = { keeper: true, "try": true };
+		function statusOf(li) { return li.dataset.status === "try" ? "try" : "keeper"; }
 		var groups = document.querySelectorAll(".recipe-group");
 
 		// Keep each group in alphabetical order by title, whatever order the HTML is in
@@ -411,9 +413,9 @@
 			});
 		});
 
-		// Count for each chip: all, tried, try (want to try)
-		var counts = { all: items.length, tried: 0, "try": 0 };
-		items.forEach(function (li) { counts[li.dataset.status === "try" ? "try" : "tried"]++; });
+		// Count for each chip: keepers and want to try
+		var counts = { keeper: 0, "try": 0 };
+		items.forEach(function (li) { counts[statusOf(li)]++; });
 		chips.forEach(function (c) {
 			var n = c.querySelector(".count");
 			if (n) n.textContent = counts[c.dataset.filter];
@@ -425,8 +427,7 @@
 			document.querySelectorAll(".recipe-group").forEach(function (g) {
 				var shown = 0;
 				g.querySelectorAll("li").forEach(function (li) {
-					var status = li.dataset.status === "try" ? "try" : "tried";
-					var hit = (filter === "all" || filter === status) &&
+					var hit = active[statusOf(li)] &&
 						(!q || (li.textContent + " " + (li.dataset.search || "")).toLowerCase().indexOf(q) !== -1);
 					li.hidden = !hit;
 					if (hit) shown++;
@@ -443,21 +444,28 @@
 			empty.hidden = any;
 		}
 
+		function sync() {
+			chips.forEach(function (c) { c.setAttribute("aria-pressed", active[c.dataset.filter] ? "true" : "false"); });
+			var only = active.keeper && active["try"] ? "" : (active.keeper ? "#keepers" : "#try");
+			history.replaceState(null, "", location.pathname + only);
+			apply();
+		}
+
 		box.addEventListener("input", apply);
 		chips.forEach(function (c) {
 			c.addEventListener("click", function () {
-				filter = c.dataset.filter;
-				chips.forEach(function (o) { o.setAttribute("aria-pressed", o === c ? "true" : "false"); });
-				history.replaceState(null, "", filter === "all" ? location.pathname : "#" + filter);
-				apply();
+				var k = c.dataset.filter;
+				if (active[k] && !(active.keeper && active["try"])) return; // keep at least one on
+				active[k] = !active[k];
+				sync();
 			});
 		});
 
-		apply();
-
-		// Open straight to a filter with /recipes/#try or /recipes/#tried
+		// Open straight to one pill with /recipes/#keepers or /recipes/#try (#tried still works)
 		var start = location.hash.replace("#", "");
-		chips.forEach(function (c) { if (c.dataset.filter === start) c.click(); });
+		if (start === "keepers" || start === "tried") active = { keeper: true, "try": false };
+		if (start === "try") active = { keeper: false, "try": true };
+		sync();
 	})();
 	</script>
 </body>
