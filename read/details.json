@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-25",
+	"updated": "2026-12-26",
 	"items": {
 		"hyperion-1989": {
 			"checked": "2026-12-25",
@@ -198,27 +198,92 @@
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Son_(Meyer_novel)"}]
 		},
-		"project-hail-mary-2021": {
-			"checked": "2026-12-25",
-			"genre": "Hard science fiction",
-			"pages": "476 pages (Ballantine hardcover)",
-			"published": "May 4, 2021, Ballantine Books",
-			"formats": "Hardcover, paperback, Kindle, audiobook (read by Ray Porter, 16h 10m)",
-			"synopsis": "A man wakes up alone on a spaceship far from Earth with no memory of who he is or why he's there. Bit by bit he works out that he's a schoolteacher turned scientist, sent on a last-ditch mission to save humanity from a microbe that is dimming the Sun, and that he may not be the only one out there.",
-			"critics": "A huge popular hit and Weir's best-reviewed novel; it won the 2021 Goodreads Choice Award for science fiction and the Audie for Audiobook of the Year, and was a 2022 Hugo finalist. The film came out in March 2026.",
-			"scores": [{"name": "Goodreads", "value": "4.51", "url": "https://www.goodreads.com/book/show/54493401-project-hail-mary"}],
+		"american-psycho-1991": {
+			"checked": "2026-12-26",
+			"genre": "Satirical horror / transgressive fiction",
+			"pages": "399 pages (Vintage paperback)",
+			"published": "March 6, 1991, Vintage paperback original, after Simon & Schuster dropped it shortly before release",
+			"formats": "Paperback, Kindle, audiobook (read by Pablo Schreiber, 16h 29m)",
+			"synopsis": "Patrick Bateman is a 27-year-old Wall Street banker in late-1980s Manhattan who is obsessed with business cards, skincare routines and getting into the right restaurants. He narrates his days in flat, brand-name detail, and underneath all that he is also a serial killer. The book uses his empty voice to send up Reagan-era greed and consumer culture.",
+			"critics": "It was attacked as misogynistic and even banned or restricted in some countries when it came out, but it is now widely read as a sharp, darkly funny satire with one of fiction's best-known unreliable narrators.",
+			"scores": [{"name": "Goodreads", "value": "3.80", "url": "https://www.goodreads.com/book/show/28676.American_Psycho"}],
 			"watch": [
-				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=project+hail+mary+weir"},
-				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B08FHBV4ZX"},
-				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/project-hail-mary-a-novel-andy-weir/00f52c9d7f2ed7f2"},
-				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Project-Hail-Mary-Audiobook/B08G9PRS1K"}
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=american+psycho+bret+easton+ellis"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B003O86QBW"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/american-psycho-bret-easton-ellis/da8ba2590acbc02a"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/American-Psycho-Audiobook/B002V1O4XU"}
 			],
 			"similar": [
-				{"title": "The Martian", "year": "2011", "why": "Weir's first book: science-driven survival with a wisecracking hero"},
-				{"title": "Children of Time", "year": "2015", "why": "Big-idea SF about meeting a truly alien intelligence"},
-				{"title": "Rendezvous with Rama", "year": "1973", "why": "Classic hard SF about exploring an alien mystery"}
+				{"title": "Fight Club", "year": "1996", "why": "Another unhinged narrator raging against consumer culture"},
+				{"title": "Bright Lights, Big City", "year": "1984", "why": "Cocaine-dusted 1980s Manhattan yuppie life, from the inside"},
+				{"title": "The Bonfire of the Vanities", "year": "1987", "why": "Tom Wolfe's satire of the same Wall Street 'Masters of the Universe' era"}
 			],
-			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Project_Hail_Mary"}]
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/American_Psycho"}]
+		},
+		"on-the-road-1957": {
+			"checked": "2026-12-26",
+			"genre": "Beat novel",
+			"pages": "352 pages (Penguin Classics paperback)",
+			"published": "September 5, 1957, Viking Press; the first draft was typed in three weeks in April 1951 on a 120-foot scroll",
+			"formats": "Paperback, Kindle (Original Scroll edition), audiobook (read by Will Patton, 11h 8m)",
+			"synopsis": "Sal Paradise, a young New York writer, meets the wild, fast-talking Dean Moriarty and starts crossing America with him between 1947 and 1950, hitchhiking and driving coast to coast and finally down into Mexico. The book is a lightly fictionalized account of Kerouac's own trips with Neal Cassady, told in restless, jazz-driven prose full of parties, friendships and a hunger for something more.",
+			"critics": "Reviews were mixed on release, but it became the defining novel of the Beat Generation; it ranks No. 55 on the Modern Library's list of the best English-language novels of the 20th century.",
+			"scores": [{"name": "Goodreads", "value": "3.61", "url": "https://www.goodreads.com/book/show/70401.On_the_Road"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=on+the+road+jack+kerouac"},
+				{"service": "Kindle (Original Scroll edition)", "how": "buy", "url": "https://www.amazon.com/dp/B000UZQIUG"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/on-the-road-jack-kerouac/4259192df3b890cc"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/On-the-Road-Audiobook/B002UZMS58"}
+			],
+			"similar": [
+				{"title": "The Dharma Bums", "year": "1958", "why": "Kerouac's follow-up, trading highways for mountains and Zen"},
+				{"title": "Travels with Charley", "year": "1962", "why": "Steinbeck's own cross-country search for America"},
+				{"title": "Zen and the Art of Motorcycle Maintenance", "year": "1974", "why": "A motorcycle road trip that becomes a search for meaning"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/On_the_Road"}]
+		},
+		"desolation-angels-1965": {
+			"checked": "2026-12-26",
+			"genre": "Autobiographical Beat novel",
+			"pages": "416 pages (Penguin Books paperback)",
+			"published": "1965, Coward-McCann; written years earlier, with the first section typed up in Mexico in 1956",
+			"formats": "Paperback, audiobook (read by Andrew Eiden, 14h 5m)",
+			"synopsis": "Kerouac's alter ego Jack Duluoz spends a summer alone as a fire lookout on Desolation Peak in Washington's North Cascades, then comes down to San Francisco and his circle of friends. The book follows him through 1956 and 1957 to Mexico, New York, Tangier and Europe, just as On the Road is about to make him famous. It traces his fading faith in Buddhism and his mixed feelings about fame and the Beat scene.",
+			"critics": "It gets less attention than On the Road, but it is valued as an inward, candid part of Kerouac's Duluoz Legend, and some readers consider it his best book.",
+			"scores": [{"name": "Goodreads", "value": "3.93", "url": "https://www.goodreads.com/book/show/10461.Desolation_Angels"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=desolation+angels+jack+kerouac"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/desolation-angels-jack-kerouac/10a498e77640fa53"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Desolation-Angels-Audiobook/B0BYGRZ8ZH"}
+			],
+			"similar": [
+				{"title": "Big Sur", "year": "1962", "why": "Kerouac on what fame cost him, from a cabin on the California coast"},
+				{"title": "Naked Lunch", "year": "1959", "why": "Burroughs, who appears in Desolation Angels, at his most radical"},
+				{"title": "Howl and Other Poems", "year": "1956", "why": "Ginsberg's landmark poem from the same circle of friends"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Desolation_Angels_(novel)"}]
+		},
+		"jesus-son-1992": {
+			"checked": "2026-12-26",
+			"genre": "Short story collection",
+			"pages": "144 pages (Picador paperback)",
+			"published": "December 1, 1992, Farrar, Straus & Giroux; 11 linked stories; filmed in 1999 with Billy Crudup",
+			"formats": "Paperback, Kindle, audiobook (read by Will Patton, 2h 43m)",
+			"synopsis": "Eleven linked stories narrated by a nameless young drifter, an addict moving through dive bars, hospitals and rented rooms in small-town Iowa, Seattle and Chicago. Told through his hazy, drug-warped point of view, the stories are violent, darkly funny and sometimes oddly beautiful.",
+			"critics": "Denis Johnson's best-known book is widely seen as a modern classic of the short story, praised for its intense, luminous prose and dark humor.",
+			"scores": [{"name": "Goodreads", "value": "4.12", "url": "https://www.goodreads.com/book/show/608287.Jesus_Son"}],
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=jesus+son+denis+johnson"},
+				{"service": "Kindle", "how": "buy", "url": "https://www.amazon.com/dp/B006JR7XLC"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/jesus-son-stories-denis-johnson/06a4166ee009e1fb"},
+				{"service": "Audible", "how": "audiobook", "url": "https://www.audible.com/pd/Jesus-Son-Audiobook/B002V8MI6S"}
+			],
+			"similar": [
+				{"title": "Trainspotting", "year": "1993", "why": "Addicts' lives in linked episodes, bleak and very funny"},
+				{"title": "Where I'm Calling From", "year": "1988", "why": "Raymond Carver's spare stories of drinkers and people on the edge"},
+				{"title": "Junky", "year": "1953", "why": "Burroughs' flat, first-hand account of heroin addiction"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Jesus%27_Son_(short_story_collection)"}]
 		},
 		"ham-on-rye-1982": {
 			"checked": "2026-12-25",
