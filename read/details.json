@@ -285,6 +285,27 @@
 				{"title": "The Right Stuff", "year": "1979", "why": "Wolfe's style turned on test pilots and the first astronauts"}
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Electric_Kool-Aid_Acid_Test"}]
+		},
+		"sleeping-beauties-2026": {
+			"checked": "2026-12-25",
+			"genre": "Nonfiction, history of ideas",
+			"pages": "400 pages (hardcover)",
+			"published": "October 6, 2026, Penguin Press",
+			"formats": "Hardcover, ebook, large print, audiobook (read by David Byrne, 12h 43m)",
+			"synopsis": "The Talking Heads frontman looks at \"sleeping beauties\": discoveries, inventions and works of art that were ignored when they first appeared and only recognized years or centuries later. He ranges from dark matter, lichen and continental drift to solar panels, the steam engine, Bach, Vermeer and Melville, asking why good ideas stall and what finally wakes them up, which is often an outsider from another field.",
+			"critics": "An instant New York Times bestseller and a Barnes & Noble Book of the Year finalist. Reviewers praise it as wide-ranging and witty, a polymath's tour of rediscovered ideas.",
+			"watch": [
+				{"service": "Penguin Random House", "how": "buy", "url": "https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/9780593655276"},
+				{"service": "Barnes & Noble", "how": "buy", "url": "https://www.barnesandnoble.com/w/sleeping-beauties-david-byrne/1149916072"},
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=sleeping+beauties+david+byrne"},
+				{"service": "Penguin Audio", "how": "audiobook", "url": "https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/audio/"}
+			],
+			"similar": [
+				{"title": "How Music Works", "year": "2012", "why": "Byrne's earlier book, the same curious, wide-ranging mind turned on music"},
+				{"title": "Where Good Ideas Come From", "year": "2010", "why": "Steven Johnson on the conditions that let breakthroughs happen"},
+				{"title": "Range", "year": "2019", "why": "David Epstein's case for generalists and outsiders, the people Byrne says wake ideas up"}
+			],
+			"links": [{"label": "Publisher's page", "url": "https://www.penguinrandomhouse.com/books/734208/sleeping-beauties-by-david-byrne/9780593655276"}]
 		}
 	}
 }
