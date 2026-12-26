@@ -400,6 +400,129 @@
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Primer_(film)"}]
 		},
+		"roger-dodger-2002": {
+			"checked": "2026-12-26",
+			"genre": "Comedy-drama",
+			"length": "1h 46m",
+			"creators": "Written and directed by Dylan Kidd",
+			"cast": ["Campbell Scott", "Jesse Eisenberg", "Isabella Rossellini", "Elizabeth Berkley", "Jennifer Beals"],
+			"synopsis": "A smooth-talking, cynical Manhattan ad copywriter gets a surprise visit from his 16-year-old nephew, who wants lessons in how to get girls. Uncle and nephew head out for one long night in the city, and the master class doesn't go quite the way Roger planned.",
+			"critics": "Critics loved Campbell Scott's sharp, motor-mouthed lead and the biting script, and it won Best Narrative Feature at the first Tribeca Film Festival plus a Best Debut prize at Venice.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "88%", "url": "https://www.rottentomatoes.com/m/roger_dodger"},
+				{"name": "Metacritic", "value": "75", "url": "https://www.metacritic.com/movie/roger-dodger/"},
+				{"name": "IMDb", "value": "6.8", "url": "https://www.imdb.com/title/tt0299117/"}
+			],
+			"watch": [
+				{"service": "Starz, Philo", "how": "stream", "url": "https://www.justwatch.com/us/movie/roger-dodger"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/roger-dodger"}
+			],
+			"similar": [
+				{"title": "The Squid and the Whale", "year": "2005", "why": "Jesse Eisenberg again, as a teen picking up bad ideas about women from a smug, self-absorbed father"},
+				{"title": "In the Company of Men", "year": "1997", "why": "A pitch-black indie about two corporate guys whose contempt for women turns into a cruel game"},
+				{"title": "Carnal Knowledge", "year": "1971", "why": "Mike Nichols' sharp, talky look at two men whose swagger with women hides how lonely they are"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Roger_Dodger_(film)"}]
+		},
+		"2001-a-space-odyssey-1968": {
+			"checked": "2026-12-26",
+			"genre": "Sci-fi",
+			"length": "2h 19m",
+			"creators": "Directed by Stanley Kubrick; written by Stanley Kubrick and Arthur C. Clarke",
+			"cast": ["Keir Dullea", "Gary Lockwood", "William Sylvester", "Daniel Richter", "Leonard Rossiter"],
+			"synopsis": "A mysterious black monolith shows up at turning points in human history, from our ape ancestors to a moon base in the near future. When one is dug up on the moon, a crew sets off for Jupiter with the calm, all-seeing HAL 9000 computer running their ship.",
+			"critics": "It's widely called one of the greatest and most influential films ever made, a slow and stunning meditation on human ingenuity, and it won Kubrick his only Oscar, for Best Visual Effects.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/m/1000085-2001_a_space_odyssey"},
+				{"name": "Metacritic", "value": "84", "url": "https://www.metacritic.com/movie/2001-a-space-odyssey/"},
+				{"name": "IMDb", "value": "8.3", "url": "https://www.imdb.com/title/tt0062622/"}
+			],
+			"watch": [
+				{"service": "HBO Max, Philo", "how": "stream", "url": "https://www.justwatch.com/us/search?q=2001%20A%20Space%20Odyssey"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/search?q=2001%20A%20Space%20Odyssey"}
+			],
+			"similar": [
+				{"title": "Arrival", "year": "2016", "why": "Quiet, awe-filled first contact told through linguistics instead of lasers"},
+				{"title": "Moon", "year": "2009", "why": "A lone astronaut, a soft-spoken AI and a slow-burn mystery on a lunar base"},
+				{"title": "Close Encounters of the Third Kind", "year": "1977", "why": "Spielberg's wide-eyed take on humanity reaching out to something far beyond it"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"}]
+		},
+		"barbarella-1968": {
+			"checked": "2026-12-26",
+			"genre": "Sci-fi comedy",
+			"length": "1h 38m",
+			"creators": "Directed by Roger Vadim; written by Terry Southern, Roger Vadim and others, from Jean-Claude Forest's comic",
+			"cast": ["Jane Fonda", "John Phillip Law", "Anita Pallenberg", "Milo O'Shea", "Marcel Marceau", "David Hemmings"],
+			"synopsis": "In the far future, a breezy space agent named Barbarella is sent across the galaxy to track down a missing scientist whose new weapon could end centuries of peace. Her mission drops her on a strange planet full of odd creatures, a blind angel and a wicked queen.",
+			"critics": "Critics were split: the psychedelic sets, costumes and Fonda's game performance hold up, but most find the plot thin and episodic, which is why it lives on as a camp cult classic.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "65%", "url": "https://www.rottentomatoes.com/m/barbarella"},
+				{"name": "Metacritic", "value": "51", "url": "https://www.metacritic.com/movie/barbarella/"},
+				{"name": "IMDb", "value": "5.9", "url": "https://www.imdb.com/title/tt0062711/"}
+			],
+			"watch": [
+				{"service": "MGM+", "how": "stream", "url": "https://www.justwatch.com/us/movie/barbarella-queen-of-the-galaxy"},
+				{"service": "Kanopy", "how": "stream free with a library card", "url": "https://www.justwatch.com/us/movie/barbarella-queen-of-the-galaxy"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/barbarella-queen-of-the-galaxy"}
+			],
+			"similar": [
+				{"title": "Flash Gordon", "year": "1980", "why": "Gaudy, campy space opera with the same comic-strip spirit"},
+				{"title": "Danger: Diabolik", "year": "1968", "why": "Same year and same producer, with John Phillip Law in a stylish pop-art comic adaptation"},
+				{"title": "The Fifth Element", "year": "1997", "why": "A French director's colorful, fashion-mad take on space adventure"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Barbarella_(film)"}]
+		},
+		"wild-at-heart-1990": {
+			"checked": "2026-12-26",
+			"genre": "Crime romance, black comedy",
+			"length": "2h 4m",
+			"creators": "Directed by David Lynch; written by David Lynch, from the novel by Barry Gifford",
+			"cast": ["Nicolas Cage", "Laura Dern", "Willem Dafoe", "Diane Ladd", "Isabella Rossellini", "Harry Dean Stanton"],
+			"synopsis": "Sailor and Lula are young, wildly in love and on the run, heading out across the American South after Sailor breaks parole. Lula's furious mother wants them apart at any cost and hires some very bad people to make it happen.",
+			"critics": "It won the Palme d'Or at Cannes and got Diane Ladd an Oscar nomination, but it split critics at the time, and its reputation has grown since as one of Lynch's wildest rides.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "66%", "url": "https://www.rottentomatoes.com/m/wild_at_heart"},
+				{"name": "Metacritic", "value": "52", "url": "https://www.metacritic.com/movie/wild-at-heart/"},
+				{"name": "IMDb", "value": "7.2", "url": "https://www.imdb.com/title/tt0100935/"}
+			],
+			"watch": [
+				{"service": "Criterion Channel", "how": "stream", "url": "https://www.justwatch.com/us/movie/wild-at-heart"},
+				{"service": "Amazon, Apple TV", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/wild-at-heart"}
+			],
+			"similar": [
+				{"title": "Blue Velvet", "year": "1986", "why": "Lynch's earlier dive under small-town America, also with Laura Dern and Isabella Rossellini"},
+				{"title": "True Romance", "year": "1993", "why": "Another lovers-on-the-run crime story full of violence, style and big characters"},
+				{"title": "Raising Arizona", "year": "1987", "why": "Nicolas Cage as a lovestruck ex-con in an off-kilter, cartoonish crime comedy"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wild_at_Heart_(film)"}]
+		},
+		"leaving-las-vegas-1995": {
+			"checked": "2026-12-26",
+			"genre": "Romantic drama",
+			"length": "1h 51m",
+			"creators": "Directed by Mike Figgis; written by Mike Figgis, from the novel by John O'Brien",
+			"cast": ["Nicolas Cage", "Elisabeth Shue", "Julian Sands", "Richard Lewis", "Steven Weber"],
+			"synopsis": "After losing his family and his job, a Hollywood screenwriter moves to Las Vegas, planning to drink himself to death. There he meets Sera, a sex worker, and the two strike up an unlikely, tender bond with no strings attached.",
+			"critics": "Critics loved it for its raw, unflinching performances: Nicolas Cage won the Oscar for Best Actor, and it was also nominated for Best Actress (Shue), Best Director and Best Adapted Screenplay.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/m/leaving_las_vegas"},
+				{"name": "Metacritic", "value": "82", "url": "https://www.metacritic.com/movie/leaving-las-vegas/"},
+				{"name": "IMDb", "value": "7.5", "url": "https://www.imdb.com/title/tt0113627/"}
+			],
+			"watch": [
+				{"service": "MGM+, Philo, fuboTV", "how": "stream", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Plex", "how": "stream free with ads", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Kanopy, Hoopla", "how": "stream free with a library card", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"}
+			],
+			"similar": [
+				{"title": "The Lost Weekend", "year": "1945", "why": "Billy Wilder's Best Picture winner, the classic, unsparing film about an alcoholic writer"},
+				{"title": "Days of Wine and Roses", "year": "1962", "why": "A couple's love story pulled apart by drinking, with Jack Lemmon and Lee Remick at their best"},
+				{"title": "Requiem for a Dream", "year": "2000", "why": "An intense, hard-to-shake look at addiction swallowing people whole"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Leaving_Las_Vegas"}]
+		},
 		"ex-machina-2014": {
 			"checked": "2026-12-25",
 			"genre": "Sci-fi psychological thriller",
