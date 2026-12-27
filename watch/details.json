@@ -1,8 +1,8 @@
 {
-	"updated": "2026-12-26",
+	"updated": "2026-12-27",
 	"items": {
 		"the-expanse-2015": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Space opera / sci-fi noir",
 			"length": "6 seasons, 62 episodes (ended 2022)",
 			"creators": "Developed by Mark Fergus and Hawk Ostby, from the novels by James S. A. Corey",
@@ -15,7 +15,7 @@
 				{"name": "IMDb", "value": "8.5", "url": "https://www.imdb.com/title/tt3230854/"}
 			],
 			"watch": [
-				{"service": "Prime Video", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/the-expanse"},
+				{"service": "Prime Video", "how": "stream, leaving around Jan 12", "url": "https://www.justwatch.com/us/tv-show/the-expanse"},
 				{"service": "Apple TV, Fandango at Home, Amazon", "how": "buy", "url": "https://www.justwatch.com/us/tv-show/the-expanse"}
 			],
 			"similar": [
@@ -26,7 +26,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)"}]
 		},
 		"wild-horse-nine-2026": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Black comedy / spy drama",
 			"length": "1h 56m",
 			"creators": "Written and directed by Martin McDonagh",
@@ -50,7 +50,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wild_Horse_Nine"}]
 		},
 		"the-only-living-pickpocket-in-new-york-2026": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Crime drama",
 			"length": "1h 28m",
 			"creators": "Written and directed by Noah Segan",
@@ -74,7 +74,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Only_Living_Pickpocket_in_New_York"}]
 		},
 		"serenity-2005": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi western",
 			"length": "1h 59m",
 			"creators": "Written and directed by Joss Whedon",
@@ -97,7 +97,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Serenity_(2005_film)"}]
 		},
 		"upgrade-2018": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi action thriller",
 			"length": "1h 40m",
 			"creators": "Written and directed by Leigh Whannell",
@@ -121,7 +121,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Upgrade_(film)"}]
 		},
 		"paradise-2025": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Political thriller / post-apocalyptic mystery",
 			"length": "2 seasons, 16 episodes; a third and final season is due April 26, 2027",
 			"creators": "Created by Dan Fogelman",
@@ -144,7 +144,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Paradise_(2025_TV_series)"}]
 		},
 		"mr-inbetween-2018": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Dark comedy crime drama",
 			"length": "3 seasons, 26 half-hour episodes (ended 2021)",
 			"creators": "Created and written by Scott Ryan; directed by Nash Edgerton",
@@ -168,7 +168,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mr_Inbetween"}]
 		},
 		"industry-2020": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Finance drama",
 			"length": "4 seasons, 32 episodes; a fifth and final season is coming (no date yet)",
 			"creators": "Created by Mickey Down and Konrad Kay",
@@ -192,7 +192,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Industry_(TV_series)"}]
 		},
 		"you-can-see-everything-2026": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Documentary",
 			"length": "2h 54m",
 			"creators": "Directed by Nathan Fielder and Lance Oppenheim",
@@ -205,7 +205,7 @@
 				{"name": "IMDb", "value": "8.6", "url": "https://www.imdb.com/title/tt45368240/"}
 			],
 			"watch": [
-				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/you-can-see-everything"}
+				{"service": "Amazon, Apple TV, Fandango at Home, Plex", "how": "rent or buy (Plex rent only)", "url": "https://www.justwatch.com/us/movie/you-can-see-everything"}
 			],
 			"similar": [
 				{"title": "The Rehearsal", "year": "2022", "why": "Fielder's series blurring staged and real life"},
@@ -215,7 +215,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"}]
 		},
 		"severance-2022": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi workplace thriller",
 			"length": "2 seasons, 19 episodes; season 3 is filming (no date yet)",
 			"creators": "Created by Dan Erickson; Ben Stiller directs and executive produces",
@@ -238,7 +238,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Severance_(TV_series)"}]
 		},
 		"pluribus-2025": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi drama / dark comedy",
 			"length": "1 season, 9 episodes; season 2 is filming (no date yet)",
 			"creators": "Created by Vince Gilligan",
@@ -261,7 +261,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pluribus_(TV_series)"}]
 		},
 		"the-night-of-2016": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Crime drama miniseries",
 			"length": "8 episodes (limited series, 2016)",
 			"creators": "Richard Price and Steven Zaillian",
@@ -285,7 +285,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Night_Of"}]
 		},
 		"silo-2023": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Dystopian sci-fi mystery",
 			"length": "3 seasons, 30 episodes so far; the fourth and final season starts July 9, 2027",
 			"creators": "Graham Yost, from Hugh Howey's Silo novels",
@@ -308,7 +308,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Silo_(TV_series)"}]
 		},
 		"slow-horses-2022": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Spy thriller with dark comedy",
 			"length": "6 seasons, 36 episodes so far; renewed through season 10",
 			"creators": "Will Smith (the British comedy writer), from Mick Herron's Slough House novels",
@@ -331,7 +331,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Slow_Horses"}]
 		},
 		"in-bruges-2008": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Dark crime comedy",
 			"length": "1h 47m",
 			"creators": "Written and directed by Martin McDonagh",
@@ -354,7 +354,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/In_Bruges"}]
 		},
 		"hell-or-high-water-2016": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Modern Western heist thriller",
 			"length": "1h 42m",
 			"creators": "Directed by David Mackenzie; written by Taylor Sheridan",
@@ -378,7 +378,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hell_or_High_Water_(film)"}]
 		},
 		"primer-2004": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi thriller",
 			"length": "1h 17m",
 			"creators": "Written, directed, produced, edited and scored by Shane Carruth",
@@ -401,7 +401,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Primer_(film)"}]
 		},
 		"roger-dodger-2002": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Comedy-drama",
 			"length": "1h 46m",
 			"creators": "Written and directed by Dylan Kidd",
@@ -425,7 +425,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Roger_Dodger_(film)"}]
 		},
 		"2001-a-space-odyssey-1968": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi",
 			"length": "2h 19m",
 			"creators": "Directed by Stanley Kubrick; written by Stanley Kubrick and Arthur C. Clarke",
@@ -449,7 +449,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"}]
 		},
 		"barbarella-1968": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi comedy",
 			"length": "1h 38m",
 			"creators": "Directed by Roger Vadim; written by Terry Southern, Roger Vadim and others, from Jean-Claude Forest's comic",
@@ -474,7 +474,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Barbarella_(film)"}]
 		},
 		"wild-at-heart-1990": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Crime romance, black comedy",
 			"length": "2h 4m",
 			"creators": "Directed by David Lynch; written by David Lynch, from the novel by Barry Gifford",
@@ -488,7 +488,7 @@
 			],
 			"watch": [
 				{"service": "Criterion Channel", "how": "stream", "url": "https://www.justwatch.com/us/movie/wild-at-heart"},
-				{"service": "Amazon, Apple TV", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/wild-at-heart"}
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/wild-at-heart"}
 			],
 			"similar": [
 				{"title": "Blue Velvet", "year": "1986", "why": "Lynch's earlier dive under small-town America, also with Laura Dern and Isabella Rossellini"},
@@ -498,7 +498,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wild_at_Heart_(film)"}]
 		},
 		"leaving-las-vegas-1995": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Romantic drama",
 			"length": "1h 51m",
 			"creators": "Directed by Mike Figgis; written by Mike Figgis, from the novel by John O'Brien",
@@ -513,7 +513,7 @@
 			"watch": [
 				{"service": "MGM+, Philo, fuboTV", "how": "stream", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
 				{"service": "Plex", "how": "stream free with ads", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
-				{"service": "Kanopy, Hoopla", "how": "stream free with a library card", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Kanopy, Hoopla", "how": "stream free with a library card (Hoopla leaving around Dec 30)", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
 				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"}
 			],
 			"similar": [
@@ -524,7 +524,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Leaving_Las_Vegas"}]
 		},
 		"ex-machina-2014": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi psychological thriller",
 			"length": "1h 48m",
 			"creators": "Written and directed by Alex Garland",
@@ -547,7 +547,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ex_Machina_(film)"}]
 		},
 		"blade-runner-1982": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Sci-fi noir",
 			"length": "1h 57m (The Final Cut; other cuts run a few minutes longer)",
 			"creators": "Directed by Ridley Scott; based on Philip K. Dick's Do Androids Dream of Electric Sheep?",
@@ -569,7 +569,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Blade_Runner"}]
 		},
 		"jiro-dreams-of-sushi-2011": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Documentary, food",
 			"length": "1h 21m",
 			"creators": "Directed by David Gelb",
@@ -581,8 +581,8 @@
 				{"name": "Metacritic", "value": "77", "url": "https://www.metacritic.com/movie/jiro-dreams-of-sushi/"}
 			],
 			"watch": [
-				{"service": "Prime Video", "how": "included", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
-				{"service": "Tubi, The Roku Channel, YouTube", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
+				{"service": "Prime Video, fuboTV", "how": "included", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
+				{"service": "Tubi, Roku Channel, YouTube, Philo, Fandango Free", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
 				{"service": "Kanopy, Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"}
 			],
 			"similar": [
@@ -593,7 +593,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Jiro_Dreams_of_Sushi"}]
 		},
 		"man-on-wire-2008": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Documentary",
 			"length": "1h 34m",
 			"creators": "Directed by James Marsh",
@@ -605,8 +605,8 @@
 				{"name": "Metacritic", "value": "89", "url": "https://www.metacritic.com/movie/man-on-wire/"}
 			],
 			"watch": [
-				{"service": "Netflix", "how": "included", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
-				{"service": "The Roku Channel, YouTube, Tubi", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
+				{"service": "Netflix, Prime Video", "how": "included", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
+				{"service": "The Roku Channel, YouTube, Tubi", "how": "free with ads (YouTube leaving around Jan 23)", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
 				{"service": "Kanopy, Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/man-on-wire"}
 			],
 			"similar": [
@@ -617,7 +617,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Man_on_Wire"}]
 		},
 		"the-deer-hunter-1978": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "War drama",
 			"length": "3h 3m",
 			"creators": "Directed by Michael Cimino",
@@ -640,7 +640,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Deer_Hunter"}]
 		},
 		"swingers-1996": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Comedy",
 			"length": "1h 36m",
 			"creators": "Directed by Doug Liman; written by Jon Favreau",
@@ -664,7 +664,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Swingers_(1996_film)"}]
 		},
 		"made-2001": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Crime comedy",
 			"length": "1h 35m",
 			"creators": "Written and directed by Jon Favreau",
@@ -676,7 +676,8 @@
 				{"name": "Metacritic", "value": "62", "url": "https://www.metacritic.com/movie/made/"}
 			],
 			"watch": [
-				{"service": "Fandango at Home Free, Tubi", "how": "free with ads (Tubi leaving around Jan 1)", "url": "https://www.justwatch.com/us/movie/made"},
+				{"service": "Fandango at Home Free, Fawesome, Tubi", "how": "free with ads (Tubi leaving around Dec 31)", "url": "https://www.justwatch.com/us/movie/made"},
+				{"service": "Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/made"},
 				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/made"}
 			],
 			"similar": [
@@ -687,7 +688,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Made_(2001_film)"}]
 		},
 		"dark-2017": {
-			"checked": "2026-12-25",
+			"checked": "2026-12-27",
 			"genre": "Time-travel mystery thriller (German)",
 			"length": "3 seasons, 26 episodes (ended 2020)",
 			"creators": "Baran bo Odar and Jantje Friese",
@@ -710,7 +711,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)"}]
 		},
 		"austin-powers-international-man-of-mystery-1997": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Spy spoof comedy",
 			"length": "1h 29m",
 			"creators": "Directed by Jay Roach; written by Mike Myers",
@@ -735,7 +736,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Austin_Powers:_International_Man_of_Mystery"}]
 		},
 		"boogie-nights-1997": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Drama",
 			"length": "2h 35m",
 			"creators": "Written and directed by Paul Thomas Anderson",
@@ -758,7 +759,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boogie_Nights"}]
 		},
 		"your-friends-neighbors-1998": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Black comedy",
 			"length": "1h 40m",
 			"creators": "Written and directed by Neil LaBute",
@@ -781,7 +782,7 @@
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Your_Friends_%26_Neighbors_(film)"}]
 		},
 		"your-friends-neighbors-2025": {
-			"checked": "2026-12-26",
+			"checked": "2026-12-27",
 			"genre": "Dark comedy crime drama",
 			"length": "2 seasons, 19 episodes; renewed for season 3 (no date yet)",
 			"creators": "Created by Jonathan Tropper",
