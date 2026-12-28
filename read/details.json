@@ -288,6 +288,28 @@
 				{"label": "Penguin Random House", "url": "https://www.penguinrandomhouse.com/books/550188/range-by-david-epstein/9780735214491"}
 			]
 		},
+		"a-wall-is-also-a-road-2026": {
+			"checked": "2026-12-28",
+			"genre": "Science fiction",
+			"pages": "304 pages (Tor hardcover)",
+			"published": "October 6, 2026, Tor Books (US); Orbit (UK)",
+			"formats": "Hardcover, ebook",
+			"synopsis": "Gardenpath is a graduate student, and also a slime mold from an ancient civilization that lives in the space between the stars. Doing fieldwork in a remote corner of the galaxy, they find a planet full of life, language and culture, and land in the city of Pompeii, hidden in a survival suit. Murtis, who works in the city's brothel, takes the strange visitor in without much fuss, and Gardenpath, who came to finish their research and make their name, starts to wonder whether there's more to life than academic achievement.",
+			"critics": "A new novel from Annalee Newitz, who founded io9 and edited Gizmodo. The publisher pitches it as warm, thoughtful sci-fi for fans of Becky Chambers and Martha Wells.",
+			"watch": [
+				{"service": "Libby (library)", "how": "borrow", "url": "https://www.overdrive.com/search?q=a+wall+is+also+a+road"},
+				{"service": "Bookshop.org", "how": "buy", "url": "https://bookshop.org/p/books/a-wall-is-also-a-road-annalee-newitz/86441005e9e8be3f"},
+				{"service": "Amazon", "how": "buy", "url": "https://www.amazon.com/dp/1250228034"}
+			],
+			"similar": [
+				{"title": "A Psalm for the Wild-Built", "year": "2021", "why": "Becky Chambers' gentle story of a tea monk and a robot asking what a life is for"},
+				{"title": "All Systems Red", "year": "2017", "why": "Martha Wells' Murderbot, an outsider among humans, funny and oddly moving"},
+				{"title": "Light from Uncommon Stars", "year": "2021", "why": "Ryka Aoki's warm mix of alien refugees, a violin prodigy and a donut shop"}
+			],
+			"links": [
+				{"label": "Bookreporter", "url": "https://www.bookreporter.com/reviews/a-wall-is-also-a-road"}
+			]
+		},
 		"jesus-son-1992": {
 			"checked": "2026-12-26",
 			"genre": "Short story collection",
