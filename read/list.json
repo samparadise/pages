@@ -1,7 +1,8 @@
 {
-	"updated": "2026-12-26",
+	"updated": "2026-12-28",
 	"items": [
 		{"title": "Hyperion", "year": "1989", "kind": "Novel", "by": "Dan Simmons", "why": "First of the Hyperion Cantos: pilgrims, a time-bending monster, sci-fi Canterbury Tales.", "added": "2026-05-06", "status": "now"},
+		{"title": "A Wall Is Also a Road", "year": "2026", "kind": "Novel", "by": "Annalee Newitz", "why": "A grad student who's also a slime mold from between the stars lands in ancient Pompeii.", "added": "2026-12-28", "status": "now"},
 		{"title": "Sleeping Beauties", "year": "2026", "kind": "Book", "by": "David Byrne", "why": "A Christmas present I'm very excited about: why good ideas go dormant and how they wake up.", "added": "2026-12-25", "status": "todo"},
 		{"title": "Range", "year": "2019", "kind": "Book", "by": "David Epstein", "why": "Why generalists and late starters beat early specialists. Pairs with Sleeping Beauties.", "added": "2026-12-26", "status": "todo"},
 		{"title": "Lonesome Dove", "year": "1985", "kind": "Novel", "by": "Larry McMurtry", "status": "done", "done": "2026-12-24", "note": "Sprawling cowboy adventure. Fantastic."},
