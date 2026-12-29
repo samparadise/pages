@@ -823,10 +823,34 @@
 			],
 			"similar": [
 				{"title": "Robot & Frank", "year": "2012", "why": "A loner and his home robot, gentle and funny"},
-				{"title": "Marcel the Shell with Shoes On", "year": "2021", "why": "A tiny, heartfelt mockumentary that also grew out of a short"},
+				{"title": "Lars and the Real Girl", "year": "2007", "why": "A lonely man, an unlikely companion and a town that plays along; sweet and odd"},
 				{"title": "Napoleon Dynamite", "year": "2004", "why": "Small-town oddballs and bone-dry humor"}
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Brian_and_Charles"}]
+		},
+		"marcel-the-shell-with-shoes-on-2021": {
+			"checked": "2026-12-29",
+			"genre": "Stop-motion mockumentary",
+			"length": "1h 30m",
+			"creators": "Directed by Dean Fleischer Camp; written by Dean Fleischer Camp, Jenny Slate and Nick Paley, from their short films",
+			"cast": ["Jenny Slate", "Isabella Rossellini", "Rosa Salazar", "Thomas Mann", "Dean Fleischer Camp", "Lesley Stahl"],
+			"synopsis": "Marcel is a one-inch shell with one googly eye and a pair of tiny shoes. He lives with his grandmother Connie in an Airbnb, after the rest of their family vanished. A filmmaker staying there starts making videos of him, and when they go viral, Marcel sets out to find his lost family.",
+			"critics": "Critics loved it as funny, tender and surprisingly profound. It was nominated for the Oscar for Best Animated Feature.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "98%", "url": "https://www.rottentomatoes.com/m/marcel_the_shell_with_shoes_on"},
+				{"name": "Metacritic", "value": "80", "url": "https://www.metacritic.com/movie/marcel-the-shell-with-shoes-on/"},
+				{"name": "IMDb", "value": "7.6", "url": "https://www.imdb.com/find/?q=Marcel%20the%20Shell%20with%20Shoes%20On"}
+			],
+			"watch": [
+				{"service": "Amazon, Fandango at Home, Plex, Spectrum", "how": "rent $3.99", "url": "https://www.justwatch.com/us/movie/marcel-the-shell-with-shoes-on"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "buy $4.99", "url": "https://www.justwatch.com/us/movie/marcel-the-shell-with-shoes-on"}
+			],
+			"similar": [
+				{"title": "Fantastic Mr. Fox", "year": "2009", "why": "Handmade stop-motion with deadpan wit and a lot of heart"},
+				{"title": "Paddington 2", "year": "2017", "why": "A small, polite hero whose kindness wins everyone over"},
+				{"title": "Wallace & Gromit: The Curse of the Were-Rabbit", "year": "2005", "why": "Clay-animated British charm, funny for every age"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Marcel_the_Shell_with_Shoes_On_(2021_film)"}]
 		},
 		"that-christmas-2024": {
 			"checked": "2026-12-29",
