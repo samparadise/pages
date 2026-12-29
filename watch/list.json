@@ -20,6 +20,7 @@
 		{"title": "Your Friends & Neighbors", "year": "2025–", "kind": "TV", "where": "Apple TV", "status": "done", "note": "A favorite. Recommend. The movie too.", "mark": "fav"},
 		{"title": "Brian and Charles", "year": "2022", "kind": "Movie", "by": "Jim Archer", "status": "done", "note": "Great. Recommend.", "mark": "fav"},
 		{"title": "That Christmas", "year": "2024", "kind": "Movie", "by": "Simon Otto", "where": "Netflix", "status": "done", "note": "Great. Recommend.", "mark": "fav"},
+		{"title": "Marcel the Shell with Shoes On", "year": "2021", "kind": "Movie", "by": "Dean Fleischer Camp", "where": "Rent on Amazon or Apple TV", "status": "done", "note": "Fantastic. Recommend.", "mark": "fav"},
 		{"title": "The Expanse", "year": "2015–2022", "kind": "TV", "where": "Prime Video", "why": "Hard-ish sci-fi; picked after Severance and Pluribus.", "added": "2026-11-21", "status": "now"},
 		{"title": "Wild Horse Nine", "year": "2026", "kind": "Movie", "by": "Martin McDonagh", "where": "Not streaming yet", "why": "Waiting for the home release.", "added": "2026-12-16", "status": "todo"},
 		{"title": "The Only Living Pickpocket in New York", "year": "2026", "kind": "Movie", "by": "Noah Segan", "status": "done", "done": "2026-12-24", "note": "Fantastic. Recommend."},
