@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-27",
+	"updated": "2026-12-29",
 	"items": {
 		"the-expanse-2015": {
 			"checked": "2026-12-27",
@@ -803,6 +803,78 @@
 				{"title": "Mad Men", "year": "2007", "why": "Jon Hamm as another polished man whose life is a performance"}
 			],
 			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Your_Friends_%26_Neighbors_(TV_series)"}]
+		},
+		"brian-and-charles-2022": {
+			"checked": "2026-12-29",
+			"genre": "Sci-fi comedy-drama",
+			"length": "1h 30m",
+			"creators": "Directed by Jim Archer; written by David Earl and Chris Hayward",
+			"cast": ["David Earl", "Chris Hayward", "Louise Brealey", "Jamie Michie", "Nina Sosanya"],
+			"synopsis": "A lonely inventor in rural Wales, whose gadgets rarely work, builds a robot out of a washing machine and a mannequin head. The robot teaches itself English from a dictionary and soon wants to see the world beyond the cottage.",
+			"critics": "Most critics found its deadpan, homemade charm sweet and funny, with a few finding it a bit too quirky.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "85%", "url": "https://www.rottentomatoes.com/m/brian_and_charles"},
+				{"name": "Metacritic", "value": "66", "url": "https://www.metacritic.com/movie/brian-and-charles/"},
+				{"name": "IMDb", "value": "6.7", "url": "https://www.imdb.com/title/tt13270424/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "stream", "url": "https://www.justwatch.com/us/movie/brian-and-charles"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent $3.99 or buy $14.99", "url": "https://www.justwatch.com/us/movie/brian-and-charles"}
+			],
+			"similar": [
+				{"title": "Robot & Frank", "year": "2012", "why": "A loner and his home robot, gentle and funny"},
+				{"title": "Marcel the Shell with Shoes On", "year": "2021", "why": "A tiny, heartfelt mockumentary that also grew out of a short"},
+				{"title": "Napoleon Dynamite", "year": "2004", "why": "Small-town oddballs and bone-dry humor"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Brian_and_Charles"}]
+		},
+		"that-christmas-2024": {
+			"checked": "2026-12-29",
+			"genre": "Animated Christmas comedy",
+			"length": "1h 31m",
+			"creators": "Directed by Simon Otto; written by Richard Curtis and Peter Souter, from the books by Richard Curtis and Rebecca Cobb",
+			"cast": ["Brian Cox", "Bill Nighy", "Fiona Shaw", "Jodie Whittaker", "Rhys Darby"],
+			"synopsis": "The biggest snowstorm on record hits a seaside English town just before Christmas and upends everyone's plans. Several kids' stories weave together, including a pair of twin sisters, while even Santa struggles to arrive on time.",
+			"critics": "Critics called it warm and lovely to look at, though the story felt familiar and the jokes light.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "67%", "url": "https://www.rottentomatoes.com/m/that_christmas"},
+				{"name": "Metacritic", "value": "60", "url": "https://www.metacritic.com/movie/that-christmas/"},
+				{"name": "IMDb", "value": "6.8", "url": "https://www.imdb.com/title/tt14855468/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "stream", "url": "https://www.justwatch.com/us/movie/that-christmas"}
+			],
+			"similar": [
+				{"title": "Klaus", "year": "2019", "why": "A hand-drawn Netflix Christmas film, funny and moving"},
+				{"title": "Arthur Christmas", "year": "2011", "why": "British animated comedy about Santa's family business"},
+				{"title": "Love Actually", "year": "2003", "why": "Richard Curtis's live-action Christmas film, also told as linked stories"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/That_Christmas"}]
+		},
+		"hunt-for-the-wilderpeople-2016": {
+			"checked": "2026-12-29",
+			"genre": "Adventure comedy",
+			"length": "1h 41m",
+			"creators": "Written and directed by Taika Waititi, from Barry Crump's novel Wild Pork and Watercress",
+			"cast": ["Sam Neill", "Julian Dennison", "Rima Te Wiata", "Rachel House", "Rhys Darby"],
+			"synopsis": "Ricky, a defiant city foster kid, is placed with a couple on a remote New Zealand farm. He ends up on the run in the bush with his gruff foster uncle while a national manhunt closes in.",
+			"critics": "Critics widely praised it as very funny and touching, with great work from Neill and Dennison.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "97%", "url": "https://www.rottentomatoes.com/m/hunt_for_the_wilderpeople"},
+				{"name": "Metacritic", "value": "81", "url": "https://www.metacritic.com/movie/hunt-for-the-wilderpeople/"},
+				{"name": "IMDb", "value": "7.8", "url": "https://www.imdb.com/title/tt4698684/"}
+			],
+			"watch": [
+				{"service": "Prime Video, Peacock", "how": "stream", "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"},
+				{"service": "Tubi, The Roku Channel, Plex", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"}
+			],
+			"similar": [
+				{"title": "Boy", "year": "2010", "why": "Waititi's earlier New Zealand coming-of-age comedy"},
+				{"title": "Moonrise Kingdom", "year": "2012", "why": "Kids on the run from the grown-ups in the wilderness, quirky and sweet"},
+				{"title": "Captain Fantastic", "year": "2016", "why": "An off-grid family clashing with the outside world"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hunt_for_the_Wilderpeople"}]
 		}
 	}
 }
