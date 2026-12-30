@@ -12,8 +12,8 @@
    Homes = the shortlist; suggestions = "You might like" (new matches from the checks, tagged New
    for 14 days after "seen"). Deep link: /homes/#home=<id>.
    To-do tick boxes start from "done" in the data; ticking one is remembered on that device only.
-   Public page: listing facts, Sam's likes and the checklists only. No money or negotiation notes
-   (those wait for the j2auth-backed private section; see the placeholder in the panel).
+   Public page: listing facts, Sam's likes and the checklists only. No money or negotiation notes;
+   those stay in Sam's private notes, off the site.
    Sam's controls (?me once on his phone, shared with /watch/): Pass / + Shortlist buttons that
    draft a Telegram message to Sal. All text is set with textContent; only https links render. */
 (function () {
@@ -241,11 +241,6 @@
 				tb.appendChild(tr);
 			});
 			section("Price history").appendChild(tb);
-		}
-
-		if (me && !isSuggestion) {
-			var p = section("Private notes");
-			p.appendChild(el("p", "homes-private shelf-panel-small", "Numbers and negotiation notes will show here once sign-in is set up."));
 		}
 
 		var lk = el("p", "shelf-panel-links");
