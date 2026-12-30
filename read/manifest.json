@@ -1,0 +1,10 @@
+{
+	"name": "To Read",
+	"short_name": "Read",
+	"start_url": "/read/?me",
+	"scope": "/read/",
+	"display": "standalone",
+	"background_color": "#121212",
+	"theme_color": "#121212",
+	"icons": [{"src": "/img/apps/read.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

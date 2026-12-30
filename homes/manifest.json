@@ -1,0 +1,10 @@
+{
+	"name": "Homes",
+	"short_name": "Homes",
+	"start_url": "/homes/?me",
+	"scope": "/homes/",
+	"display": "standalone",
+	"background_color": "#121212",
+	"theme_color": "#121212",
+	"icons": [{"src": "/img/apps/homes.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

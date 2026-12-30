@@ -1,0 +1,904 @@
+{
+	"updated": "2026-12-29",
+	"items": {
+		"the-expanse-2015": {
+			"checked": "2026-12-27",
+			"genre": "Space opera / sci-fi noir",
+			"length": "6 seasons, 62 episodes (ended 2022)",
+			"creators": "Developed by Mark Fergus and Hawk Ostby, from the novels by James S. A. Corey",
+			"cast": ["Steven Strait", "Dominique Tipper", "Wes Chatham", "Shohreh Aghdashloo", "Thomas Jane"],
+			"synopsis": "A few centuries from now, people have spread across the solar system, and Earth, Mars and the hardscrabble Belt are one bad day away from war. A worn-out detective, a hard-nosed UN politician and the crew of a small ice-hauling ship each start pulling on threads of the same buried conspiracy.",
+			"critics": "Critics found it slow to get going in season one, then hailed it as one of the smartest, most grounded space dramas on TV, with nearly perfect reviews for its later seasons.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "95%", "url": "https://www.rottentomatoes.com/tv/the_expanse"},
+				{"name": "Metacritic", "value": "72", "url": "https://www.metacritic.com/tv/the-expanse/"},
+				{"name": "IMDb", "value": "8.5", "url": "https://www.imdb.com/title/tt3230854/"}
+			],
+			"watch": [
+				{"service": "Prime Video", "how": "stream, leaving around Jan 12", "url": "https://www.justwatch.com/us/tv-show/the-expanse"},
+				{"service": "Apple TV, Fandango at Home, Amazon", "how": "buy", "url": "https://www.justwatch.com/us/tv-show/the-expanse"}
+			],
+			"similar": [
+				{"title": "Battlestar Galactica", "year": "2004", "why": "Serious, political space drama built on its characters"},
+				{"title": "For All Mankind", "year": "2019", "why": "Hard-ish sci-fi about people pushing out into space, with real stakes"},
+				{"title": "Firefly", "year": "2002", "why": "A scrappy ship's crew as found family, out on the fringes"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)"}]
+		},
+		"wild-horse-nine-2026": {
+			"checked": "2026-12-27",
+			"genre": "Black comedy / spy drama",
+			"length": "1h 56m",
+			"creators": "Written and directed by Martin McDonagh",
+			"cast": ["John Malkovich", "Sam Rockwell", "Steve Buscemi", "Parker Posey", "Tom Waits"],
+			"synopsis": "In 1973, two CIA men are posted to Easter Island, supposedly for a quiet break, as Chile edges toward a coup. One of them is ill and losing his memory, and the job and the past they share make the trip anything but restful.",
+			"critics": "Reviewers largely loved its mix of gallows humor and sadness, singling out Malkovich (Best Actor at Venice), though a few felt it treats its Chilean setting like a postcard.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "93%", "url": "https://www.rottentomatoes.com/m/wild_horse_nine"},
+				{"name": "Metacritic", "value": "77", "url": "https://www.metacritic.com/movie/wild-horse-nine/"},
+				{"name": "IMDb", "value": "8.1", "url": "https://www.imdb.com/title/tt15799564/"}
+			],
+			"watch": [
+				{"service": "Theaters", "how": "in theaters since Nov 6", "url": "https://www.justwatch.com/us/movie/wild-horse-nine"},
+				{"service": "Streaming and digital", "how": "not yet available in the US", "url": "https://www.justwatch.com/us/movie/wild-horse-nine"}
+			],
+			"similar": [
+				{"title": "The Banshees of Inisherin", "year": "2022", "why": "McDonagh's funny, sad portrait of a friendship falling apart"},
+				{"title": "Burn After Reading", "year": "2008", "why": "Spy-world farce where the CIA looks thoroughly human"},
+				{"title": "Fargo", "year": "1996", "why": "Crime, deadpan humor and real heart in one package"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wild_Horse_Nine"}]
+		},
+		"the-only-living-pickpocket-in-new-york-2026": {
+			"checked": "2026-12-27",
+			"genre": "Crime drama",
+			"length": "1h 28m",
+			"creators": "Written and directed by Noah Segan",
+			"cast": ["John Turturro", "Giancarlo Esposito", "Tatiana Maslany", "Steve Buscemi", "Will Price"],
+			"synopsis": "Harry, an old-school Bronx pickpocket, is running out of road in a city where almost nobody carries cash anymore. One lift goes badly wrong, and he has a few hours to undo it before a crime family comes after him and the wife he looks after.",
+			"critics": "Critics called it a warm, small-scale character piece more than a thriller, with Turturro giving one of the best performances of his career (it earned him a Golden Globe nomination).",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "97%", "url": "https://www.rottentomatoes.com/m/the_only_living_pickpocket_in_new_york"},
+				{"name": "Metacritic", "value": "82", "url": "https://www.metacritic.com/movie/the-only-living-pickpocket-in-new-york/"},
+				{"name": "IMDb", "value": "7.0", "url": "https://www.imdb.com/title/tt36482679/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/the-only-living-pickpocket-in-new-york"},
+				{"service": "Theaters", "how": "limited", "url": "https://www.justwatch.com/us/movie/the-only-living-pickpocket-in-new-york"}
+			],
+			"similar": [
+				{"title": "Pickpocket", "year": "1959", "why": "Robert Bresson's classic, quiet study of a thief"},
+				{"title": "Uncut Gems", "year": "2019", "why": "A New York hustler racing the clock while everything closes in"},
+				{"title": "Good Time", "year": "2017", "why": "One frantic night in New York, driven by a single desperate man"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Only_Living_Pickpocket_in_New_York"}]
+		},
+		"serenity-2005": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi western",
+			"length": "1h 59m",
+			"creators": "Written and directed by Joss Whedon",
+			"cast": ["Nathan Fillion", "Gina Torres", "Alan Tudyk", "Summer Glau", "Chiwetel Ejiofor"],
+			"synopsis": "The big-screen follow-up to Firefly. Captain Mal Reynolds and his small smuggling crew scrape a living on the edges of a galaxy run by the Alliance. One passenger is a troubled young woman the government badly wants back, and a relentless agent is sent to get her.",
+			"critics": "Critics enjoyed it as a witty, fast space adventure with a lived-in crew and sharp dialogue, even if it plays a bit like a TV show on a bigger budget.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "82%", "url": "https://www.rottentomatoes.com/m/serenity"},
+				{"name": "Metacritic", "value": "74", "url": "https://www.metacritic.com/movie/serenity/"},
+				{"name": "IMDb", "value": "7.8", "url": "https://www.imdb.com/title/tt0379786/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/serenity"}
+			],
+			"similar": [
+				{"title": "Firefly", "year": "2002", "why": "The series this film wraps up"},
+				{"title": "Guardians of the Galaxy", "year": "2014", "why": "Misfit crew, jokes and heart in space"},
+				{"title": "Galaxy Quest", "year": "1999", "why": "Fun, affectionate sci-fi adventure with a great ensemble"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Serenity_(2005_film)"}]
+		},
+		"upgrade-2018": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi action thriller",
+			"length": "1h 40m",
+			"creators": "Written and directed by Leigh Whannell",
+			"cast": ["Logan Marshall-Green", "Betty Gabriel", "Harrison Gilbertson"],
+			"synopsis": "In the near future, Grey, a mechanic who distrusts technology, is left paralyzed after a brutal attack. An experimental chip implant gets him moving again, and it turns out to have plans of its own as he hunts the people responsible.",
+			"critics": "Critics saw it as a lean, inventive B-movie with startling fight scenes and dark humor, punching well above its small budget.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "88%", "url": "https://www.rottentomatoes.com/m/upgrade_2018"},
+				{"name": "Metacritic", "value": "67", "url": "https://www.metacritic.com/movie/upgrade/"},
+				{"name": "IMDb", "value": "7.5", "url": "https://www.imdb.com/title/tt6499752/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "stream", "url": "https://www.justwatch.com/us/movie/upgrade"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/upgrade"}
+			],
+			"similar": [
+				{"title": "The Invisible Man", "year": "2020", "why": "Whannell's next film: tense, smart, tech-driven"},
+				{"title": "RoboCop", "year": "1987", "why": "Man-and-machine revenge with satirical bite"},
+				{"title": "Dredd", "year": "2012", "why": "Tight, stylish, low-budget sci-fi action"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Upgrade_(film)"}]
+		},
+		"paradise-2025": {
+			"checked": "2026-12-27",
+			"genre": "Political thriller / post-apocalyptic mystery",
+			"length": "2 seasons, 16 episodes; a third and final season is due April 26, 2027",
+			"creators": "Created by Dan Fogelman",
+			"cast": ["Sterling K. Brown", "Julianne Nicholson", "Sarah Shahi", "James Marsden", "Nicole Brydon Bloom"],
+			"synopsis": "Xavier Collins, a Secret Service agent, guards the president in a sealed underground city built to survive a global disaster. When the president turns up dead, Xavier is at the center of the investigation and isn't sure whom he can trust.",
+			"critics": "Critics praised Sterling K. Brown and the show's twisty, binge-friendly plotting, with some finding it more crowd-pleasing than deep.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "88%", "url": "https://www.rottentomatoes.com/tv/paradise_2025"},
+				{"name": "Metacritic", "value": "70", "url": "https://www.metacritic.com/tv/paradise-2025/"},
+				{"name": "IMDb", "value": "7.9", "url": "https://www.imdb.com/title/tt27444205/"}
+			],
+			"watch": [
+				{"service": "Hulu", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/paradise-2025"}
+			],
+			"similar": [
+				{"title": "Station Eleven", "year": "2021", "why": "Thoughtful, character-first life after a collapse"},
+				{"title": "Fallout", "year": "2024", "why": "Life in a bunker, and the secrets of the people who built it"},
+				{"title": "Homeland", "year": "2011", "why": "Paranoid security-state thriller anchored by its lead"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Paradise_(2025_TV_series)"}]
+		},
+		"mr-inbetween-2018": {
+			"checked": "2026-12-27",
+			"genre": "Dark comedy crime drama",
+			"length": "3 seasons, 26 half-hour episodes (ended 2021)",
+			"creators": "Created and written by Scott Ryan; directed by Nash Edgerton",
+			"cast": ["Scott Ryan", "Damon Herriman", "Brooke Satchwell", "Justin Rosniak", "Chika Yasumura"],
+			"synopsis": "Ray Shoesmith works as muscle and a hitman in suburban Sydney, and he is also a dad, a boyfriend and a brother. The episodes cut between brutal jobs and ordinary family life, held together by Ray's very personal code.",
+			"critics": "Critics praised its dry, deadpan humor, sudden violence and Scott Ryan's understated lead; it's often called an underrated gem.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "95%", "url": "https://www.rottentomatoes.com/tv/mr_inbetween"},
+				{"name": "Metacritic", "value": "75", "url": "https://www.metacritic.com/tv/mr-inbetween/"},
+				{"name": "IMDb", "value": "8.7", "url": "https://www.imdb.com/title/tt7472896/"}
+			],
+			"watch": [
+				{"service": "Hulu", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/mr-inbetween"},
+				{"service": "Apple TV, Fandango at Home, Amazon", "how": "buy", "url": "https://www.justwatch.com/us/tv-show/mr-inbetween"}
+			],
+			"similar": [
+				{"title": "Barry", "year": "2018", "why": "A hitman's double life, played for dark laughs and real feeling"},
+				{"title": "The Sopranos", "year": "1999", "why": "The original mobster-with-a-family-life character study"},
+				{"title": "Animal Kingdom", "year": "2010", "why": "Tense, grounded Australian crime drama"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mr_Inbetween"}]
+		},
+		"industry-2020": {
+			"checked": "2026-12-27",
+			"genre": "Finance drama",
+			"length": "4 seasons, 32 episodes; a fifth and final season is coming (no date yet)",
+			"creators": "Created by Mickey Down and Konrad Kay",
+			"cast": ["Myha'la", "Marisa Abela", "Ken Leung", "Harry Lawtey", "Kit Harington"],
+			"synopsis": "A batch of ambitious young graduates start at Pierpoint, a cutthroat London investment bank, and compete for a handful of permanent jobs. The show follows what the money, the hours and the pressure do to them, and later widens out to the rest of the City.",
+			"critics": "After a mixed first season, critics came to rank it among TV's best dramas, praising its sharp writing, ruthless characters and fluency in the world of finance.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/tv/industry"},
+				{"name": "Metacritic", "value": "81", "url": "https://www.metacritic.com/tv/industry/"},
+				{"name": "IMDb", "value": "7.5", "url": "https://www.imdb.com/title/tt7671070/"}
+			],
+			"watch": [
+				{"service": "HBO Max", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/industry"},
+				{"service": "Fandango at Home", "how": "buy", "url": "https://www.justwatch.com/us/tv-show/industry"}
+			],
+			"similar": [
+				{"title": "Succession", "year": "2018", "why": "Vicious, very funny power games among the very rich"},
+				{"title": "Margin Call", "year": "2011", "why": "One night inside a bank as the crash hits"},
+				{"title": "Billions", "year": "2016", "why": "High-stakes finance rivalries driven by big characters"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Industry_(TV_series)"}]
+		},
+		"you-can-see-everything-2026": {
+			"checked": "2026-12-27",
+			"genre": "Documentary",
+			"length": "2h 54m",
+			"creators": "Directed by Nathan Fielder and Lance Oppenheim",
+			"cast": ["Elizabeth Holmes", "Nathan Fielder", "Billy Evans", "Amanda Seyfried", "Christopher Abbott"],
+			"synopsis": "Theranos founder Elizabeth Holmes lets a film crew into her family's rented beach house in the final weeks before she reports to prison. Nathan Fielder and Lance Oppenheim mix that footage with staged recreations, with Amanda Seyfried playing Holmes, as they try to work out who she really is.",
+			"critics": "Critics were close to unanimous in calling it a dazzling, unsettling film about truth and performance, though a handful thought its tricks overshadow the documentary itself.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "96%", "url": "https://www.rottentomatoes.com/m/you_can_see_everything"},
+				{"name": "Metacritic", "value": "97", "url": "https://www.metacritic.com/movie/you-can-see-everything/"},
+				{"name": "IMDb", "value": "8.6", "url": "https://www.imdb.com/title/tt45368240/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home, Plex", "how": "rent or buy (Plex rent only)", "url": "https://www.justwatch.com/us/movie/you-can-see-everything"}
+			],
+			"similar": [
+				{"title": "The Rehearsal", "year": "2022", "why": "Fielder's series blurring staged and real life"},
+				{"title": "The Inventor: Out for Blood in Silicon Valley", "year": "2019", "why": "Alex Gibney's documentary on the rise and fall of Theranos"},
+				{"title": "The Dropout", "year": "2022", "why": "Amanda Seyfried as Holmes in the drama version of the story"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"}]
+		},
+		"severance-2022": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi workplace thriller",
+			"length": "2 seasons, 19 episodes; season 3 is filming (no date yet)",
+			"creators": "Created by Dan Erickson; Ben Stiller directs and executive produces",
+			"cast": ["Adam Scott", "Britt Lower", "Zach Cherry", "Tramell Tillman", "Patricia Arquette"],
+			"synopsis": "Employees at the mysterious company Lumon have had a procedure that walls off their work memories from the rest of their lives, so their office selves know nothing of the outside world. Team lead Mark starts to wonder what his department is really doing, and why.",
+			"critics": "Critics called it one of the most original shows on TV, praising its eerie look, dark comedy and cast; a few found season two's slower stretches frustrating.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "95%", "url": "https://www.rottentomatoes.com/tv/severance"},
+				{"name": "Metacritic", "value": "85", "url": "https://www.metacritic.com/tv/severance/"},
+				{"name": "IMDb", "value": "8.6", "url": "https://www.imdb.com/title/tt11280740/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/severance"}
+			],
+			"similar": [
+				{"title": "Mr. Robot", "year": "2015", "why": "Paranoid, mind-bending story about a man against a megacorp"},
+				{"title": "Maniac", "year": "2018", "why": "Strange, stylish mind experiments with a melancholy core"},
+				{"title": "The Prisoner", "year": "1967", "why": "Cult classic about identity and a sinister, cheerful institution"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Severance_(TV_series)"}]
+		},
+		"pluribus-2025": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi drama / dark comedy",
+			"length": "1 season, 9 episodes; season 2 is filming (no date yet)",
+			"creators": "Created by Vince Gilligan",
+			"cast": ["Rhea Seehorn", "Karolina Wydra", "Carlos-Manuel Vesga", "Samba Schutte", "Miriam Shor"],
+			"synopsis": "A mysterious virus turns almost everyone on Earth into a single, blissfully content shared mind. Carol, a sour, successful novelist, is one of the very few left unchanged, and she wants her world back even as the new humanity patiently tries to bring her in.",
+			"critics": "Critics were nearly unanimous in praising Rhea Seehorn and Gilligan's bold, original idea, with the main complaint being its deliberately slow pace.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "99%", "url": "https://www.rottentomatoes.com/tv/pluribus"},
+				{"name": "Metacritic", "value": "87", "url": "https://www.metacritic.com/tv/pluribus/"},
+				{"name": "IMDb", "value": "7.9", "url": "https://www.imdb.com/title/tt22202452/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/pluribus"}
+			],
+			"similar": [
+				{"title": "Better Call Saul", "year": "2015", "why": "Gilligan and Seehorn's slow-burn, character-driven earlier work"},
+				{"title": "The Leftovers", "year": "2014", "why": "Grief and strangeness after an inexplicable global event"},
+				{"title": "Invasion of the Body Snatchers", "year": "1978", "why": "The classic story of being the last one who hasn't been taken over"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pluribus_(TV_series)"}]
+		},
+		"the-night-of-2016": {
+			"checked": "2026-12-27",
+			"genre": "Crime drama miniseries",
+			"length": "8 episodes (limited series, 2016)",
+			"creators": "Richard Price and Steven Zaillian",
+			"cast": ["Riz Ahmed", "John Turturro", "Michael Kenneth Williams", "Bill Camp", "Jeannie Berlin"],
+			"synopsis": "A quiet college student from Queens borrows his dad's cab for a night out in Manhattan and wakes up as the prime suspect in a brutal killing. A scrappy, low-rent defense lawyer takes his case as he is fed into the New York justice system and the Rikers jail.",
+			"critics": "Critics were close to unanimous in their praise, singling out the performances and its patient, unsparing look at how the legal system grinds people down.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "94%", "url": "https://www.rottentomatoes.com/tv/the_night_of"},
+				{"name": "Metacritic", "value": "90", "url": "https://www.metacritic.com/tv/the-night-of/"},
+				{"name": "IMDb", "value": "8.4", "url": "https://www.imdb.com/title/tt2401256/"}
+			],
+			"watch": [
+				{"service": "HBO Max", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/the-night-of"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "buy", "url": "https://www.justwatch.com/us/tv-show/the-night-of"}
+			],
+			"similar": [
+				{"title": "Criminal Justice", "year": "2008", "why": "The British series it was adapted from"},
+				{"title": "Mare of Easttown", "year": "2021", "why": "Slow-burn HBO crime drama built around a great lead performance"},
+				{"title": "The Wire", "year": "2002", "why": "Richard Price co-wrote it; the gold standard for crime as a system"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Night_Of"}]
+		},
+		"silo-2023": {
+			"checked": "2026-12-27",
+			"genre": "Dystopian sci-fi mystery",
+			"length": "3 seasons, 30 episodes so far; the fourth and final season starts July 9, 2027",
+			"creators": "Graham Yost, from Hugh Howey's Silo novels",
+			"cast": ["Rebecca Ferguson", "Common", "Tim Robbins", "Harriet Walter", "Steve Zahn"],
+			"synopsis": "Ten thousand people live in a vast underground silo, told the outside world is poisonous and forbidden from asking why. When a sheriff dies, an engineer from the bottom levels is pulled into the job and starts asking questions the silo's rulers would rather leave alone.",
+			"critics": "Reviews have been strong and have improved each season, with critics praising Rebecca Ferguson and the show's tense, carefully built world.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "92%", "url": "https://www.rottentomatoes.com/tv/silo"},
+				{"name": "Metacritic", "value": "77", "url": "https://www.metacritic.com/tv/silo/"},
+				{"name": "IMDb", "value": "8.1", "url": "https://www.imdb.com/title/tt14688458/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://tv.apple.com/us/show/silo/umc.cmc.3yksgc857px0k0rqe5zd4jice"}
+			],
+			"similar": [
+				{"title": "Station Eleven", "year": "2021", "why": "Character-first story about people rebuilding after collapse"},
+				{"title": "Andor", "year": "2022", "why": "Slow-building, grounded story of an ordinary person up against a controlling regime"},
+				{"title": "Snowpiercer", "year": "2013", "why": "Survivors in a sealed world stacked by class, and a revolt from the bottom"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Silo_(TV_series)"}]
+		},
+		"slow-horses-2022": {
+			"checked": "2026-12-27",
+			"genre": "Spy thriller with dark comedy",
+			"length": "6 seasons, 36 episodes so far; renewed through season 10",
+			"creators": "Will Smith (the British comedy writer), from Mick Herron's Slough House novels",
+			"cast": ["Gary Oldman", "Jack Lowden", "Kristin Scott Thomas", "Saskia Reeves", "Rosalind Eleazar"],
+			"synopsis": "MI5 dumps its failures in Slough House, a grubby office where disgraced agents push paper under Jackson Lamb, a slovenly, insulting and very sharp boss. The rejects keep stumbling into real cases anyway, and have to outwit both the enemy and their own agency.",
+			"critics": "Critics have praised it consistently across every season, especially Gary Oldman's gleefully foul Lamb and the mix of sharp jokes and real tension.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "97%", "url": "https://www.rottentomatoes.com/tv/slow_horses"},
+				{"name": "Metacritic", "value": "82", "url": "https://www.metacritic.com/tv/slow-horses/"},
+				{"name": "IMDb", "value": "8.4", "url": "https://www.imdb.com/title/tt5875444/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://tv.apple.com/us/show/slow-horses/umc.cmc.2szz3fdt71tl1ulnbp8utgq5o"}
+			],
+			"similar": [
+				{"title": "Tinker Tailor Soldier Spy", "year": "2011", "why": "Gary Oldman in a very different, buttoned-up British spy story"},
+				{"title": "The Bureau", "year": "2015", "why": "French spy drama (Le Bureau des Légendes) about the people behind the job"},
+				{"title": "The Night Manager", "year": "2016", "why": "Stylish British espionage from a le Carré novel"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Slow_Horses"}]
+		},
+		"in-bruges-2008": {
+			"checked": "2026-12-27",
+			"genre": "Dark crime comedy",
+			"length": "1h 47m",
+			"creators": "Written and directed by Martin McDonagh",
+			"cast": ["Colin Farrell", "Brendan Gleeson", "Ralph Fiennes", "Clémence Poésy", "Jérémie Renier"],
+			"synopsis": "After a job in London goes badly wrong, two Irish hitmen are ordered to lie low in the medieval Belgian city of Bruges and wait for a call from their boss. The older one wants to see the sights; the younger one is miserable, guilt-ridden and bored out of his mind.",
+			"critics": "Critics enjoyed the barbed, funny dialogue and the lead performances, and liked how it swings between laugh-out-loud comedy and genuine sadness.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "84%", "url": "https://www.rottentomatoes.com/m/in_bruges"},
+				{"name": "Metacritic", "value": "67", "url": "https://www.metacritic.com/movie/in-bruges/"},
+				{"name": "IMDb", "value": "7.9", "url": "https://www.imdb.com/title/tt0780536/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/in-bruges"}
+			],
+			"similar": [
+				{"title": "The Banshees of Inisherin", "year": "2022", "why": "McDonagh reunites Farrell and Gleeson for a sad, funny falling-out"},
+				{"title": "The Guard", "year": "2011", "why": "Brendan Gleeson as a rude, sly Irish cop; by Martin McDonagh's brother"},
+				{"title": "Sexy Beast", "year": "2000", "why": "Another darkly funny British crime film about a man who just wants out"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/In_Bruges"}]
+		},
+		"hell-or-high-water-2016": {
+			"checked": "2026-12-27",
+			"genre": "Modern Western heist thriller",
+			"length": "1h 42m",
+			"creators": "Directed by David Mackenzie; written by Taylor Sheridan",
+			"cast": ["Chris Pine", "Ben Foster", "Jeff Bridges", "Gil Birmingham"],
+			"synopsis": "Two brothers in hard-up West Texas start robbing branches of the bank that's about to take their family's ranch. A Texas Ranger close to retirement and his partner set off after them across a landscape of foreclosure signs and empty towns.",
+			"critics": "Critics loved it: a tight, well-acted genre film that cares more about its characters and its struggling corner of America than about shootouts.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "97%", "url": "https://www.rottentomatoes.com/m/hell_or_high_water"},
+				{"name": "Metacritic", "value": "88", "url": "https://www.metacritic.com/movie/hell-or-high-water/"},
+				{"name": "IMDb", "value": "7.6", "url": "https://www.imdb.com/title/tt2582782/"}
+			],
+			"watch": [
+				{"service": "HBO Max", "how": "stream", "url": "https://www.justwatch.com/us/movie/hell-or-high-water"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/hell-or-high-water"}
+			],
+			"similar": [
+				{"title": "No Country for Old Men", "year": "2007", "why": "An aging lawman chasing trouble across West Texas"},
+				{"title": "Wind River", "year": "2017", "why": "Taylor Sheridan writes and directs another bleak, humane modern Western"},
+				{"title": "Sicario", "year": "2015", "why": "Taylor Sheridan's tense border thriller"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hell_or_High_Water_(film)"}]
+		},
+		"primer-2004": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi thriller",
+			"length": "1h 17m",
+			"creators": "Written, directed, produced, edited and scored by Shane Carruth",
+			"cast": ["Shane Carruth", "David Sullivan", "Casey Gooden", "Anand Upadhyaya"],
+			"synopsis": "Two engineers tinkering with a side project in a suburban garage stumble onto something that seems to have very strange, very powerful properties. As they try to work out what they've made and how to use it, the discovery starts to put real strain on their friendship.",
+			"critics": "Critics praised its originality and its realistic, jargon-heavy take on science, though many found the dense, tangled plot hard to follow, and it won the Grand Jury Prize for U.S. drama at Sundance in 2004.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "72%", "url": "https://www.rottentomatoes.com/m/primer"},
+				{"name": "Metacritic", "value": "68", "url": "https://www.metacritic.com/movie/primer/"},
+				{"name": "IMDb", "value": "6.7", "url": "https://www.imdb.com/title/tt0390384/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/primer"}
+			],
+			"similar": [
+				{"title": "Coherence", "year": "2013", "why": "Low-budget, talky indie where friends turn on each other as reality comes apart"},
+				{"title": "Timecrimes", "year": "2007", "why": "Tight, tricky Spanish time-loop thriller made on a small budget"},
+				{"title": "Pi", "year": "1998", "why": "Gritty, cerebral debut about a math obsession that gets out of hand"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Primer_(film)"}]
+		},
+		"roger-dodger-2002": {
+			"checked": "2026-12-27",
+			"genre": "Comedy-drama",
+			"length": "1h 46m",
+			"creators": "Written and directed by Dylan Kidd",
+			"cast": ["Campbell Scott", "Jesse Eisenberg", "Isabella Rossellini", "Elizabeth Berkley", "Jennifer Beals"],
+			"synopsis": "A smooth-talking, cynical Manhattan ad copywriter gets a surprise visit from his 16-year-old nephew, who wants lessons in how to get girls. Uncle and nephew head out for one long night in the city, and the master class doesn't go quite the way Roger planned.",
+			"critics": "Critics loved Campbell Scott's sharp, motor-mouthed lead and the biting script, and it won Best Narrative Feature at the first Tribeca Film Festival plus a Best Debut prize at Venice.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "88%", "url": "https://www.rottentomatoes.com/m/roger_dodger"},
+				{"name": "Metacritic", "value": "75", "url": "https://www.metacritic.com/movie/roger-dodger/"},
+				{"name": "IMDb", "value": "6.8", "url": "https://www.imdb.com/title/tt0299117/"}
+			],
+			"watch": [
+				{"service": "Starz, Philo", "how": "stream", "url": "https://www.justwatch.com/us/movie/roger-dodger"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/roger-dodger"}
+			],
+			"similar": [
+				{"title": "The Squid and the Whale", "year": "2005", "why": "Jesse Eisenberg again, as a teen picking up bad ideas about women from a smug, self-absorbed father"},
+				{"title": "In the Company of Men", "year": "1997", "why": "A pitch-black indie about two corporate guys whose contempt for women turns into a cruel game"},
+				{"title": "Carnal Knowledge", "year": "1971", "why": "Mike Nichols' sharp, talky look at two men whose swagger with women hides how lonely they are"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Roger_Dodger_(film)"}]
+		},
+		"2001-a-space-odyssey-1968": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi",
+			"length": "2h 19m",
+			"creators": "Directed by Stanley Kubrick; written by Stanley Kubrick and Arthur C. Clarke",
+			"cast": ["Keir Dullea", "Gary Lockwood", "William Sylvester", "Daniel Richter", "Leonard Rossiter"],
+			"synopsis": "A mysterious black monolith shows up at turning points in human history, from our ape ancestors to a moon base in the near future. When one is dug up on the moon, a crew sets off for Jupiter with the calm, all-seeing HAL 9000 computer running their ship.",
+			"critics": "It's widely called one of the greatest and most influential films ever made, a slow and stunning meditation on human ingenuity, and it won Kubrick his only Oscar, for Best Visual Effects.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/m/1000085-2001_a_space_odyssey"},
+				{"name": "Metacritic", "value": "84", "url": "https://www.metacritic.com/movie/2001-a-space-odyssey/"},
+				{"name": "IMDb", "value": "8.3", "url": "https://www.imdb.com/title/tt0062622/"}
+			],
+			"watch": [
+				{"service": "HBO Max, Philo", "how": "stream", "url": "https://www.justwatch.com/us/search?q=2001%20A%20Space%20Odyssey"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/search?q=2001%20A%20Space%20Odyssey"}
+			],
+			"similar": [
+				{"title": "Arrival", "year": "2016", "why": "Quiet, awe-filled first contact told through linguistics instead of lasers"},
+				{"title": "Moon", "year": "2009", "why": "A lone astronaut, a soft-spoken AI and a slow-burn mystery on a lunar base"},
+				{"title": "Close Encounters of the Third Kind", "year": "1977", "why": "Spielberg's wide-eyed take on humanity reaching out to something far beyond it"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"}]
+		},
+		"barbarella-1968": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi comedy",
+			"length": "1h 38m",
+			"creators": "Directed by Roger Vadim; written by Terry Southern, Roger Vadim and others, from Jean-Claude Forest's comic",
+			"cast": ["Jane Fonda", "John Phillip Law", "Anita Pallenberg", "Milo O'Shea", "Marcel Marceau", "David Hemmings"],
+			"synopsis": "In the far future, a breezy space agent named Barbarella is sent across the galaxy to track down a missing scientist whose new weapon could end centuries of peace. Her mission drops her on a strange planet full of odd creatures, a blind angel and a wicked queen.",
+			"critics": "Critics were split: the psychedelic sets, costumes and Fonda's game performance hold up, but most find the plot thin and episodic, which is why it lives on as a camp cult classic.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "65%", "url": "https://www.rottentomatoes.com/m/barbarella"},
+				{"name": "Metacritic", "value": "51", "url": "https://www.metacritic.com/movie/barbarella/"},
+				{"name": "IMDb", "value": "5.9", "url": "https://www.imdb.com/title/tt0062711/"}
+			],
+			"watch": [
+				{"service": "MGM+", "how": "stream", "url": "https://www.justwatch.com/us/movie/barbarella-queen-of-the-galaxy"},
+				{"service": "Kanopy", "how": "stream free with a library card", "url": "https://www.justwatch.com/us/movie/barbarella-queen-of-the-galaxy"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/barbarella-queen-of-the-galaxy"}
+			],
+			"similar": [
+				{"title": "Flash Gordon", "year": "1980", "why": "Gaudy, campy space opera with the same comic-strip spirit"},
+				{"title": "Danger: Diabolik", "year": "1968", "why": "Same year and same producer, with John Phillip Law in a stylish pop-art comic adaptation"},
+				{"title": "The Fifth Element", "year": "1997", "why": "A French director's colorful, fashion-mad take on space adventure"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Barbarella_(film)"}]
+		},
+		"wild-at-heart-1990": {
+			"checked": "2026-12-27",
+			"genre": "Crime romance, black comedy",
+			"length": "2h 4m",
+			"creators": "Directed by David Lynch; written by David Lynch, from the novel by Barry Gifford",
+			"cast": ["Nicolas Cage", "Laura Dern", "Willem Dafoe", "Diane Ladd", "Isabella Rossellini", "Harry Dean Stanton"],
+			"synopsis": "Sailor and Lula are young, wildly in love and on the run, heading out across the American South after Sailor breaks parole. Lula's furious mother wants them apart at any cost and hires some very bad people to make it happen.",
+			"critics": "It won the Palme d'Or at Cannes and got Diane Ladd an Oscar nomination, but it split critics at the time, and its reputation has grown since as one of Lynch's wildest rides.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "66%", "url": "https://www.rottentomatoes.com/m/wild_at_heart"},
+				{"name": "Metacritic", "value": "52", "url": "https://www.metacritic.com/movie/wild-at-heart/"},
+				{"name": "IMDb", "value": "7.2", "url": "https://www.imdb.com/title/tt0100935/"}
+			],
+			"watch": [
+				{"service": "Criterion Channel", "how": "stream", "url": "https://www.justwatch.com/us/movie/wild-at-heart"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/wild-at-heart"}
+			],
+			"similar": [
+				{"title": "Blue Velvet", "year": "1986", "why": "Lynch's earlier dive under small-town America, also with Laura Dern and Isabella Rossellini"},
+				{"title": "True Romance", "year": "1993", "why": "Another lovers-on-the-run crime story full of violence, style and big characters"},
+				{"title": "Raising Arizona", "year": "1987", "why": "Nicolas Cage as a lovestruck ex-con in an off-kilter, cartoonish crime comedy"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wild_at_Heart_(film)"}]
+		},
+		"leaving-las-vegas-1995": {
+			"checked": "2026-12-27",
+			"genre": "Romantic drama",
+			"length": "1h 51m",
+			"creators": "Directed by Mike Figgis; written by Mike Figgis, from the novel by John O'Brien",
+			"cast": ["Nicolas Cage", "Elisabeth Shue", "Julian Sands", "Richard Lewis", "Steven Weber"],
+			"synopsis": "After losing his family and his job, a Hollywood screenwriter moves to Las Vegas, planning to drink himself to death. There he meets Sera, a sex worker, and the two strike up an unlikely, tender bond with no strings attached.",
+			"critics": "Critics loved it for its raw, unflinching performances: Nicolas Cage won the Oscar for Best Actor, and it was also nominated for Best Actress (Shue), Best Director and Best Adapted Screenplay.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/m/leaving_las_vegas"},
+				{"name": "Metacritic", "value": "82", "url": "https://www.metacritic.com/movie/leaving-las-vegas/"},
+				{"name": "IMDb", "value": "7.5", "url": "https://www.imdb.com/title/tt0113627/"}
+			],
+			"watch": [
+				{"service": "MGM+, Philo, fuboTV", "how": "stream", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Plex", "how": "stream free with ads", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Kanopy, Hoopla", "how": "stream free with a library card (Hoopla leaving around Dec 30)", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/leaving-las-vegas"}
+			],
+			"similar": [
+				{"title": "The Lost Weekend", "year": "1945", "why": "Billy Wilder's Best Picture winner, the classic, unsparing film about an alcoholic writer"},
+				{"title": "Days of Wine and Roses", "year": "1962", "why": "A couple's love story pulled apart by drinking, with Jack Lemmon and Lee Remick at their best"},
+				{"title": "Requiem for a Dream", "year": "2000", "why": "An intense, hard-to-shake look at addiction swallowing people whole"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Leaving_Las_Vegas"}]
+		},
+		"ex-machina-2014": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi psychological thriller",
+			"length": "1h 48m",
+			"creators": "Written and directed by Alex Garland",
+			"cast": ["Domhnall Gleeson", "Alicia Vikander", "Oscar Isaac"],
+			"synopsis": "A young programmer wins a week at the remote, high-tech home of his company's reclusive genius founder. Once there, he learns his real job is to spend time with a humanoid robot and judge whether her mind is truly conscious.",
+			"critics": "Critics called it smart and gorgeous to look at, a small, talky film whose ideas about AI and control matter more than its effects.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "92%", "url": "https://www.rottentomatoes.com/m/ex_machina"},
+				{"name": "Metacritic", "value": "78", "url": "https://www.metacritic.com/movie/ex-machina/"},
+				{"name": "IMDb", "value": "7.7", "url": "https://www.imdb.com/title/tt0470752/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/ex-machina"}
+			],
+			"similar": [
+				{"title": "Annihilation", "year": "2018", "why": "Alex Garland's next film, eerie and ambitious, with Oscar Isaac again"},
+				{"title": "Her", "year": "2013", "why": "A gentler, more romantic take on a man and an AI"},
+				{"title": "Moon", "year": "2009", "why": "Small-scale, character-driven sci-fi built on one great performance"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ex_Machina_(film)"}]
+		},
+		"blade-runner-1982": {
+			"checked": "2026-12-27",
+			"genre": "Sci-fi noir",
+			"length": "1h 57m (The Final Cut; other cuts run a few minutes longer)",
+			"creators": "Directed by Ridley Scott; based on Philip K. Dick's Do Androids Dream of Electric Sheep?",
+			"cast": ["Harrison Ford", "Rutger Hauer", "Sean Young", "Edward James Olmos", "Daryl Hannah"],
+			"synopsis": "Los Angeles, 2019: a rain-soaked, neon-lit city. A burned-out ex-cop called a blade runner is pulled back to hunt down four replicants, artificial humans who have escaped an off-world colony and come to Earth looking for the man who made them.",
+			"critics": "Mixed on release, now treated as one of the great science fiction films: admired for its look, its mood and Vangelis's score, and for asking what makes someone human.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "89%", "url": "https://www.rottentomatoes.com/m/blade_runner"},
+				{"name": "Metacritic", "value": "84", "url": "https://www.metacritic.com/movie/blade-runner/"}
+			],
+			"watch": [
+				{"service": "Amazon, Fandango at Home", "how": "rent or buy (not on a streaming subscription right now)", "url": "https://www.justwatch.com/us/movie/blade-runner"}
+			],
+			"similar": [
+				{"title": "Blade Runner 2049", "year": "2017", "why": "Denis Villeneuve's sequel, as patient and beautiful as the original"},
+				{"title": "Gattaca", "year": "1997", "why": "Quiet, stylish sci-fi about who counts as fully human"},
+				{"title": "Arrival", "year": "2016", "why": "Thoughtful, melancholy sci-fi from the director of 2049"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Blade_Runner"}]
+		},
+		"jiro-dreams-of-sushi-2011": {
+			"checked": "2026-12-27",
+			"genre": "Documentary, food",
+			"length": "1h 21m",
+			"creators": "Directed by David Gelb",
+			"cast": ["Jiro Ono", "Yoshikazu Ono"],
+			"synopsis": "Jiro Ono, in his eighties, runs a ten-seat sushi counter in a Tokyo subway station that earned three Michelin stars. The film follows his obsessive daily pursuit of perfection, the suppliers he relies on, and his elder son, who is waiting to take over.",
+			"critics": "Near-universal praise for a calm, beautifully shot portrait of craft and devotion that works as much as a film about work and fathers as about food.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "99%", "url": "https://www.rottentomatoes.com/m/jiro_dreams_of_sushi"},
+				{"name": "Metacritic", "value": "77", "url": "https://www.metacritic.com/movie/jiro-dreams-of-sushi/"}
+			],
+			"watch": [
+				{"service": "Prime Video, fuboTV", "how": "included", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
+				{"service": "Tubi, Roku Channel, YouTube, Philo, Fandango Free", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"},
+				{"service": "Kanopy, Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/jiro-dreams-of-sushi"}
+			],
+			"similar": [
+				{"title": "Chef's Table", "year": "2015", "why": "From the same director: each episode a portrait of an obsessive chef"},
+				{"title": "Somm", "year": "2012", "why": "Devotion and absurdly high standards, this time for the master sommelier exam"},
+				{"title": "Searching for Sugar Man", "year": "2012", "why": "Another small documentary that lands like a great story"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Jiro_Dreams_of_Sushi"}]
+		},
+		"man-on-wire-2008": {
+			"checked": "2026-12-27",
+			"genre": "Documentary",
+			"length": "1h 34m",
+			"creators": "Directed by James Marsh",
+			"cast": ["Philippe Petit", "Jean-Louis Blondeau", "Annie Allix"],
+			"synopsis": "In August 1974, French high-wire artist Philippe Petit and a small crew sneak into the unfinished World Trade Center and string a cable between the Twin Towers. Told like a heist film, with interviews, archive footage and reenactments of the planning and the walk.",
+			"critics": "Critics loved it almost without exception: thrilling, funny and poetic, and it won the Oscar for Best Documentary Feature.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "100%", "url": "https://www.rottentomatoes.com/m/man_on_wire"},
+				{"name": "Metacritic", "value": "89", "url": "https://www.metacritic.com/movie/man-on-wire/"}
+			],
+			"watch": [
+				{"service": "Netflix, Prime Video", "how": "included", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
+				{"service": "The Roku Channel, YouTube, Tubi", "how": "free with ads (YouTube leaving around Jan 23)", "url": "https://www.justwatch.com/us/movie/man-on-wire"},
+				{"service": "Kanopy, Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/man-on-wire"}
+			],
+			"similar": [
+				{"title": "Free Solo", "year": "2018", "why": "Another impossible feat you can barely watch, on El Capitan"},
+				{"title": "Project Nim", "year": "2011", "why": "James Marsh's next documentary, just as gripping"},
+				{"title": "The Walk", "year": "2015", "why": "Robert Zemeckis's dramatized version of the same walk"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Man_on_Wire"}]
+		},
+		"the-deer-hunter-1978": {
+			"checked": "2026-12-27",
+			"genre": "War drama",
+			"length": "3h 3m",
+			"creators": "Directed by Michael Cimino",
+			"cast": ["Robert De Niro", "Christopher Walken", "John Savage", "John Cazale", "Meryl Streep"],
+			"synopsis": "Three steelworker friends from a Pennsylvania mill town go from a big wedding and a last deer hunt to the Vietnam War, and the film follows what the war does to them and to the people waiting at home.",
+			"critics": "Hailed as a towering American film for its performances and its long, patient look at friendship and trauma; it won five Oscars including Best Picture.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "86%", "url": "https://www.rottentomatoes.com/m/the_deer_hunter"},
+				{"name": "Metacritic", "value": "90", "url": "https://www.metacritic.com/movie/the-deer-hunter/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "included, leaving around Dec 30", "url": "https://www.justwatch.com/us/movie/the-deer-hunter"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/the-deer-hunter"}
+			],
+			"similar": [
+				{"title": "Apocalypse Now", "year": "1979", "why": "The other great Vietnam film of its moment"},
+				{"title": "The Godfather Part II", "year": "1974", "why": "De Niro and John Cazale, a few years earlier"},
+				{"title": "Coming Home", "year": "1978", "why": "The same year's other Oscar-winning film about Vietnam vets coming home"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/The_Deer_Hunter"}]
+		},
+		"swingers-1996": {
+			"checked": "2026-12-27",
+			"genre": "Comedy",
+			"length": "1h 36m",
+			"creators": "Directed by Doug Liman; written by Jon Favreau",
+			"cast": ["Jon Favreau", "Vince Vaughn", "Ron Livingston", "Heather Graham"],
+			"synopsis": "Mike, a struggling comic who moved to Los Angeles, can't get over the girlfriend he left in New York. His smooth-talking friend Trent and the guys drag him through Vegas trips, swing clubs and late-night parties, trying to get him back in the game.",
+			"critics": "A sharp, funny, low-budget breakout that made stars of Favreau and Vaughn; critics loved its dialogue and its honest take on heartbreak.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "87%", "url": "https://www.rottentomatoes.com/m/swingers"},
+				{"name": "Metacritic", "value": "71", "url": "https://www.metacritic.com/movie/swingers/"}
+			],
+			"watch": [
+				{"service": "MGM+", "how": "included", "url": "https://www.justwatch.com/us/movie/swingers"},
+				{"service": "Kanopy", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/swingers"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/swingers"}
+			],
+			"similar": [
+				{"title": "Diner", "year": "1982", "why": "The original hang-out movie: friends, talk and growing up"},
+				{"title": "Clerks", "year": "1994", "why": "Another talky, no-budget indie that launched a career"},
+				{"title": "Chef", "year": "2014", "why": "Favreau writing and starring again, warm and funny"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Swingers_(1996_film)"}]
+		},
+		"made-2001": {
+			"checked": "2026-12-27",
+			"genre": "Crime comedy",
+			"length": "1h 35m",
+			"creators": "Written and directed by Jon Favreau",
+			"cast": ["Jon Favreau", "Vince Vaughn", "Sean Combs", "Famke Janssen", "Faizon Love"],
+			"synopsis": "Bobby, a part-time boxer, and his loudmouth best friend Ricky take a job from a small-time mob boss and fly to New York to run an errand. Ricky's mouth keeps making everything worse.",
+			"critics": "More divided than Swingers, but most enjoyed Favreau and Vaughn's chemistry, and Vaughn's motor-mouthed Ricky in particular.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "69%", "url": "https://www.rottentomatoes.com/m/made"},
+				{"name": "Metacritic", "value": "62", "url": "https://www.metacritic.com/movie/made/"}
+			],
+			"watch": [
+				{"service": "Fandango at Home Free, Fawesome, Tubi", "how": "free with ads (Tubi leaving around Dec 31)", "url": "https://www.justwatch.com/us/movie/made"},
+				{"service": "Hoopla", "how": "free with a library card", "url": "https://www.justwatch.com/us/movie/made"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/made"}
+			],
+			"similar": [
+				{"title": "Go", "year": "1999", "why": "Doug Liman's next one after Swingers: one wild night, three stories"},
+				{"title": "Get Shorty", "year": "1995", "why": "Small-time crooks, big talk, very funny"},
+				{"title": "Chef", "year": "2014", "why": "Favreau and friends again, much sunnier"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Made_(2001_film)"}]
+		},
+		"dark-2017": {
+			"checked": "2026-12-27",
+			"genre": "Time-travel mystery thriller (German)",
+			"length": "3 seasons, 26 episodes (ended 2020)",
+			"creators": "Baran bo Odar and Jantje Friese",
+			"cast": ["Louis Hofmann", "Lisa Vicari", "Andreas Pietschmann", "Oliver Masucci", "Karoline Eichhorn"],
+			"synopsis": "When a boy goes missing in a small German town in the shadow of a nuclear plant, four connected families find their own secrets coming to the surface. The search points to a mystery spanning several generations and a cave in the woods.",
+			"critics": "Critics were lukewarm on the first season but warmed up as it went, and by the end were praising it as one of the most ambitious and tightly plotted dramas on streaming.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "95%", "url": "https://www.rottentomatoes.com/tv/dark"},
+				{"name": "Metacritic", "value": "72", "url": "https://www.metacritic.com/tv/dark/"},
+				{"name": "IMDb", "value": "8.7", "url": "https://www.imdb.com/title/tt5753856/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "stream", "url": "https://www.netflix.com/title/80100172"}
+			],
+			"similar": [
+				{"title": "1899", "year": "2022", "why": "Same creators: a puzzle-box mystery aboard a migrant ship (one season only)"},
+				{"title": "Devs", "year": "2020", "why": "Alex Garland miniseries about determinism and a secretive quantum lab"},
+				{"title": "Predestination", "year": "2014", "why": "Ethan Hawke time-travel thriller that folds back on itself in ways you won't see coming"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)"}]
+		},
+		"austin-powers-international-man-of-mystery-1997": {
+			"checked": "2026-12-27",
+			"genre": "Spy spoof comedy",
+			"length": "1h 29m",
+			"creators": "Directed by Jay Roach; written by Mike Myers",
+			"cast": ["Mike Myers", "Elizabeth Hurley", "Michael York", "Robert Wagner", "Seth Green"],
+			"synopsis": "Austin Powers, a swinging 1960s British secret agent, is frozen so he can one day face his nemesis Dr. Evil again. Thirty years later both of them are thawed out, and Austin has to stop Dr. Evil's world-ransom scheme while catching up on how much the world has changed.",
+			"critics": "Critics were split, enjoying Mike Myers in both lead roles and the loving 60s spy parody more than the hit-and-miss gags, but it grew into a big cult hit on home video and led to two sequels.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "71%", "url": "https://www.rottentomatoes.com/m/austin_powers_international_man_of_mystery"},
+				{"name": "Metacritic", "value": "51", "url": "https://www.metacritic.com/movie/austin-powers-international-man-of-mystery/"},
+				{"name": "IMDb", "value": "7.0", "url": "https://www.imdb.com/title/tt0118655/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://www.justwatch.com/us/movie/austin-powers-international-man-of-mystery"},
+				{"service": "Pluto TV", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/austin-powers-international-man-of-mystery"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/austin-powers-international-man-of-mystery"}
+			],
+			"similar": [
+				{"title": "Austin Powers: The Spy Who Shagged Me", "year": "1999", "why": "The bigger, sillier sequel, with Mini-Me added to the mix"},
+				{"title": "Wayne's World", "year": "1992", "why": "Mike Myers' first big movie, just as quotable"},
+				{"title": "Top Secret!", "year": "1984", "why": "The Airplane! team's rapid-fire spoof of spy movies"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Austin_Powers:_International_Man_of_Mystery"}]
+		},
+		"boogie-nights-1997": {
+			"checked": "2026-12-27",
+			"genre": "Drama",
+			"length": "2h 35m",
+			"creators": "Written and directed by Paul Thomas Anderson",
+			"cast": ["Mark Wahlberg", "Julianne Moore", "Burt Reynolds", "John C. Reilly", "Don Cheadle"],
+			"synopsis": "In the San Fernando Valley in the late 1970s, a teenage nightclub dishwasher is discovered by a porn director and reinvents himself as the star Dirk Diggler. The film follows him and the makeshift family of the director's crew through the highs of the disco years and into the 1980s.",
+			"critics": "Critics hailed it as a dazzling, big-hearted ensemble film and the arrival of a major director; it earned Oscar nominations for Burt Reynolds, Julianne Moore and Anderson's screenplay, and Reynolds won the Golden Globe.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "91%", "url": "https://www.rottentomatoes.com/m/boogie_nights"},
+				{"name": "Metacritic", "value": "87", "url": "https://www.metacritic.com/movie/boogie-nights/"},
+				{"name": "IMDb", "value": "7.9", "url": "https://www.imdb.com/title/tt0118749/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/pushing-thirteen"}
+			],
+			"similar": [
+				{"title": "Magnolia", "year": "1999", "why": "Anderson's next film: another sprawling Valley ensemble with many of the same actors"},
+				{"title": "Goodfellas", "year": "1990", "why": "The rise-and-fall story told with the same restless camera and wall-to-wall soundtrack"},
+				{"title": "The People vs. Larry Flynt", "year": "1996", "why": "Another sharp, funny look at the adult-entertainment business and the people in it"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boogie_Nights"}]
+		},
+		"your-friends-neighbors-1998": {
+			"checked": "2026-12-27",
+			"genre": "Black comedy",
+			"length": "1h 40m",
+			"creators": "Written and directed by Neil LaBute",
+			"cast": ["Jason Patric", "Ben Stiller", "Catherine Keener", "Aaron Eckhart", "Amy Brenneman"],
+			"synopsis": "Two unhappy couples and a couple of single friends in an unnamed American city drift into affairs with one another. As the cheating spreads, everyone's selfishness and cruelty come out into the open, none more than that of one friend who treats women as a game.",
+			"critics": "Most critics admired it as a sharp, uncomfortable comedy about sexual politics (Roger Ebert gave it four stars), while others found its characters too cold to sit through.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "75%", "url": "https://www.rottentomatoes.com/m/your_friends_and_neighbors"},
+				{"name": "Metacritic", "value": "70", "url": "https://www.metacritic.com/movie/your-friends-neighbors/"},
+				{"name": "IMDb", "value": "6.3", "url": "https://www.imdb.com/title/tt0119517/"}
+			],
+			"watch": [
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/your-friends-and-neighbors"}
+			],
+			"similar": [
+				{"title": "The Shape of Things", "year": "2003", "why": "LaBute again: a seemingly sweet romance that turns into a cruel experiment"},
+				{"title": "Closer", "year": "2004", "why": "Four people swapping partners and wounding each other with brutally honest dialogue"},
+				{"title": "Happiness", "year": "1998", "why": "Todd Solondz's pitch-black comedy about lonely, cruel suburbanites from the same year"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Your_Friends_%26_Neighbors_(film)"}]
+		},
+		"your-friends-neighbors-2025": {
+			"checked": "2026-12-27",
+			"genre": "Dark comedy crime drama",
+			"length": "2 seasons, 19 episodes; renewed for season 3 (no date yet)",
+			"creators": "Created by Jonathan Tropper",
+			"cast": ["Jon Hamm", "Amanda Peet", "Olivia Munn", "Hoon Lee", "James Marsden"],
+			"synopsis": "Andrew \"Coop\" Cooper, a hedge fund manager in a wealthy New York suburb, loses his job in the middle of a divorce and can't afford the life everyone expects him to keep up. So he starts quietly stealing from his rich neighbors' homes, and learns how much his friends are hiding too.",
+			"critics": "Critics were mixed to positive on the first season and warmer on the second, with Jon Hamm's performance the common highlight, and season two was nominated for the Emmy for Outstanding Drama Series.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "84%", "url": "https://www.rottentomatoes.com/tv/your_friends_and_neighbors"},
+				{"name": "Metacritic", "value": "65", "url": "https://www.metacritic.com/tv/your-friends-neighbors/"},
+				{"name": "IMDb", "value": "7.6", "url": "https://www.imdb.com/title/tt30459041/"}
+			],
+			"watch": [
+				{"service": "Apple TV", "how": "stream", "url": "https://www.justwatch.com/us/tv-show/your-friends-and-neighbors"}
+			],
+			"similar": [
+				{"title": "Weeds", "year": "2005", "why": "A suburban parent turns to crime to keep the family's comfortable life going"},
+				{"title": "Ozark", "year": "2017", "why": "A finance guy sinks deeper into crime while trying to protect his family"},
+				{"title": "Mad Men", "year": "2007", "why": "Jon Hamm as another polished man whose life is a performance"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Your_Friends_%26_Neighbors_(TV_series)"}]
+		},
+		"brian-and-charles-2022": {
+			"checked": "2026-12-29",
+			"genre": "Sci-fi comedy-drama",
+			"length": "1h 30m",
+			"creators": "Directed by Jim Archer; written by David Earl and Chris Hayward",
+			"cast": ["David Earl", "Chris Hayward", "Louise Brealey", "Jamie Michie", "Nina Sosanya"],
+			"synopsis": "A lonely inventor in rural Wales, whose gadgets rarely work, builds a robot out of a washing machine and a mannequin head. The robot teaches itself English from a dictionary and soon wants to see the world beyond the cottage.",
+			"critics": "Most critics found its deadpan, homemade charm sweet and funny, with a few finding it a bit too quirky.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "85%", "url": "https://www.rottentomatoes.com/m/brian_and_charles"},
+				{"name": "Metacritic", "value": "66", "url": "https://www.metacritic.com/movie/brian-and-charles/"},
+				{"name": "IMDb", "value": "6.7", "url": "https://www.imdb.com/title/tt13270424/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "stream", "url": "https://www.justwatch.com/us/movie/brian-and-charles"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent $3.99 or buy $14.99", "url": "https://www.justwatch.com/us/movie/brian-and-charles"}
+			],
+			"similar": [
+				{"title": "Robot & Frank", "year": "2012", "why": "A loner and his home robot, gentle and funny"},
+				{"title": "Lars and the Real Girl", "year": "2007", "why": "A lonely man, an unlikely companion and a town that plays along; sweet and odd"},
+				{"title": "Napoleon Dynamite", "year": "2004", "why": "Small-town oddballs and bone-dry humor"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Brian_and_Charles"}]
+		},
+		"marcel-the-shell-with-shoes-on-2021": {
+			"checked": "2026-12-29",
+			"genre": "Stop-motion mockumentary",
+			"length": "1h 30m",
+			"creators": "Directed by Dean Fleischer Camp; written by Dean Fleischer Camp, Jenny Slate and Nick Paley, from their short films",
+			"cast": ["Jenny Slate", "Isabella Rossellini", "Rosa Salazar", "Thomas Mann", "Dean Fleischer Camp", "Lesley Stahl"],
+			"synopsis": "Marcel is a one-inch shell with one googly eye and a pair of tiny shoes. He lives with his grandmother Connie in an Airbnb, after the rest of their family vanished. A filmmaker staying there starts making videos of him, and when they go viral, Marcel sets out to find his lost family.",
+			"critics": "Critics loved it as funny, tender and surprisingly profound. It was nominated for the Oscar for Best Animated Feature.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "98%", "url": "https://www.rottentomatoes.com/m/marcel_the_shell_with_shoes_on"},
+				{"name": "Metacritic", "value": "80", "url": "https://www.metacritic.com/movie/marcel-the-shell-with-shoes-on/"},
+				{"name": "IMDb", "value": "7.6", "url": "https://www.imdb.com/find/?q=Marcel%20the%20Shell%20with%20Shoes%20On"}
+			],
+			"watch": [
+				{"service": "Amazon, Fandango at Home, Plex, Spectrum", "how": "rent $3.99", "url": "https://www.justwatch.com/us/movie/marcel-the-shell-with-shoes-on"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "buy $4.99", "url": "https://www.justwatch.com/us/movie/marcel-the-shell-with-shoes-on"}
+			],
+			"similar": [
+				{"title": "Fantastic Mr. Fox", "year": "2009", "why": "Handmade stop-motion with deadpan wit and a lot of heart"},
+				{"title": "Paddington 2", "year": "2017", "why": "A small, polite hero whose kindness wins everyone over"},
+				{"title": "Wallace & Gromit: The Curse of the Were-Rabbit", "year": "2005", "why": "Clay-animated British charm, funny for every age"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Marcel_the_Shell_with_Shoes_On_(2021_film)"}]
+		},
+		"that-christmas-2024": {
+			"checked": "2026-12-29",
+			"genre": "Animated Christmas comedy",
+			"length": "1h 31m",
+			"creators": "Directed by Simon Otto; written by Richard Curtis and Peter Souter, from the books by Richard Curtis and Rebecca Cobb",
+			"cast": ["Brian Cox", "Bill Nighy", "Fiona Shaw", "Jodie Whittaker", "Rhys Darby"],
+			"synopsis": "The biggest snowstorm on record hits a seaside English town just before Christmas and upends everyone's plans. Several kids' stories weave together, including a pair of twin sisters, while even Santa struggles to arrive on time.",
+			"critics": "Critics called it warm and lovely to look at, though the story felt familiar and the jokes light.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "67%", "url": "https://www.rottentomatoes.com/m/that_christmas"},
+				{"name": "Metacritic", "value": "60", "url": "https://www.metacritic.com/movie/that-christmas/"},
+				{"name": "IMDb", "value": "6.8", "url": "https://www.imdb.com/title/tt14855468/"}
+			],
+			"watch": [
+				{"service": "Netflix", "how": "stream", "url": "https://www.justwatch.com/us/movie/that-christmas"}
+			],
+			"similar": [
+				{"title": "Klaus", "year": "2019", "why": "A hand-drawn Netflix Christmas film, funny and moving"},
+				{"title": "Arthur Christmas", "year": "2011", "why": "British animated comedy about Santa's family business"},
+				{"title": "Love Actually", "year": "2003", "why": "Richard Curtis's live-action Christmas film, also told as linked stories"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/That_Christmas"}]
+		},
+		"hunt-for-the-wilderpeople-2016": {
+			"checked": "2026-12-29",
+			"genre": "Adventure comedy",
+			"length": "1h 41m",
+			"creators": "Written and directed by Taika Waititi, from Barry Crump's novel Wild Pork and Watercress",
+			"cast": ["Sam Neill", "Julian Dennison", "Rima Te Wiata", "Rachel House", "Rhys Darby"],
+			"synopsis": "Ricky, a defiant city foster kid, is placed with a couple on a remote New Zealand farm. He ends up on the run in the bush with his gruff foster uncle while a national manhunt closes in.",
+			"critics": "Critics widely praised it as very funny and touching, with great work from Neill and Dennison.",
+			"scores": [
+				{"name": "Rotten Tomatoes", "value": "97%", "url": "https://www.rottentomatoes.com/m/hunt_for_the_wilderpeople"},
+				{"name": "Metacritic", "value": "81", "url": "https://www.metacritic.com/movie/hunt-for-the-wilderpeople/"},
+				{"name": "IMDb", "value": "7.8", "url": "https://www.imdb.com/title/tt4698684/"}
+			],
+			"watch": [
+				{"service": "Prime Video, Peacock", "how": "stream", "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"},
+				{"service": "Tubi, The Roku Channel, Plex", "how": "free with ads", "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"},
+				{"service": "Amazon, Apple TV, Fandango at Home", "how": "rent or buy", "url": "https://www.justwatch.com/us/movie/hunt-for-the-wilderpeople"}
+			],
+			"similar": [
+				{"title": "Boy", "year": "2010", "why": "Waititi's earlier New Zealand coming-of-age comedy"},
+				{"title": "Moonrise Kingdom", "year": "2012", "why": "Kids on the run from the grown-ups in the wilderness, quirky and sweet"},
+				{"title": "Captain Fantastic", "year": "2016", "why": "An off-grid family clashing with the outside world"}
+			],
+			"links": [{"label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Hunt_for_the_Wilderpeople"}]
+		}
+	}
+}

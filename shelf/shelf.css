@@ -1,0 +1,525 @@
+/* Watch and read lists (/watch/, /read/). Load after /styles.css and /recipes/recipe.css,
+   whose index styles (search, filter chips, list titles, flags) these pages reuse. */
+
+.shelf-item {
+	display: flex;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 12px 0;
+	border-bottom: 1px solid #262626;
+}
+
+.shelf-body {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.shelf-why,
+.shelf-verdict {
+	display: block;
+	margin-top: 4px;
+	font-size: 0.92rem;
+	color: #cfcfcf;
+}
+
+.shelf-stars {
+	color: #ffe66d;
+	letter-spacing: 0.05em;
+	margin-right: 8px;
+}
+
+.shelf-note {
+	font-style: italic;
+}
+
+.shelf-date {
+	margin-left: 8px;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.75rem;
+	color: #7a7a7a;
+}
+
+.shelf-item[data-status="done"] .recipe-list-title {
+	color: #bdbdbd;
+}
+
+.shelf-find {
+	color: #95e1d3;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.shelf-find:hover {
+	text-decoration: underline;
+}
+
+/* Sam-only controls (shown after visiting once with ?me): stars, + List, Skip */
+.shelf-controls {
+	flex: 0 0 auto;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 6px;
+}
+
+.shelf-rate {
+	white-space: nowrap;
+}
+
+.shelf-rate button {
+	background: none;
+	border: 0;
+	padding: 0 1px;
+	font-size: 1.15rem;
+	line-height: 1;
+	color: #6b6b6b;
+	cursor: pointer;
+}
+
+.shelf-rate:hover button {
+	color: #ffe66d;
+}
+
+.shelf-rate button:hover ~ button {
+	color: #6b6b6b;
+}
+
+/* Already rated (Watched/Read items): filled stars show the rating; tap to change it */
+.shelf-rate button.on {
+	color: #ffe66d;
+}
+
+.shelf-btns {
+	display: flex;
+	gap: 6px;
+}
+
+.shelf-mini {
+	font: inherit;
+	font-size: 0.75rem;
+	font-weight: 700;
+	padding: 2px 10px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	background: #1e1e1e;
+	color: #bdbdbd;
+	cursor: pointer;
+}
+
+.shelf-mini:hover {
+	border-color: #95e1d3;
+	color: #95e1d3;
+}
+
+.shelf-form {
+	flex: 1 0 100%;
+	padding: 12px;
+	border: 1px solid #333;
+	border-radius: 8px;
+	background: #181818;
+}
+
+.shelf-form-label {
+	margin: 0 0 6px;
+	font-size: 0.85rem;
+	color: #9e9e9e;
+}
+
+.shelf-star-pick button {
+	background: none;
+	border: 0;
+	padding: 0 4px;
+	font-size: 1.6rem;
+	color: #ffe66d;
+	cursor: pointer;
+}
+
+.shelf-note-input {
+	display: block;
+	width: 100%;
+	margin: 8px 0;
+	padding: 8px 10px;
+	font: inherit;
+	font-size: 0.95rem;
+	color: #e0e0e0;
+	background: #1e1e1e;
+	border: 1px solid #444;
+	border-radius: 6px;
+}
+
+.shelf-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.shelf-actions button {
+	font: inherit;
+	font-size: 0.85rem;
+	font-weight: 700;
+	padding: 6px 14px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	background: #1e1e1e;
+	color: #e0e0e0;
+	cursor: pointer;
+}
+
+.shelf-actions .shelf-send:not(.shelf-secondary) {
+	background: #95e1d3;
+	border-color: #95e1d3;
+	color: #121212;
+}
+
+/* Sal's suggestions, below the line */
+.shelf-suggest {
+	margin-top: 48px;
+	padding-top: 20px;
+	border-top: 1px dashed #444;
+}
+
+.shelf-suggest h2 {
+	font-size: 1.25rem;
+	font-weight: 800;
+	color: #ffe66d;
+	margin: 0 0 4px;
+}
+
+.shelf-suggest-intro {
+	margin: 0 0 8px;
+	font-size: 0.9rem;
+	color: #9e9e9e;
+}
+
+/* Tappable rows that open the info panel */
+.shelf-body[role="button"] {
+	cursor: pointer;
+	border-radius: 6px;
+	outline-offset: 4px;
+}
+
+.shelf-body[role="button"]:hover .recipe-list-title {
+	color: #95e1d3;
+}
+
+.shelf-more {
+	margin-left: 6px;
+	color: #6b6b6b;
+	font-weight: 400;
+}
+
+/* Info panel: side panel on wide screens, bottom sheet on phones */
+.shelf-backdrop {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.55);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.2s ease;
+	z-index: 1040;
+}
+
+.shelf-backdrop.is-open {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.shelf-panel {
+	position: fixed;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: min(460px, 100%);
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	padding: 18px 24px 40px;
+	background: #161616;
+	border-left: 1px solid #2c2c2c;
+	color: #e0e0e0;
+	transform: translateX(100%);
+	visibility: hidden;
+	transition: transform 0.25s ease, visibility 0s linear 0.25s;
+	z-index: 1050;
+	outline: none;
+}
+
+.shelf-panel.is-open {
+	transform: none;
+	visibility: visible;
+	transition: transform 0.25s ease;
+}
+
+@media (max-width: 640px) {
+	.shelf-panel {
+		top: auto;
+		left: 0;
+		width: 100%;
+		max-height: 88vh;
+		border-left: 0;
+		border-top: 1px solid #2c2c2c;
+		border-radius: 16px 16px 0 0;
+		padding: 10px 20px calc(32px + env(safe-area-inset-bottom));
+		transform: translateY(100%);
+	}
+
+	.shelf-panel::before {
+		content: "";
+		display: block;
+		width: 40px;
+		height: 4px;
+		margin: 0 auto 10px;
+		border-radius: 2px;
+		background: #444;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.shelf-panel,
+	.shelf-backdrop {
+		transition: none;
+	}
+}
+
+body.shelf-open {
+	overflow: hidden;
+}
+
+.shelf-panel-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.shelf-panel-kicker {
+	margin: 0;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.8rem;
+	color: #9e9e9e;
+	text-transform: uppercase;
+}
+
+.shelf-panel-close {
+	background: none;
+	border: 0;
+	font-size: 1.8rem;
+	line-height: 1;
+	color: #9e9e9e;
+	cursor: pointer;
+	padding: 0 4px;
+}
+
+.shelf-panel-close:hover {
+	color: #fff;
+}
+
+.shelf-panel-title {
+	font-size: 1.6rem;
+	font-weight: 800;
+	margin: 4px 0 2px;
+	color: #fff;
+}
+
+.shelf-panel-by {
+	margin: 0 0 10px;
+	color: #bdbdbd;
+}
+
+.shelf-panel-status {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.shelf-chip {
+	font-size: 0.75rem;
+	font-weight: 700;
+	padding: 2px 10px;
+	border-radius: 999px;
+	border: 1px solid #444;
+	color: #bdbdbd;
+}
+
+.shelf-chip.is-now {
+	border-color: #95e1d3;
+	color: #95e1d3;
+}
+
+.shelf-chip.is-fav {
+	border-color: #f38181;
+	color: #f38181;
+}
+
+.shelf-chip.is-trash {
+	border-style: dashed;
+	color: #9e9e9e;
+}
+
+/* Favorites: ♥ after the title, and the ♥ pill (sits a little apart from the status pills) */
+.shelf-heart {
+	margin-left: 6px;
+	color: #f38181;
+	font-size: 0.9em;
+}
+
+.recipe-filter .shelf-fav-chip {
+	margin-left: auto;
+	padding-left: 12px;
+	padding-right: 12px;
+	color: #f38181;
+}
+
+.recipe-filter .shelf-fav-chip[aria-pressed="true"] {
+	background: #f38181;
+	border-color: #f38181;
+	color: #121212;
+}
+
+/* Panel buttons for finished items: ♥ Favorite / 🗑 Wouldn't recommend */
+.shelf-marks {
+	margin-top: 8px;
+	flex-wrap: wrap;
+}
+
+.shelf-mini.is-on {
+	border-color: #f38181;
+	color: #f38181;
+}
+
+/* "Wouldn't recommend": folded section under the list */
+.shelf-trash {
+	margin-top: 20px;
+}
+
+.shelf-trash > summary {
+	cursor: pointer;
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: #9e9e9e;
+	padding: 6px 0;
+}
+
+.shelf-trash > summary .count {
+	font-weight: 400;
+	margin-left: 2px;
+}
+
+.shelf-trash .recipe-list-title {
+	color: #8a8a8a;
+}
+
+.shelf-panel-note {
+	margin: 8px 0 0;
+	font-style: italic;
+	color: #cfcfcf;
+}
+
+.shelf-panel-controls {
+	margin-top: 12px;
+}
+
+.shelf-panel-controls .shelf-controls {
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.shelf-panel-section {
+	margin-top: 18px;
+}
+
+.shelf-panel-section h3 {
+	font-size: 0.8rem;
+	font-weight: 800;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #ffe66d;
+	margin: 0 0 6px;
+}
+
+.shelf-panel-section p {
+	margin: 0 0 6px;
+	line-height: 1.5;
+}
+
+.shelf-panel-facts {
+	color: #cfcfcf;
+}
+
+.shelf-panel-cast {
+	font-size: 0.92rem;
+	color: #9e9e9e;
+}
+
+.shelf-scores {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 6px;
+}
+
+.shelf-score {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 6px;
+	background: #1f1f1f;
+	border: 1px solid #333;
+	font-size: 0.85rem;
+	color: #bdbdbd;
+}
+
+.shelf-score b {
+	color: #fff;
+}
+
+.shelf-score-link {
+	text-decoration: none;
+}
+
+.shelf-score-link:hover .shelf-score {
+	border-color: #95e1d3;
+}
+
+.shelf-watch li,
+.shelf-similar li {
+	padding: 4px 0;
+}
+
+.shelf-how {
+	color: #9e9e9e;
+}
+
+.shelf-similar-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 700;
+}
+
+.shelf-linklike {
+	background: none;
+	border: 0;
+	padding: 0;
+	font: inherit;
+	color: #95e1d3;
+	cursor: pointer;
+	text-align: left;
+}
+
+.shelf-panel-small {
+	font-size: 0.8rem;
+	color: #7a7a7a;
+}
+
+.shelf-panel-links {
+	margin-top: 22px;
+	font-size: 0.85rem;
+}
+
+.shelf-updated {
+	margin-top: 32px;
+	font-family: "Cutive Mono", monospace;
+	font-size: 0.75rem;
+	color: #7a7a7a;
+}

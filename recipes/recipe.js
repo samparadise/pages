@@ -1,5 +1,10 @@
 // Recipe pages: Print, Share, Keep screen on, and tap-to-check ingredients and steps.
+// Also loads /shelf/app-icon.js for the refresh button when opened from the Home Screen.
 (function () {
+	var helper = document.createElement("script");
+	helper.src = "/shelf/app-icon.js?v=2";
+	document.head.appendChild(helper);
+
 	var status = document.querySelector(".recipe-status");
 	function say(msg) {
 		if (!status) return;
