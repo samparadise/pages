@@ -139,20 +139,6 @@
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/11055-S-Jamestown-Ave-74137/home/74217260"},
 				{"label": "Zillow", "url": "https://www.zillow.com/homes/11055-S-Jamestown-Ave-Tulsa-OK-74137_rb/"}
 			]
-		},
-		{
-			"id": "6628-e-106th-pl",
-			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/666/genMid.2641666_0.jpg",
-			"address": "6628 E 106th Pl, Tulsa 74133",
-			"area": "Forest Trails",
-			"price": 630000,
-			"facts": "4 bed · 4.5 bath · 4,287 sqft · 0.54 ac",
-			"why": "Lagoon pool and hot tub, office with built-ins, theater room, side-entry 3-car, 2024 impact roof. Misses: primary is upstairs, and traditional finishes.",
-			"seen": "2026-12-04",
-			"links": [
-				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/6628-E-106th-Pl-74133/home/74217407"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/6628-E-106th-Pl-Tulsa-OK-74133_rb/"}
-			]
 		}
 	]
 }
