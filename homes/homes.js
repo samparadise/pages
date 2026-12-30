@@ -69,6 +69,26 @@
 			"&text=" + encodeURIComponent(text), "_blank");
 	}
 
+	/* Share sends the address, price, facts and the public listing (first link, usually Redfin), not
+	   this page, so Sam's take and checklist don't travel with it. No listing link: this page's
+	   deep link. Phones get the share sheet; elsewhere it copies. */
+	function shareHome(h, btn) {
+		var url = (h.links || []).map(function (x) { return safeUrl(x.url); }).filter(Boolean)[0] ||
+			location.origin + location.pathname + "#home=" + encodeURIComponent(h.id);
+		var text = [h.address, [fullMoney(h.price), h.facts].filter(Boolean).join(" · ")].filter(Boolean).join("\n");
+		if (navigator.share) {
+			navigator.share({ title: h.address, text: text, url: url }).catch(function () {});
+			return;
+		}
+		function copied() {
+			btn.textContent = "Copied";
+			setTimeout(function () { btn.textContent = "Share"; }, 2000);
+		}
+		function manual() { window.prompt("Copy this:", text.replace(/\n/g, " · ") + " " + url); }
+		if (navigator.clipboard) navigator.clipboard.writeText(text + "\n" + url).then(copied, manual);
+		else manual();
+	}
+
 	function score(h) {
 		var c = h.checklist || [];
 		if (!c.length) return "";
@@ -182,8 +202,13 @@
 		if (h.facts) panel.appendChild(el("p", "shelf-panel-cast", h.facts));
 		if (h.take) panel.appendChild(el("p", "shelf-panel-note", "“" + h.take + "”"));
 
+		var ctl = el("div", "shelf-btns shelf-panel-controls");
+		var shareBtn = el("button", "shelf-mini", "Share");
+		shareBtn.type = "button";
+		shareBtn.addEventListener("click", function () { shareHome(h, shareBtn); });
+		ctl.appendChild(shareBtn);
+		panel.appendChild(ctl);
 		if (me) {
-			var ctl = el("div", "shelf-btns shelf-panel-controls");
 			var nm = h.address.split(",")[0];
 			if (isSuggestion) {
 				var add = el("button", "shelf-mini", "+ Shortlist");
@@ -199,7 +224,6 @@
 			note.type = "button";
 			note.addEventListener("click", function () { sendToSal("Note on " + nm + ": "); });
 			ctl.appendChild(note);
-			panel.appendChild(ctl);
 		}
 
 		if (h.why) section(isSuggestion ? "Why Sal picked it" : "Why it's here").appendChild(el("p", null, h.why));
