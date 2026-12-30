@@ -151,6 +151,22 @@
 		head.appendChild(close);
 		panel.appendChild(head);
 
+		var src = safeUrl(h.photo);
+		if (src) {
+			var ph = el("img", "homes-panel-photo");
+			ph.src = src;
+			ph.alt = "Photo of " + (h.name || h.address) + ". Tap to enlarge.";
+			ph.referrerPolicy = "no-referrer";
+			ph.tabIndex = 0;
+			ph.setAttribute("role", "button");
+			ph.addEventListener("error", function () { ph.remove(); });
+			ph.addEventListener("click", function () { openViewer(src); });
+			ph.addEventListener("keydown", function (e) {
+				if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openViewer(src); }
+			});
+			panel.appendChild(ph);
+		}
+
 		var t = el("h2", "shelf-panel-title", h.name || h.address.split(",")[0]);
 		t.id = "homes-panel-title";
 		panel.setAttribute("aria-labelledby", t.id);
@@ -293,12 +309,45 @@
 		return m ? decodeURIComponent(m[1]) : null;
 	}
 
+	// Full-screen photo: tap the panel photo to open, tap anywhere to close.
+	var viewer = el("div", "homes-viewer");
+	viewer.hidden = true;
+	viewer.setAttribute("role", "dialog");
+	viewer.setAttribute("aria-label", "Photo, tap to close");
+	var viewerImg = el("img");
+	viewerImg.alt = "";
+	viewerImg.referrerPolicy = "no-referrer";
+	viewer.appendChild(viewerImg);
+	document.body.appendChild(viewer);
+	var viewerFocus = null;
+
+	function openViewer(src) {
+		viewerFocus = document.activeElement;
+		viewerImg.src = src;
+		viewer.hidden = false;
+		viewer.tabIndex = -1;
+		viewer.focus({ preventScroll: true });
+	}
+
+	function closeViewer() {
+		if (viewer.hidden) return false;
+		viewer.hidden = true;
+		if (viewerFocus && viewerFocus.focus) viewerFocus.focus({ preventScroll: true });
+		return true;
+	}
+
+	viewer.addEventListener("click", closeViewer);
+
 	backdrop.addEventListener("click", function () { closePanel(true); });
-	document.addEventListener("keydown", function (e) { if (e.key === "Escape" && openId) closePanel(true); });
+	document.addEventListener("keydown", function (e) {
+		if (e.key !== "Escape") return;
+		if (closeViewer()) return;
+		if (openId) closePanel(true);
+	});
 	window.addEventListener("popstate", function () {
 		var id = idFromHash();
 		if (id && byId[id]) openPanel(id, false);
-		else { pushed = false; closePanel(false); }
+		else { pushed = false; closeViewer(); closePanel(false); }
 	});
 
 	fetch("/homes/list.json?v=" + Date.now())
