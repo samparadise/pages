@@ -74,8 +74,8 @@
 				{"label": "Big garage", "state": "yes", "note": "giant"},
 				{"label": "Dedicated office", "state": "yes"},
 				{"label": "TV / game room", "state": "yes", "note": "second living area"},
-				{"label": "Room for a grand piano", "state": "?"},
-				{"label": "Open kitchen with gas stove", "state": "?"},
+				{"label": "Room for a grand piano", "state": "yes", "note": "plenty"},
+				{"label": "Open kitchen with gas stove", "state": "yes", "note": "giant"},
 				{"label": "Good closets", "state": "yes"},
 				{"label": "Primary down, kids up", "state": "no", "note": "all bedrooms up"},
 				{"label": "Not gated", "state": "yes"}
