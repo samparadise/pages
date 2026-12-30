@@ -26,8 +26,8 @@
 				{"label": "Dedicated office", "state": "yes", "note": "study + flex room"},
 				{"label": "TV / game room", "state": "yes"},
 				{"label": "Room for a grand piano", "state": "?"},
-				{"label": "Open kitchen with gas stove", "state": "?"},
-				{"label": "Good closets", "state": "?"},
+				{"label": "Open kitchen with gas stove", "state": "yes"},
+				{"label": "Good closets", "state": "yes", "note": "great, everywhere"},
 				{"label": "Primary down, kids up", "state": "yes"},
 				{"label": "Not gated", "state": "no"}
 			],
