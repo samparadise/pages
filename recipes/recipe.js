@@ -6,14 +6,27 @@
 	document.head.appendChild(helper);
 
 	var status = document.querySelector(".recipe-status");
-	function say(msg) {
+	var sayTimer;
+	function say(msg, ms) {
 		if (!status) return;
+		clearTimeout(sayTimer);
 		status.textContent = msg;
-		setTimeout(function () { status.textContent = ""; }, 2500);
+		sayTimer = setTimeout(function () { status.textContent = ""; }, ms || 2500);
 	}
 
+	// Home Screen apps and in-app browsers (like Telegram's) can ignore window.print() without an error.
+	// If the browser never starts printing, say how to do it instead of doing nothing.
 	var printBtn = document.querySelector("[data-action=print]");
-	if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+	if (printBtn) printBtn.addEventListener("click", function () {
+		var started = false;
+		function onStart() { started = true; }
+		window.addEventListener("beforeprint", onStart);
+		try { window.print(); } catch (e) {}
+		setTimeout(function () {
+			window.removeEventListener("beforeprint", onStart);
+			if (!started) say("Can't print from this view. Tap Share, copy the link, open it in Safari, then tap Print.", 12000);
+		}, 1500);
+	});
 
 	var shareBtn = document.querySelector("[data-action=share]");
 	if (shareBtn) shareBtn.addEventListener("click", function () {
