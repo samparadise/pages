@@ -3,7 +3,7 @@
    Sam's brain:
    {
      "updated": "YYYY-MM-DD",
-     "homes": [{ "id", "name", "address", "area", "status", "price" (number), "facts", "take",
+     "homes": [{ "id", "photo" (https image URL, Redfin's og:image), "name", "address", "area", "status", "price" (number), "facts", "take",
                  "added", "notes": [], "checklist": [{ "label", "state": "yes"|"no"|"?", "note" }],
                  "todo": [{ "label", "done": bool }], "history": [{ "date", "event", "price" }],
                  "links": [{ "label", "url" }], "checked": "YYYY-MM-DD" }],
@@ -87,6 +87,17 @@
 		li.addEventListener("keydown", function (e) {
 			if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPanel(h.id, true); }
 		});
+
+		var src = safeUrl(h.photo);
+		if (src) {
+			var img = el("img", "homes-photo");
+			img.src = src;
+			img.alt = "";
+			img.loading = "lazy";
+			img.referrerPolicy = "no-referrer";
+			img.addEventListener("error", function () { img.remove(); });
+			li.appendChild(img);
+		}
 
 		var top = el("div", "homes-card-top");
 		top.appendChild(el("span", "homes-name", h.name || h.address.split(",")[0]));

@@ -20,6 +20,16 @@
 	outline-offset: 3px;
 }
 
+.homes-photo {
+	display: block;
+	width: calc(100% + 32px);
+	margin: -14px -16px 8px;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	border-radius: 10px 10px 0 0;
+	background: #222;
+}
+
 .homes-card:hover {
 	border-color: #95e1d3;
 }
