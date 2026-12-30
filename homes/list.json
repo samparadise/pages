@@ -1,0 +1,165 @@
+{
+	"updated": "2026-12-30",
+	"homes": [
+		{
+			"id": "11906-s-urbana-ave",
+			"name": "The pool house",
+			"address": "11906 S Urbana Ave, Tulsa 74137",
+			"area": "Wind River Crossing, South Tulsa (gated)",
+			"status": "Active",
+			"price": 750000,
+			"facts": "4 bed · 4.5 bath · 4,056 sqft · 0.24 ac · 3-car · built 2021",
+			"take": "Top realistic pick. Great location; the unfinished pool is the big question.",
+			"added": "2026-11-15",
+			"notes": [
+				"Custom contemporary. Primary suite down with a sitting area, plus a second guest suite down, a study and a flex room.",
+				"Upstairs: two bedrooms with their own baths and a big game room with a dry bar.",
+				"Resort-style pool with a Baja shelf and hot tub, left more than half finished for the next owner.",
+				"Gated, which is a soft miss."
+			],
+			"checklist": [
+				{"label": "4+ bedrooms", "state": "yes"},
+				{"label": "3+ bathrooms", "state": "yes"},
+				{"label": "Pool, or room for one", "state": "yes", "note": "under construction"},
+				{"label": "Big garage (3-car)", "state": "yes"},
+				{"label": "Dedicated office", "state": "yes", "note": "study + flex room"},
+				{"label": "TV / game room", "state": "yes"},
+				{"label": "Room for a grand piano", "state": "?"},
+				{"label": "Open kitchen with gas stove", "state": "?"},
+				{"label": "Good closets", "state": "?"},
+				{"label": "Primary down, kids up", "state": "yes"},
+				{"label": "Not gated", "state": "no"}
+			],
+			"todo": [
+				{"label": "Quote to finish the pool", "done": true},
+				{"label": "Pressure test on the pool (after an offer)", "done": false},
+				{"label": "Pool permits and inspections passed", "done": false},
+				{"label": "Warranty on the existing pool shell and plumbing", "done": false}
+			],
+			"history": [
+				{"date": "2026-07-02", "event": "Listed", "price": 814900},
+				{"date": "2026-08-05", "event": "Price cut", "price": 799900},
+				{"date": "2026-10-07", "event": "Price cut", "price": 784900},
+				{"date": "2026-11-19", "event": "Price cut", "price": 750000}
+			],
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/11906-S-Urbana-Ave-74137/home/109811674"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homedetails/11906-S-Urbana-Ave-Tulsa-OK-74137/449900624_zpid/"}
+			],
+			"checked": "2026-12-30"
+		},
+		{
+			"id": "2624-e-33rd-st",
+			"name": "33rd Street",
+			"address": "2624 E 33rd St, Tulsa 74105",
+			"area": "Ranch Acres, Midtown",
+			"status": "Active",
+			"price": 1599000,
+			"facts": "3 bed · 5 bath · 4,256 sqft · 0.43 ac · built 1995",
+			"take": "Absolute favorite. About exactly the style I love; a long-term house.",
+			"added": "2026-11-15",
+			"notes": [
+				"Architect-designed contemporary by Stephen Turner (1994).",
+				"Open plan with high ceilings, two living areas, formal dining, a big kitchen and a utility room that works as a caterer's kitchen.",
+				"Three bedrooms upstairs, each with its own bath and walk-in closet. Has an office.",
+				"Giant garage and three storage rooms. Privacy fence.",
+				"New flat roof going on now: a new membrane under gravel."
+			],
+			"checklist": [
+				{"label": "4+ bedrooms", "state": "no", "note": "3"},
+				{"label": "3+ bathrooms", "state": "yes"},
+				{"label": "Pool, or room for one", "state": "?", "note": "0.43 ac lot"},
+				{"label": "Big garage", "state": "yes", "note": "giant"},
+				{"label": "Dedicated office", "state": "yes"},
+				{"label": "TV / game room", "state": "yes", "note": "second living area"},
+				{"label": "Room for a grand piano", "state": "?"},
+				{"label": "Open kitchen with gas stove", "state": "?"},
+				{"label": "Good closets", "state": "yes"},
+				{"label": "Primary down, kids up", "state": "no", "note": "all bedrooms up"},
+				{"label": "Not gated", "state": "yes"}
+			],
+			"todo": [
+				{"label": "Roof: product name and manufacturer system warranty", "done": false},
+				{"label": "Roof: installer's workmanship warranty, and do both transfer", "done": false},
+				{"label": "Roof: drain and flashing details", "done": false}
+			],
+			"history": [
+				{"date": "2026-09-04", "event": "Listed", "price": 1750000},
+				{"date": "2026-09-29", "event": "Price cut", "price": 1599000},
+				{"date": "2026-11-17", "event": "Pending", "price": 1599000},
+				{"date": "2026-11-24", "event": "Back on the market", "price": 1599000}
+			],
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/2624-E-33rd-St-74105/home/74262058"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homedetails/2624-E-33rd-St-Tulsa-OK-74105/22276815_zpid/"}
+			],
+			"checked": "2026-12-30"
+		}
+	],
+	"suggestions": [
+		{
+			"id": "3141-e-86th-st",
+			"address": "3141 E 86th St, Tulsa 74137",
+			"area": "Wellington South (gated)",
+			"price": 1299000,
+			"facts": "4 bed · 4 full + 2 half bath · 5,448 sqft · 0.56 ac · built 1993",
+			"why": "Pool and spa, outdoor kitchen, Viking kitchen open to a vaulted great room, primary down with three suites and a game room up, rear-entry garage. Over budget; it's been on and off the market since 2019.",
+			"seen": "2026-12-11",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3141-E-86th-St-74137/home/74386710"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/3141-E-86th-St-Tulsa-OK-74137_rb/"}
+			]
+		},
+		{
+			"id": "10825-s-fir-st",
+			"address": "10825 S Fir St, Jenks 74037",
+			"area": "Haddington Heights (gated)",
+			"price": 935000,
+			"facts": "4 bed · 4.5 bath · 4,445 sqft · 0.38 ac · built 2018",
+			"why": "Saltwater pool, outdoor fireplace, office, main-level media room, big game room up, every bedroom ensuite, 3-car garage. Corner lot on a cul-de-sac next to a park and ponds.",
+			"seen": "2026-12-11",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Jenks/10825-S-Fir-St-74037/home/147726462"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/10825-S-Fir-St-Jenks-OK-74037_rb/"}
+			]
+		},
+		{
+			"id": "2241-e-31st-pl",
+			"address": "2241 E 31st Pl, Tulsa 74105",
+			"area": "Oaknoll, Midtown",
+			"price": 1800000,
+			"facts": "4 bed · 3.5 bath · 3,883 sqft · 0.28 ac · built 2017",
+			"why": "Architect-designed contemporary (Brian Freese) a few blocks from 33rd St. Floor-to-ceiling and clerestory windows, study, Bertazzoni range, primary and guest suite down, 3-car. No pool, but room to add one.",
+			"seen": "2026-12-04",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/2241-E-31st-Pl-74105/home/74323218"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/2241-E-31st-Pl-Tulsa-OK-74105_rb/"}
+			]
+		},
+		{
+			"id": "11055-s-jamestown-ave",
+			"address": "11055 S Jamestown Ave, Tulsa 74137",
+			"price": 899000,
+			"facts": "5 bed · 5 full + 2 half bath · 5,407 sqft · 0.85 ac · built 1980, remodeled",
+			"why": "Pool and spa on almost an acre with mature trees, lots of light, library, theater room, 3-car garage plus a workshop. A flip: bought in 2025 for $362,500.",
+			"seen": "2026-12-04",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/11055-S-Jamestown-Ave-74137/home/74217260"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/11055-S-Jamestown-Ave-Tulsa-OK-74137_rb/"}
+			]
+		},
+		{
+			"id": "6628-e-106th-pl",
+			"address": "6628 E 106th Pl, Tulsa 74133",
+			"area": "Forest Trails",
+			"price": 630000,
+			"facts": "4 bed · 4.5 bath · 4,287 sqft · 0.54 ac",
+			"why": "Lagoon pool and hot tub, office with built-ins, theater room, side-entry 3-car, 2024 impact roof. Misses: primary is upstairs, and traditional finishes.",
+			"seen": "2026-12-04",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/6628-E-106th-Pl-74133/home/74217407"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/6628-E-106th-Pl-Tulsa-OK-74133_rb/"}
+			]
+		}
+	]
+}
