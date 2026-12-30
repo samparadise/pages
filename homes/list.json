@@ -98,19 +98,6 @@
 	],
 	"suggestions": [
 		{
-			"id": "3141-e-86th-st",
-			"address": "3141 E 86th St, Tulsa 74137",
-			"area": "Wellington South (gated)",
-			"price": 1299000,
-			"facts": "4 bed · 4 full + 2 half bath · 5,448 sqft · 0.56 ac · built 1993",
-			"why": "Pool and spa, outdoor kitchen, Viking kitchen open to a vaulted great room, primary down with three suites and a game room up, rear-entry garage. Over budget; it's been on and off the market since 2019.",
-			"seen": "2026-12-11",
-			"links": [
-				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3141-E-86th-St-74137/home/74386710"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/3141-E-86th-St-Tulsa-OK-74137_rb/"}
-			]
-		},
-		{
 			"id": "10825-s-fir-st",
 			"address": "10825 S Fir St, Jenks 74037",
 			"area": "Haddington Heights (gated)",
