@@ -162,8 +162,90 @@ v|503 488 679 771`),
     stairs: [[15.2, 64, 19.2, 51, 0, 11]],
     roofs: [['z', 0, 2, 19.3, 48, 10, .8], ['z', 0, 62, 13.5, 80.7, 10, .9], ['x', 10, 22.4, 57.6, 51, 10, .55], ['z', 41.8, 0, 57.6, 30, 10, .8], ['z', 0, 24.4, 17.7, 61.7, 20, .7], ['z', 25, 44.5, 43.6, 68, 20, .8], ['z', 14.8, 44.5, 25.5, 68, 20, .7], ['z', 36.5, 48, 57.6, 75, 10, .8], ['h', 12, 58, 40, 71.5, 10, .4]],
     boxes: [[19.3, 0, 41.9, 22.4, -.25, .2, 0xc9b79c], [20.5, 3, 25, 10, -.05, 1.3, 0x3b3f46], [19.4, 14, 21, 20, 0, 9.8, 0xf2f1ee]]
+  },
+  /* 33rd: no floor plan exists. Outside walls are the county assessor's measured sketch (10 units = 1 ft);
+     inside walls are worked out from the listing photos. l = level: m main, u upstairs, hi clerestory over the family room. */
+  st33: {
+    title: '33rd Street', ext: 0xa39a8c, wall: 0xc9c2b6, roof: 0xb3a899, center: [34, 28], walk: [3, 39, -1.57],
+    ups: [['Primary suite', [12, 23.5, 0]], ['Bedroom wing', [73.5, 32, 0]]], ramp: [8.5, 28.5, 15.5, 34, -2.5, 0],
+    note: 'No floor plan is available. Outside walls are from the county’s measured sketch; the rooms inside are estimated from listing photos.',
+    f: [{
+      l: 'm', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 0, h: 10,
+      rooms: rooms(`k|0 340 400 440|Entry gallery
+k|0 260 85 340|Powder
+k|155 260 200 340|Closet
+k|200 260 240 340
+k|240 170 400 340|Family room
+k|400 120 530 340|Kitchen
+k|400 340 530 440|Breakfast
+k|220 440 360 570|Dining
+k|480 440 630 570|Office
+k|530 350 760 387
+k|530 387 760 450|Utility
+t|630 450 690 490|Half bath
+k|690 450 760 490
+g|530 80 760 350|Garage|23' x 27'`),
+      walls: rows(`0 260 0 440;0 263 85 263;155 263 200 263;85 263 85 340;155 263 155 340;200 263 200 340;240 170 240 340;0 340 400 340;0 440 480 440;400 340 400 440;400 120 400 170;400 170 400 340;400 120 530 120;240 170 400 170;530 80 530 350;530 80 760 80;760 80 760 490;530 350 760 350;530 350 530 450;530 387 760 387;480 440 530 440;530 450 760 450;690 450 690 490;630 490 760 490;630 450 630 570;480 570 630 570;480 440 480 570;220 440 220 570;360 440 360 570;220 570 360 570`),
+      open: rows(`s 0 348 0 368;k 0 370 0 410;s 0 412 0 432;o 88 340 152 340;d 162 340 192 340;d 40 340 70 340;o 203 340 237 340;o 248 340 290 340;o 300 340 340 340;o 350 340 392 340;s 8 440 40 440;s 50 440 82 440;s 92 440 124 440;s 134 440 166 440;s 176 440 208 440;o 232 440 284 440;o 296 440 348 440;s 366 440 394 440;s 408 440 438 440;s 446 440 474 440;s 400 125 400 165;o 400 180 400 215;o 400 225 400 260;o 400 270 400 330;w 410 120 440 120;w 485 120 522 120;s 248 170 290 170;s 300 170 340 170;s 350 170 392 170;k 690 80 720 80;g 760 110 760 270;d 720 350 750 350;d 720 387 750 387;o 530 354 530 383;o 530 392 530 440;w 760 405 760 435;d 485 440 515 440;d 645 450 675 450;d 705 450 735 450;s 485 570 525 570;s 585 570 625 570;s 480 525 480 565;s 630 525 630 565;s 220 525 220 565;s 360 525 360 565;s 225 570 265 570;s 315 570 355 570`),
+      rails: [],
+      boxes: rows(`395 175 410 262 0 3.6 0x4a4542;440 190 480 290 0 3 0x8c4a24;437 187 483 293 3 .2 0x4f4a47;506 150 528 335 0 8.5 0x8c4a24;503 185 508 222 0 7 0xb9bdc2;415 123 505 146 0 3 0x8c4a24;455 123 485 149 0 3.1 0xc4c7c9;430 372 505 420 2.3 .2 0xb0773f;460 390 475 402 0 2.3 0x222222;250 470 330 545 2.3 .15 0xb9d3d6;280 498 300 518 0 2.3 0x8c4a24;530 545 580 567 0 8 0x8c4a24;483 460 503 522 0 2.5 0x8c4a24;607 460 627 522 0 2.5 0x8c4a24;243 205 257 305 0 2 0x1b1b1d;242 228 245 280 2.6 2.6 0x101214;268 178 345 206 0 1.5 0xa39d92;268 178 345 185 1.5 1.3 0xa39d92;290 230 345 275 0 1.4 0x6e2f1c;362 215 386 240 0 2.6 0x2a1d18;362 255 386 280 0 2.6 0x2a1d18;575 390 725 411 0 3 0x8c4a24;727 390 757 418 0 3.2 0x24303a;595 125 745 187 .8 2.6 0x3c5a78;620 129 705 183 3.4 1.6 0x24303a;595 212 745 274 .8 2.6 0x8d9298;620 216 705 270 3.4 1.6 0x2a2e33`)
+    }, {
+      l: 'm', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: -2.5, h: 10.6,
+      rooms: rooms(`w|0 80 240 210|Living room|~24' x 18', sunken
+w|0 210 200 260
+w|85 260 155 285
+w|-40 120 0 260
+w|-80 160 -40 220
+g|0 0 80 80|Storage
+g|80 0 160 80|Storage
+g|160 0 240 80|Storage`),
+      walls: rows(`0 0 237 0;237 0 237 210;200 210 237 210;200 210 200 260;155 260 200 260;155 260 155 285;85 260 85 285;-40 260 85 260;-40 220 -40 260;-80 220 -40 220;-80 160 -80 220;-80 160 -40 160;-40 120 -40 160;-40 120 0 120;0 0 0 120;0 80 237 80;80 0 80 80;160 0 160 80`),
+      open: rows(`s -40 125 -40 157;s -36 120 -4 120;s -40 224 -40 257;s -36 260 -4 260;d 30 80 60 80;d 100 80 130 80;d 180 80 210 80;k 95 0 145 0`),
+      rails: [],
+      boxes: rows(`-78 165 -62 215 0 9 0x8c4a24;75 86 165 118 0 1.5 0x8e1f22;75 86 165 95 1.5 1.3 0x8e1f22;95 140 145 168 0 1.3 0x9fb4b8;20 135 45 160 0 2.2 0xc99a62;20 175 45 200 0 2.2 0xc99a62`),
+      piano: [207, 150]
+    }, {
+      l: 'u', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 9, h: 9,
+      rooms: rooms(`c|-40 120 240 210|Primary bedroom|~24' x 15'
+c|-40 210 200 260
+c|0 105 240 120
+t|0 0 150 105|Primary bath
+c|150 0 240 105|Closet
+v|200 210 240 260`),
+      walls: rows(`0 0 240 0;240 0 240 260;-40 260 240 260;-40 120 -40 260;-40 120 0 120;0 0 0 120;0 105 240 105;150 0 150 105`),
+      open: rows(`s -40 124 -40 160;s -36 120 -4 120;s -40 222 -40 257;w -34 260 -4 260;w 30 260 70 260;w 90 260 130 260;w 150 260 185 260;w 0 20 0 50;d 110 105 140 105;d 180 105 210 105`),
+      rails: rows(`200 210 200 260`),
+      boxes: rows(`75 124 145 192 0 2 0xe9e6e0;60 120 160 124 0 3.5 0x8c4a24;-38 165 -22 215 0 8 0x5a4a42;55 30 95 95 0 2 0xf4f4f2;4 55 24 102 0 3 0x8c4a24;126 10 146 85 0 3 0x8c4a24`)
+    }, {
+      l: 'u', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 11, h: 8,
+      rooms: rooms(`c|530 80 760 225|Bedroom
+t|530 225 620 290|Bath
+c|620 225 710 290|Closet
+t|530 290 620 345|Bath
+c|620 290 710 345|Closet
+c|710 225 760 387
+c|530 345 570 387
+v|570 350 710 387
+c|530 387 760 490|Bedroom`),
+      walls: rows(`530 80 760 80;760 80 760 490;530 490 760 490;530 80 530 490;530 225 760 225;530 290 710 290;620 225 620 345;710 225 710 345;530 345 710 345;530 387 760 387;570 345 570 387`),
+      open: rows(`d 720 225 750 225;d 720 387 750 387;d 560 225 590 225;d 650 225 680 225;d 535 387 565 387;d 535 345 565 345;d 710 305 710 335;w 535 490 565 490;w 630 490 665 490;w 725 490 755 490;w 760 400 760 430;w 760 450 760 485;w 530 400 530 430;w 530 450 530 485;w 535 80 565 80;w 640 80 680 80;w 725 80 755 80;w 760 85 760 115;w 760 160 760 195;w 530 85 530 115`),
+      rails: [],
+      boxes: rows(`620 85 685 150 0 2 0xe9e6e0;570 420 630 487 0 2 0xd9a441;665 420 720 487 0 2 0xe9e6e0;533 230 553 285 0 3 0x8c4a24;533 293 553 342 0 3 0x8c4a24`)
+    }, {
+      l: 'hi', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 9.9, h: 6.6,
+      rooms: rooms(`v|240 170 400 340`),
+      walls: rows(`240 170 400 170;400 170 400 340;240 340 400 340;240 170 240 340`),
+      open: rows(`h 248 170 290 170;h 300 170 340 170;h 350 170 392 170;h 400 178 400 215;h 400 225 400 260;h 400 270 400 330;h 248 340 290 340;h 300 340 340 340;h 350 340 392 340`),
+      rails: [], boxes: []
+    }],
+    stairs: [[8.5, 28.5, 15.5, 34, -2.5, 0], [20.2, 34, 23.8, 21, 0, 9], [57, 35.2, 71, 38.5, 0, 11, 'x']],
+    roofs: [['f', -13, 34, 40, 44, 10], ['f', 0, 26, 24, 34, 10], ['f', 40, 12, 53, 44, 10], ['f', 22, 44, 36, 57, 10], ['f', 48, 44, 63, 57, 10], ['f', 24, 17, 40, 34, 16.5], ['f', -4, 12, 24, 26, 18], ['f', 0, 0, 24, 12, 18], ['f', 53, 8, 76, 49, 19]],
+    skylights: [[43, 19], [47.5, 19], [43, 25], [47.5, 25]],
+    boxes: [[-13, 34, 0, 44, -.9, .85, 0xb9b5ac], [-15, 35, -13, 43, -.9, .45, 0xb9b5ac], [-8.3, 15.7, -4, 22.3, -2.5, 23.5, 0xa39a8c], ...[-12.8, -8.6, -4.4].flatMap(x => [[x, 34, x + 1.4, 35.2, 0, 10, 0xa39a8c], [x, 42.8, x + 1.4, 44, 0, 10, 0xa39a8c]])]
   }
 };
+const pick = () => location.hash.includes('fir') ? 'fir' : location.hash.includes('33rd') ? 'st33' : 'pool';
+const HASH = { pool: 'pool', fir: 'fir', st33: '33rd' };
 
 const $ = id => document.getElementById(id);
 const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -183,7 +265,7 @@ const mats = {};
 const mat = (c, o = {}) => mats[c + JSON.stringify(o)] ??= new THREE.MeshStandardMaterial({ color: c, roughness: .85, ...o });
 const glass = mat(0x9cc4d8, { transparent: true, opacity: .38, roughness: .1, depthWrite: false });
 const water = mat(0x3fb4d6, { transparent: true, opacity: .8, roughness: .08 });
-const FLOOR = { w: 0xc9a77c, t: 0xc4c6c6, c: 0xb9b4ad, g: 0x9b9c9d };
+const FLOOR = { k: 0x55565a, w: 0xc9a77c, t: 0xc4c6c6, c: 0xb9b4ad, g: 0x9b9c9d };
 const mesh = (g, geo, m, shadow = true) => { const o = new THREE.Mesh(geo, m); o.castShadow = shadow; o.receiveShadow = true; g.add(o); return o; };
 const box = (g, x0, z0, x1, z1, y, h, m) => { const o = mesh(g, new THREE.BoxGeometry(Math.abs(x1 - x0), h, Math.abs(z1 - z0)), typeof m === 'number' ? mat(m) : m); o.position.set((x0 + x1) / 2, y + h / 2, (z0 + z1) / 2); return o; };
 const flat = (g, shape, y, m) => { const o = mesh(g, new THREE.ShapeGeometry(shape, 32), typeof m === 'number' ? mat(m, { side: 2 }) : m, false); o.rotation.x = Math.PI / 2; o.position.y = y; return o; };
@@ -192,7 +274,7 @@ const rect = (x0, z0, x1, z1) => new THREE.Shape([[x0, z0], [x1, z0], [x1, z1], 
 function buildFloor(H, F, cut) { // cut = wall height for the dollhouse views, 0 = full height
   const g = new THREE.Group(), X = p => (p - F.ox) / F.s + F.tx, Z = p => (p - F.oy) / F.s + F.tz;
   const inside = (px, py) => F.rooms.some(({ r }) => px > r[0] && px < r[2] && py > r[1] && py < r[3]);
-  const white = mat(0xf3f1ed), top = mat(cut ? 0x3b3f45 : 0xf3f1ed), ext = mat(H.ext), frame = mat(0x1d1f22), slab = mat(0x8f8d89);
+  const white = mat(H.wall || 0xf3f1ed), top = mat(cut ? 0x3b3f45 : 0xf3f1ed), ext = mat(H.ext), frame = mat(0x1d1f22), slab = mat(0x8f8d89);
   for (const [a, b, c, d] of F.walls) {
     const L = Math.hypot(c - a, d - b), ux = (c - a) / L, uy = (d - b) / L, mx = (a + c) / 2, my = (b + d) / 2, e = 10;
     const outA = !inside(mx - uy * e, my + ux * e), outB = !inside(mx + uy * e, my - ux * e), isExt = outA || outB;
@@ -212,10 +294,10 @@ function buildFloor(H, F, cut) { // cut = wall height for the dollhouse views, 0
     const pad = th / 2 * F.s * .98;
     for (const [t0, t1, k] of ops) {
       put(at || -pad, t0, 0, F.h);
-      const sill = k === 'w' ? 2.4 : 0, head = { w: 8, s: 8, o: 8.6, d: 7, k: 7, g: 8 }[k];
+      const sill = { w: 2.4, h: 1.2 }[k] || 0, head = { w: Math.min(8, F.h - .8), h: 5.6, s: 8, o: 8.6, d: 7, k: 7, g: 8 }[k];
       if (sill) put(t0, t1, 0, sill);
       put(t0, t1, head, F.h);
-      if (k === 'w' || k === 's') { put(t0, t1, sill, head, glass, .08); put(t0, t0 + 1.6, sill, head, frame, .3); put(t1 - 1.6, t1, sill, head, frame, .3); put(t0, t1, head - .15, head, frame, .3); }
+      if (k === 'w' || k === 's' || k === 'h') { put(t0, t1, sill, head, glass, .08); put(t0, t0 + 1.6, sill, head, frame, .3); put(t1 - 1.6, t1, sill, head, frame, .3); put(t0, t1, head - .15, head, frame, .3); }
       if (k === 'g' || k === 'k') put(t0, t1, 0, head, k === 'g' || F.y === 0 ? mat(0x33363a) : ext, .15);
       at = t1;
     }
@@ -226,7 +308,7 @@ function buildFloor(H, F, cut) { // cut = wall height for the dollhouse views, 0
     if (R.k === 'v') { if (!cut) box(g, X(R.r[0]), Z(R.r[1]), X(R.r[2]), Z(R.r[3]), F.y + F.h - .1, .04, white); return; }
     const r = R.r, y = F.y + i * .004, m = mat(FLOOR[R.k]);
     box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), y - .85, .85, [slab, slab, m, white, slab, slab]);
-    if (!cut && R.name !== 'Foyer') box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), F.y + F.h - .1 + i * .002, .04, white);
+    if (!cut && R.name !== 'Foyer' && R.name !== 'Family room') box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), F.y + F.h - .1 + i * .002, .04, white);
     if (cut && R.name) { const w = (r[2] - r[0]) / F.s, d = (r[3] - r[1]) / F.s; labels.add(label(R.name, R.dim || `~${Math.round(w)}' x ${Math.round(d)}'`, X((r[0] + r[2]) / 2), F.y + cut + .8, Z((r[1] + r[3]) / 2), Math.min(w, 14))); }
   });
   const furn = new THREE.Group(); furn.name = 'furn';
@@ -256,6 +338,7 @@ function piano() { // about 5' wide x 6'4" long, keys and bench toward the front
   box(g, -1.3, 4.4, 1.3, 5.6, 0, 1.6, 0x1a1a1c); return g;
 }
 function roof([t, x0, z0, x1, z1, y, p], H) { // h = hip, x / z = gable with the ridge along that axis
+  if (t === 'f') { const g = new THREE.Group(); box(g, x0 - .4, z0 - .4, x1 + .4, z1 + .4, y + x0 * .0007, 1.3, H.ext); box(g, x0 + .4, z0 + .4, x1 - .4, z1 - .4, y + 1.2 + x0 * .0007, .16, H.roof); return g; } // flat
   const g = new THREE.Group(), o = 1.5, e = y + .3, wall = [];
   const cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, w = x1 - x0, d = z1 - z0;
   const half = (t === 'x' ? d : t === 'z' ? w : Math.min(w, d)) / 2, top = e + half * p, low = e - o * p;
@@ -313,18 +396,32 @@ function firYard() {
   box(g, 25.5, 71, 60, 108, -.95, .13, 0xd8c6a4); box(g, 17, 71.5, 25.5, 80, -.95, .7, 0xcfcac0); box(g, -30, 98, 92, 103, -.95, .14, 0xd9d5cc); box(g, -30, 110, 92, 136, -1.1, .1, 0x5f6164); return g;
 }
 
-const S = { house: location.hash.includes('fir') ? 'fir' : 'pool', view: 'main', labels: true, furn: true, piano: true, done: true, up: false };
+function yard33() { // the house sits at an angle on its 137.6 x 161 ft lot; at() turns lot feet (from the drone photo) into house feet
+  const g = new THREE.Group(), at = (u, v) => new THREE.Vector2(.829 * u - .559 * v + 53, .559 * u + .829 * v + 8), poly = p => new THREE.Shape(p.map(q => at(...q)));
+  const lawn = poly([[-64, -42], [73.6, -42], [73.6, 119], [-64, 119]]); lawn.holes.push(rect(-3.9, 12.1, 23.9, 25.9), rect(.1, .1, 23.9, 11.9), rect(8.6, 26.1, 15.4, 33.9)); flat(g, lawn, -.9, 0x7fa65a);
+  flat(g, poly([[-18, 119], [0, 119], [30, 80], [58, 42], [58, -10], [30, -30], [19.5, -12.5], [34.5, 9.7], [43, 22], [44, 38], [10, 78]]), -.85, 0xcfcac0); flat(g, poly([[-44, 60], [-36, 68], [-24, 119], [-36, 119]]), -.84, 0xcfcac0);
+  flat(g, poly([[-110, 121], [120, 121], [120, 125], [-110, 125]]), -.86, 0xd9d5cc); flat(g, poly([[-110, 128], [120, 128], [120, 154], [-110, 154]]), -1, 0x5f6164);
+  box(g, 24.4, -3, 52.6, 17, -.9, .75, 0xc4beb2); box(g, 26, -4.5, 46, -3, -.9, .4, 0xc4beb2); box(g, 24.4, -3, 25.6, 6, -.9, 2.6, 0xa39a8c);
+  const F = [[-64, 45], [-64, -42], [73.6, -42], [73.6, 20]].map(p => at(...p));
+  for (let i = 1; i < F.length; i++) { const a = F[i - 1], b = F[i], o = mesh(g, new THREE.BoxGeometry(a.distanceTo(b), 6, .2), mat(0x6d5a49)); o.position.set((a.x + b.x) / 2, 2.1, (a.y + b.y) / 2); o.rotation.y = -Math.atan2(b.y - a.y, b.x - a.x); }
+  box(g, 33, 3, 36, 6, -.15, 1.4, 0xe4e2dc); box(g, 38, 3, 41, 6, -.15, 1.4, 0xe4e2dc);
+  for (const [u, v, h] of [[-50, -10, 26], [-52, 30, 28], [-55, 95, 26], [-12, 85, 28], [8, 100, 24], [55, 85, 26], [62, 60, 24], [-30, -30, 22], [10, -34, 24], [66, -30, 24]]) { const p = at(u, v); tree(g, p.x, p.y, h); }
+  return g;
+}
+
+const S = { house: pick(), view: 'main', labels: true, furn: true, piano: true, done: true, up: false };
 let world, parts, yaw = 0, pitch = 0; const keys = {};
 function build() {
   if (world) { scene.remove(world); world.traverse(o => { if (!o.isSprite) o.geometry?.dispose(); else { o.material.map.dispose(); o.material.dispose(); } }); }
   const H = HOUSES[S.house]; world = new THREE.Group(); parts = {};
   const add = (n, g) => { parts[n] = g; world.add(g); };
-  add('m', buildFloor(H, H.f[0], 5)); add('mf', buildFloor(H, H.f[0], 0)); add('u', buildFloor(H, H.f[1], 5)); add('uf', buildFloor(H, H.f[1], 0));
-  const st = new THREE.Group(); for (const [x0, z0, x1, z1, y0, y1] of H.stairs) { const n = Math.round((y1 - y0) / .62), dz = (z1 - z0) / n; for (let i = 0; i < n; i++) box(st, x0, z0 + dz * i, x1, z0 + dz * (i + 1), y0 + (y1 - y0) * (i + 1) / n - .55, .55, 0xd2b48c); }
+  const level = (ls, cut) => { const g = new THREE.Group(); H.f.forEach((F, i) => { if (ls.includes(F.l || 'mu'[i])) g.add(buildFloor(H, F, cut)); }); return g; };
+  add('m', level(['m'], 5)); add('mf', level(['m', 'hi'], 0)); add('u', level(['u'], 5)); add('uf', level(['u'], 0));
+  const st = new THREE.Group(); for (const [x0, z0, x1, z1, y0, y1, along] of H.stairs) { if (along) { const n = Math.round((y1 - y0) / .62), dx = (x1 - x0) / n; for (let i = 0; i < n; i++) box(st, x0 + dx * i, z0, x0 + dx * (i + 1), z1, y0 + (y1 - y0) * (i + 1) / n - .55, .55, 0xd2b48c); continue; } const n = Math.round((y1 - y0) / .62), dz = (z1 - z0) / n; for (let i = 0; i < n; i++) box(st, x0, z0 + dz * i, x1, z0 + dz * (i + 1), y0 + (y1 - y0) * (i + 1) / n - .55, .55, 0xd2b48c); }
   if (H.landing) { const [a, b, c, d, y] = H.landing; box(st, a, b, c, d, y - .5, .5, 0xd2b48c); } add('st', st);
-  const rf = new THREE.Group(); H.roofs.forEach(r => rf.add(roof(r, H))); if (S.house === 'fir') box(rf, 19, -1, 42, 23, 9.8, .4, 0x2b2d30); add('roof', rf);
+  const rf = new THREE.Group(); H.roofs.forEach(r => rf.add(roof(r, H))); if (S.house === 'fir') box(rf, 19, -1, 42, 23, 9.8, .4, 0x2b2d30); for (const [x, z] of H.skylights || []) box(rf, x, z, x + 2.4, z + 2.4, 11.3, .5, 0x2b2d30); add('roof', rf);
   const ex = new THREE.Group(); H.boxes.forEach(b => box(ex, ...b)); add('ex', ex);
-  if (S.house === 'pool') { add('done', poolYard(true)); add('today', poolYard(false)); } else add('done', firYard());
+  if (S.house === 'pool') { add('done', poolYard(true)); add('today', poolYard(false)); } else add('done', S.house === 'fir' ? firYard() : yard33());
   scene.add(world); $('note').textContent = H.note; view(S.view);
 }
 function view(v) {
@@ -337,20 +434,25 @@ function view(v) {
   if (walk) { S.up = false; startWalk(); } else { cam.rotation.order = 'XYZ'; orbit.update(); }
   refresh();
 }
-function startWalk() { const w = HOUSES[S.house][S.up ? 'walkUp' : 'walk']; cam.position.set(w[0], (S.up ? 11 : 0) + 5.5, w[1]); yaw = w[2]; pitch = 0; }
+function ground(x, z) { // floor height under a point; only houses with split levels need it
+  const H = HOUSES[S.house], r = H.ramp; if (!r) return S.up ? 11 : 0;
+  if (!S.up && x > r[0] && x < r[2] && z > r[1] && z < r[3]) return r[4] + (r[5] - r[4]) * (z - r[1]) / (r[3] - r[1]);
+  const F = H.f.find(F => F.l === (S.up ? 'u' : 'm') && F.rooms.some(({ r }) => x * 10 >= r[0] && x * 10 <= r[2] && z * 10 >= r[1] && z * 10 <= r[3])); return F ? F.y : S.up ? cam.position.y - 5.5 : -.5;
+}
+function startWalk() { const H = HOUSES[S.house], w = S.up ? H.ups ? H.ups[S.up - 1][1] : H.walkUp : H.walk; cam.position.set(w[0], ground(w[0], w[1]) + 5.5, w[1]); yaw = w[2]; pitch = 0; }
 function refresh() {
   const v = S.view, whole = v === 'roof' || v === 'yard' || v === 'walk', p = parts;
   p.m.visible = !whole; p.mf.visible = whole; p.u.visible = v === 'up'; p.uf.visible = whole; p.roof.visible = whole && v !== 'walk';
-  p.done.visible = S.house === 'fir' || S.done; if (p.today) p.today.visible = !S.done;
-  world.traverse(o => { if (o.name === 'labels') o.visible = S.labels && o.parent === (v === 'up' ? p.u : p.m); if (o.name === 'furn') o.visible = S.furn; if (o.name === 'piano') o.visible = S.piano; });
+  p.done.visible = S.house !== 'pool' || S.done; if (p.today) p.today.visible = !S.done;
+  world.traverse(o => { if (o.name === 'labels') o.visible = S.labels && o.parent.parent === (v === 'up' ? p.u : p.m); if (o.name === 'furn') o.visible = S.furn; if (o.name === 'piano') o.visible = S.piano; });
   $('pad').style.display = v === 'walk' ? 'grid' : 'none'; $('note').style.display = v === 'walk' ? 'none' : ''; ui();
 }
 function ui() {
   const b = (t, on, fn) => { const e = document.createElement('button'); e.textContent = t; e.className = on ? 'on' : ''; e.onclick = fn; return e; };
-  $('top').replaceChildren(b('‹ Details', false, () => { location.href = '/homes/' + { pool: '11906-s-urbana-ave', fir: '10825-s-fir-st' }[S.house] + '/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + k); build(); })));
+  $('top').replaceChildren(b('‹ Details', false, () => { location.href = '/homes/' + { pool: '11906-s-urbana-ave', fir: '10825-s-fir-st', st33: '2624-e-33rd-st' }[S.house] + '/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + HASH[k]); build(); })));
   const tog = (t, k) => b(t, S[k], () => { S[k] = !S[k]; refresh(); }), br = document.createElement('div'); br.style.width = '100%';
   $('bot').replaceChildren(...[['Main floor', 'main'], ['Upstairs', 'up'], ['Outside', 'roof'], ['Back yard', 'yard'], ['Walk', 'walk']].map(([t, v]) => b(t, S.view === v, () => view(v))), br,
-    ...(S.view === 'walk' ? [b(S.up ? 'Go downstairs' : 'Go upstairs', false, () => { S.up = !S.up; startWalk(); ui(); })] : [tog('Labels', 'labels')]), tog('Furniture', 'furn'), tog('Piano', 'piano'),
+    ...(S.view === 'walk' && HOUSES[S.house].ups ? ['Main floor', ...HOUSES[S.house].ups.map(u => u[0])].map((t, i) => b(t, +S.up === i, () => { S.up = i; startWalk(); ui(); })) : S.view === 'walk' ? [b(S.up ? 'Go downstairs' : 'Go upstairs', false, () => { S.up = !S.up; startWalk(); ui(); })] : [tog('Labels', 'labels')]), tog('Furniture', 'furn'), tog('Piano', 'piano'),
     ...(S.house === 'pool' ? [b(S.done ? 'Pool: finished' : 'Pool: today', S.done, () => { S.done = !S.done; refresh(); })] : []));
 }
 [['↺', 'q'], ['▲', 'w'], ['↻', 'e'], ['◀', 'a'], ['▼', 's'], ['▶', 'd']].forEach(([t, k]) => { const e = document.createElement('button'); e.textContent = t; e.onpointerdown = ev => { ev.preventDefault(); keys[k] = 1; }; e.onpointerup = e.onpointerleave = e.onpointercancel = () => keys[k] = 0; e.oncontextmenu = ev => ev.preventDefault(); $('pad').append(e); });
@@ -365,12 +467,13 @@ function step(dt) {
   if (f || r) {
     const dir = new THREE.Vector3(-Math.sin(yaw) * f + Math.cos(yaw) * r, 0, -Math.cos(yaw) * f - Math.sin(yaw) * r).normalize(), walls = [];
     (S.up ? parts.uf : parts.mf).traverse(o => o.userData.wall && walls.push(o));
-    for (const ax of ['x', 'z']) { const d = new THREE.Vector3(); d[ax] = Math.sign(dir[ax]); if (!d[ax]) continue; ray.set(cam.position.clone().setY((S.up ? 11 : 0) + 2.9), d); ray.far = 1; if (!ray.intersectObjects(walls).length) cam.position[ax] += dir[ax] * 8 * dt; }
+    for (const ax of ['x', 'z']) { const d = new THREE.Vector3(); d[ax] = Math.sign(dir[ax]); if (!d[ax]) continue; ray.set(cam.position.clone().setY(ground(cam.position.x, cam.position.z) + 2.9), d); ray.far = 1; if (!ray.intersectObjects(walls).length) cam.position[ax] += dir[ax] * 8 * dt; }
+    cam.position.y += (ground(cam.position.x, cam.position.z) + 5.5 - cam.position.y) * Math.min(1, dt * 10);
   }
   cam.rotation.set(pitch, yaw, 0, 'YXZ');
 }
 function size() { renderer.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); }
-addEventListener('resize', size); addEventListener('hashchange', () => { S.house = location.hash.includes('fir') ? 'fir' : 'pool'; build(); }); size(); build();
+addEventListener('resize', size); addEventListener('hashchange', () => { S.house = pick(); build(); }); size(); build();
 renderer.setAnimationLoop(() => { const dt = Math.min(clock.getDelta(), .05); S.view === 'walk' ? step(dt) : orbit.update(); renderer.render(scene, cam); });
 </script>
 </body>
