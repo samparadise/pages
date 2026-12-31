@@ -166,7 +166,7 @@ v|503 488 679 771`),
   /* 33rd: no floor plan exists. Outside walls are the county assessor's measured sketch (10 units = 1 ft);
      inside walls are worked out from the listing photos. l = level: m main, u upstairs, hi clerestory over the family room. */
   st33: {
-    title: '33rd Street', ext: 0xa39a8c, wall: 0xc9c2b6, roof: 0xb3a899, center: [34, 28], walk: [3, 39, -1.57],
+    title: '33rd Street', ext: 0xa39a8c, wall: 0xc9c2b6, roof: 0xb3a899, center: [32, 28], fit: 2.3, walk: [3, 39, -1.57],
     ups: [['Primary suite', [12, 23.5, 0]], ['Bedroom wing', [73.5, 32, 0]]], ramp: [8.5, 28.5, 15.5, 34, -2.5, 0],
     note: 'No floor plan is available. Outside walls are from the county’s measured sketch; the rooms inside are estimated from listing photos.',
     f: [{
@@ -190,7 +190,7 @@ g|530 80 760 350|Garage|23' x 27'`),
       rails: [],
       boxes: rows(`395 175 410 262 0 3.6 0x4a4542;440 190 480 290 0 3 0x8c4a24;437 187 483 293 3 .2 0x4f4a47;506 150 528 335 0 8.5 0x8c4a24;503 185 508 222 0 7 0xb9bdc2;415 123 505 146 0 3 0x8c4a24;455 123 485 149 0 3.1 0xc4c7c9;430 372 505 420 2.3 .2 0xb0773f;460 390 475 402 0 2.3 0x222222;250 470 330 545 2.3 .15 0xb9d3d6;280 498 300 518 0 2.3 0x8c4a24;530 545 580 567 0 8 0x8c4a24;483 460 503 522 0 2.5 0x8c4a24;607 460 627 522 0 2.5 0x8c4a24;243 205 257 305 0 2 0x1b1b1d;242 228 245 280 2.6 2.6 0x101214;268 178 345 206 0 1.5 0xa39d92;268 178 345 185 1.5 1.3 0xa39d92;290 230 345 275 0 1.4 0x6e2f1c;362 215 386 240 0 2.6 0x2a1d18;362 255 386 280 0 2.6 0x2a1d18;575 390 725 411 0 3 0x8c4a24;727 390 757 418 0 3.2 0x24303a;595 125 745 187 .8 2.6 0x3c5a78;620 129 705 183 3.4 1.6 0x24303a;595 212 745 274 .8 2.6 0x8d9298;620 216 705 270 3.4 1.6 0x2a2e33`)
     }, {
-      l: 'm', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: -2.5, h: 10.6,
+      l: 'm', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: -2.5, h: 10.75,
       rooms: rooms(`w|0 80 240 210|Living room|~24' x 18', sunken
 w|0 210 200 260
 w|85 260 155 285
@@ -217,7 +217,7 @@ v|200 210 240 260`),
       rails: rows(`200 210 200 260`),
       boxes: rows(`75 124 145 192 0 2 0xe9e6e0;60 120 160 124 0 3.5 0x8c4a24;-38 165 -22 215 0 8 0x5a4a42;55 30 95 95 0 2 0xf4f4f2;4 55 24 102 0 3 0x8c4a24;126 10 146 85 0 3 0x8c4a24`)
     }, {
-      l: 'u', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 11, h: 8,
+      l: 'u', s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 10.85, h: 8,
       rooms: rooms(`c|530 80 760 225|Bedroom
 t|530 225 620 290|Bath
 c|620 225 710 290|Closet
@@ -238,8 +238,8 @@ c|530 387 760 490|Bedroom`),
       open: rows(`h 248 170 290 170;h 300 170 340 170;h 350 170 392 170;h 400 178 400 215;h 400 225 400 260;h 400 270 400 330;h 248 340 290 340;h 300 340 340 340;h 350 340 392 340`),
       rails: [], boxes: []
     }],
-    stairs: [[8.5, 28.5, 15.5, 34, -2.5, 0], [20.2, 34, 23.8, 21, 0, 9], [57, 35.2, 71, 38.5, 0, 11, 'x']],
-    roofs: [['f', -13, 34, 40, 44, 10], ['f', 0, 26, 24, 34, 10], ['f', 40, 12, 53, 44, 10], ['f', 22, 44, 36, 57, 10], ['f', 48, 44, 63, 57, 10], ['f', 24, 17, 40, 34, 16.5], ['f', -4, 12, 24, 26, 18], ['f', 0, 0, 24, 12, 18], ['f', 53, 8, 76, 49, 19]],
+    stairs: [[8.5, 28.5, 15.5, 34, -2.5, 0], [20.2, 34, 23.8, 21, 0, 9], [57, 35.2, 71, 38.5, 0, 10.85, 'x']],
+    roofs: [['f', -13, 34, 40, 44, 10], ['f', 0, 26, 24, 34, 10], ['f', 40, 12, 53, 44, 10], ['f', 22, 44, 36, 57, 10], ['f', 48, 44, 63, 57, 10], ['f', 24, 17, 40, 34, 16.5], ['f', -4, 12, 24, 26, 18], ['f', 0, 0, 24, 12, 18], ['f', 53, 8, 76, 49, 18.8]],
     skylights: [[43, 19], [47.5, 19], [43, 25], [47.5, 25]],
     boxes: [[-13, 34, 0, 44, -.9, .85, 0xb9b5ac], [-15, 35, -13, 43, -.9, .45, 0xb9b5ac], [-8.3, 15.7, -4, 22.3, -2.5, 23.5, 0xa39a8c], ...[-12.8, -8.6, -4.4].flatMap(x => [[x, 34, x + 1.4, 35.2, 0, 10, 0xa39a8c], [x, 42.8, x + 1.4, 44, 0, 10, 0xa39a8c]])]
   }
@@ -255,7 +255,7 @@ document.body.prepend(renderer.domElement);
 const scene = new THREE.Scene(); scene.background = new THREE.Color(0xcfe3f1);
 const cam = new THREE.PerspectiveCamera(50, 1, .2, 900);
 const orbit = new OrbitControls(cam, renderer.domElement);
-orbit.maxPolarAngle = 1.5; orbit.minDistance = 12; orbit.maxDistance = 260; orbit.enableDamping = true;
+orbit.maxPolarAngle = 1.5; orbit.minDistance = 12; orbit.maxDistance = 320; orbit.enableDamping = true;
 const sky = new THREE.HemisphereLight(0xffffff, 0xa09a88, 1.7);
 const sun = new THREE.DirectionalLight(0xfff3dd, 2.2); sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -90, right: 90, top: 90, bottom: -90, far: 300 }); sun.shadow.bias = -.0008; sun.shadow.normalBias = .15;
@@ -274,7 +274,7 @@ const rect = (x0, z0, x1, z1) => new THREE.Shape([[x0, z0], [x1, z0], [x1, z1], 
 function buildFloor(H, F, cut) { // cut = wall height for the dollhouse views, 0 = full height
   const g = new THREE.Group(), X = p => (p - F.ox) / F.s + F.tx, Z = p => (p - F.oy) / F.s + F.tz;
   const inside = (px, py) => F.rooms.some(({ r }) => px > r[0] && px < r[2] && py > r[1] && py < r[3]);
-  const white = mat(H.wall || 0xf3f1ed), top = mat(cut ? 0x3b3f45 : 0xf3f1ed), ext = mat(H.ext), frame = mat(0x1d1f22), slab = mat(0x8f8d89);
+  const white = mat(H.wall || 0xf3f1ed), ceil = mat(0xf3f1ed, H.wall ? { emissive: 0x55534f } : {}), top = cut ? mat(0x3b3f45) : white, ext = mat(H.ext), frame = mat(0x1d1f22), slab = mat(0x8f8d89);
   for (const [a, b, c, d] of F.walls) {
     const L = Math.hypot(c - a, d - b), ux = (c - a) / L, uy = (d - b) / L, mx = (a + c) / 2, my = (b + d) / 2, e = 10;
     const outA = !inside(mx - uy * e, my + ux * e), outB = !inside(mx + uy * e, my - ux * e), isExt = outA || outB;
@@ -305,10 +305,10 @@ function buildFloor(H, F, cut) { // cut = wall height for the dollhouse views, 0
   }
   const labels = new THREE.Group(); labels.name = 'labels';
   F.rooms.forEach((R, i) => {
-    if (R.k === 'v') { if (!cut) box(g, X(R.r[0]), Z(R.r[1]), X(R.r[2]), Z(R.r[3]), F.y + F.h - .1, .04, white); return; }
+    if (R.k === 'v') { if (!cut) box(g, X(R.r[0]), Z(R.r[1]), X(R.r[2]), Z(R.r[3]), F.y + F.h - .1, .04, ceil); return; }
     const r = R.r, y = F.y + i * .004, m = mat(FLOOR[R.k]);
     box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), y - .85, .85, [slab, slab, m, white, slab, slab]);
-    if (!cut && R.name !== 'Foyer' && R.name !== 'Family room') box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), F.y + F.h - .1 + i * .002, .04, white);
+    if (!cut && R.name !== 'Foyer' && R.name !== 'Family room') box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), F.y + F.h - .1 + i * .002, .04, ceil);
     if (cut && R.name) { const w = (r[2] - r[0]) / F.s, d = (r[3] - r[1]) / F.s; labels.add(label(R.name, R.dim || `~${Math.round(w)}' x ${Math.round(d)}'`, X((r[0] + r[2]) / 2), F.y + cut + .8, Z((r[1] + r[3]) / 2), Math.min(w, 14))); }
   });
   const furn = new THREE.Group(); furn.name = 'furn';
@@ -398,14 +398,14 @@ function firYard() {
 
 function yard33() { // the house sits at an angle on its 137.6 x 161 ft lot; at() turns lot feet (from the drone photo) into house feet
   const g = new THREE.Group(), at = (u, v) => new THREE.Vector2(.829 * u - .559 * v + 53, .559 * u + .829 * v + 8), poly = p => new THREE.Shape(p.map(q => at(...q)));
-  const lawn = poly([[-64, -42], [73.6, -42], [73.6, 119], [-64, 119]]); lawn.holes.push(rect(-3.9, 12.1, 23.9, 25.9), rect(.1, .1, 23.9, 11.9), rect(8.6, 26.1, 15.4, 33.9)); flat(g, lawn, -.9, 0x7fa65a);
+  const lawn = poly([[-64, -42], [73.6, -42], [73.6, 119], [-64, 119]]); lawn.holes.push(new THREE.Path([[.1, .1], [23.9, .1], [23.9, 33.9], [.1, 33.9], [.1, 25.9], [-3.9, 25.9], [-3.9, 21.9], [-7.9, 21.9], [-7.9, 16.1], [-3.9, 16.1], [-3.9, 12.1], [.1, 12.1]].map(q => new THREE.Vector2(...q)))); flat(g, lawn, -.9, 0x7fa65a);
   flat(g, poly([[-18, 119], [0, 119], [30, 80], [58, 42], [58, -10], [30, -30], [19.5, -12.5], [34.5, 9.7], [43, 22], [44, 38], [10, 78]]), -.85, 0xcfcac0); flat(g, poly([[-44, 60], [-36, 68], [-24, 119], [-36, 119]]), -.84, 0xcfcac0);
   flat(g, poly([[-110, 121], [120, 121], [120, 125], [-110, 125]]), -.86, 0xd9d5cc); flat(g, poly([[-110, 128], [120, 128], [120, 154], [-110, 154]]), -1, 0x5f6164);
   box(g, 24.4, -3, 52.6, 17, -.9, .75, 0xc4beb2); box(g, 26, -4.5, 46, -3, -.9, .4, 0xc4beb2); box(g, 24.4, -3, 25.6, 6, -.9, 2.6, 0xa39a8c);
   const F = [[-64, 45], [-64, -42], [73.6, -42], [73.6, 20]].map(p => at(...p));
   for (let i = 1; i < F.length; i++) { const a = F[i - 1], b = F[i], o = mesh(g, new THREE.BoxGeometry(a.distanceTo(b), 6, .2), mat(0x6d5a49)); o.position.set((a.x + b.x) / 2, 2.1, (a.y + b.y) / 2); o.rotation.y = -Math.atan2(b.y - a.y, b.x - a.x); }
   box(g, 33, 3, 36, 6, -.15, 1.4, 0xe4e2dc); box(g, 38, 3, 41, 6, -.15, 1.4, 0xe4e2dc);
-  for (const [u, v, h] of [[-50, -10, 26], [-52, 30, 28], [-55, 95, 26], [-12, 85, 28], [8, 100, 24], [55, 85, 26], [62, 60, 24], [-30, -30, 22], [10, -34, 24], [66, -30, 24]]) { const p = at(u, v); tree(g, p.x, p.y, h); }
+  for (const [u, v, h] of [[-56, 0, 22], [-56, 34, 20], [66, 100, 24], [66, 66, 22], [-55, -34, 16], [66, -34, 20]]) { const p = at(u, v); tree(g, p.x, p.y, h); }
   return g;
 }
 
@@ -425,7 +425,7 @@ function build() {
   scene.add(world); $('note').textContent = H.note; view(S.view);
 }
 function view(v) {
-  S.view = v; const [cx, cz] = HOUSES[S.house].center, walk = v === 'walk', narrow = innerWidth < innerHeight ? 1.65 : 1; orbit.enabled = !walk;
+  S.view = v; const [cx, cz] = HOUSES[S.house].center, walk = v === 'walk', narrow = innerWidth < innerHeight ? HOUSES[S.house].fit || 1.65 : 1; orbit.enabled = !walk;
   if (v === 'main' || v === 'up') { cam.position.set(cx - 4, 92 * narrow, cz + 46 * narrow); orbit.target.set(cx, 0, cz + 10); }
   if (v === 'roof') { cam.position.set(cx - 45 * narrow, 38 * narrow, cz + 85 * narrow); orbit.target.set(cx, 5, cz); }
   if (v === 'yard') { cam.position.set(cx - 28 * narrow, 34 * narrow, -75 * narrow); orbit.target.set(cx + 4, 0, -14); }
@@ -452,7 +452,7 @@ function ui() {
   $('top').replaceChildren(b('‹ Details', false, () => { location.href = '/homes/' + { pool: '11906-s-urbana-ave', fir: '10825-s-fir-st', st33: '2624-e-33rd-st' }[S.house] + '/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + HASH[k]); build(); })));
   const tog = (t, k) => b(t, S[k], () => { S[k] = !S[k]; refresh(); }), br = document.createElement('div'); br.style.width = '100%';
   $('bot').replaceChildren(...[['Main floor', 'main'], ['Upstairs', 'up'], ['Outside', 'roof'], ['Back yard', 'yard'], ['Walk', 'walk']].map(([t, v]) => b(t, S.view === v, () => view(v))), br,
-    ...(S.view === 'walk' && HOUSES[S.house].ups ? ['Main floor', ...HOUSES[S.house].ups.map(u => u[0])].map((t, i) => b(t, +S.up === i, () => { S.up = i; startWalk(); ui(); })) : S.view === 'walk' ? [b(S.up ? 'Go downstairs' : 'Go upstairs', false, () => { S.up = !S.up; startWalk(); ui(); })] : [tog('Labels', 'labels')]), tog('Furniture', 'furn'), tog('Piano', 'piano'),
+    ...(S.view === 'walk' && HOUSES[S.house].ups ? ['Downstairs', ...HOUSES[S.house].ups.map(u => u[0])].map((t, i) => b(t, +S.up === i, () => { S.up = i; startWalk(); ui(); })) : S.view === 'walk' ? [b(S.up ? 'Go downstairs' : 'Go upstairs', false, () => { S.up = !S.up; startWalk(); ui(); })] : [tog('Labels', 'labels')]), tog('Furniture', 'furn'), tog('Piano', 'piano'),
     ...(S.house === 'pool' ? [b(S.done ? 'Pool: finished' : 'Pool: today', S.done, () => { S.done = !S.done; refresh(); })] : []));
 }
 [['↺', 'q'], ['▲', 'w'], ['↻', 'e'], ['◀', 'a'], ['▼', 's'], ['▶', 'd']].forEach(([t, k]) => { const e = document.createElement('button'); e.textContent = t; e.onpointerdown = ev => { ev.preventDefault(); keys[k] = 1; }; e.onpointerup = e.onpointerleave = e.onpointercancel = () => keys[k] = 0; e.oncontextmenu = ev => ev.preventDefault(); $('pad').append(e); });
