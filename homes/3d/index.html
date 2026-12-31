@@ -347,7 +347,7 @@ function refresh() {
 }
 function ui() {
   const b = (t, on, fn) => { const e = document.createElement('button'); e.textContent = t; e.className = on ? 'on' : ''; e.onclick = fn; return e; };
-  $('top').replaceChildren(b('‹ Homes', false, () => { location.href = '/homes/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + k); build(); })));
+  $('top').replaceChildren(b('‹ Details', false, () => { location.href = '/homes/' + { pool: '11906-s-urbana-ave', fir: '10825-s-fir-st' }[S.house] + '/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + k); build(); })));
   const tog = (t, k) => b(t, S[k], () => { S[k] = !S[k]; refresh(); }), br = document.createElement('div'); br.style.width = '100%';
   $('bot').replaceChildren(...[['Main floor', 'main'], ['Upstairs', 'up'], ['Outside', 'roof'], ['Back yard', 'yard'], ['Walk', 'walk']].map(([t, v]) => b(t, S.view === v, () => view(v))), br,
     ...(S.view === 'walk' ? [b(S.up ? 'Go downstairs' : 'Go upstairs', false, () => { S.up = !S.up; startWalk(); ui(); })] : [tog('Labels', 'labels')]), tog('Furniture', 'furn'), tog('Piano', 'piano'),

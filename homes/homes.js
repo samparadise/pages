@@ -22,6 +22,11 @@
 	if (params.has("notme")) localStorage.removeItem("shelf-me");
 	var me = localStorage.getItem("shelf-me") === "1";
 
+	// A house's own page (/homes/<id>/index.html, <body data-home="<id>">) shows the panel's content
+	// as the page. Same data, so it stays current. To add one, copy another house's folder and change
+	// the id, title, description and image.
+	var pageId = document.body.getAttribute("data-home");
+
 	var listEl = document.getElementById("homes-list");
 	var sugEl = document.getElementById("homes-suggestions");
 	var byId = {};
@@ -69,12 +74,21 @@
 			"&text=" + encodeURIComponent(text), "_blank");
 	}
 
-	/* Share sends the address, price, facts and the public listing (first link, usually Redfin), not
-	   this page, so Sam's take and checklist don't travel with it. No listing link: this page's
-	   deep link. Phones get the share sheet; elsewhere it copies. */
+	/* Share sends the address, price, facts and the house's own page (Sam wants people to see the
+	   checklist and notes; the listing links are on it). A house without a page yet, like a fresh
+	   match from a scheduled check, gets the /homes/#home=<id> link. Phones get the share sheet;
+	   elsewhere it copies. */
+	var hasPage = {};
+	function checkPage(id) {
+		if (id in hasPage) return;
+		hasPage[id] = id === pageId;
+		if (!hasPage[id]) fetch("/homes/" + encodeURIComponent(id) + "/", { method: "HEAD" })
+			.then(function (r) { hasPage[id] = r.ok; }, function () { delete hasPage[id]; });
+	}
+
 	function shareHome(h, btn) {
-		var url = (h.links || []).map(function (x) { return safeUrl(x.url); }).filter(Boolean)[0] ||
-			location.origin + location.pathname + "#home=" + encodeURIComponent(h.id);
+		var id = encodeURIComponent(h.id);
+		var url = location.origin + "/homes/" + (hasPage[h.id] ? id + "/" : "#home=" + id);
 		var text = [h.address, [fullMoney(h.price), h.facts].filter(Boolean).join(" · ")].filter(Boolean).join("\n");
 		if (navigator.share) {
 			navigator.share({ title: h.address, text: text, url: url }).catch(function () {});
@@ -140,13 +154,15 @@
 
 	/* ---- Panel (same look as /watch/) ---- */
 	var backdrop = el("div", "shelf-backdrop");
-	var panel = el("aside", "shelf-panel");
-	panel.setAttribute("role", "dialog");
-	panel.setAttribute("aria-modal", "true");
-	panel.setAttribute("aria-hidden", "true");
-	panel.tabIndex = -1;
-	document.body.appendChild(backdrop);
-	document.body.appendChild(panel);
+	var panel = pageId ? document.getElementById("home-page") : el("aside", "shelf-panel");
+	if (!pageId) {
+		panel.setAttribute("role", "dialog");
+		panel.setAttribute("aria-modal", "true");
+		panel.setAttribute("aria-hidden", "true");
+		panel.tabIndex = -1;
+		document.body.appendChild(backdrop);
+		document.body.appendChild(panel);
+	}
 	var openId = null, pushed = false, lastFocus = null;
 
 	function section(heading) {
@@ -162,13 +178,14 @@
 
 	function fill(h, isSuggestion) {
 		panel.textContent = "";
+		checkPage(h.id);
 		var head = el("div", "shelf-panel-head");
 		head.appendChild(el("p", "shelf-panel-kicker", h.area || ""));
 		var close = el("button", "shelf-panel-close", "×");
 		close.type = "button";
 		close.setAttribute("aria-label", "Close");
 		close.addEventListener("click", function () { closePanel(true); });
-		head.appendChild(close);
+		if (!pageId) head.appendChild(close);
 		panel.appendChild(head);
 
 		var src = safeUrl(h.photo);
@@ -187,7 +204,7 @@
 			panel.appendChild(ph);
 		}
 
-		var t = el("h2", "shelf-panel-title", h.name || h.address.split(",")[0]);
+		var t = el(pageId ? "h1" : "h2", "shelf-panel-title", h.name || h.address.split(",")[0]);
 		t.id = "homes-panel-title";
 		panel.setAttribute("aria-labelledby", t.id);
 		panel.appendChild(t);
@@ -387,6 +404,13 @@
 		.then(function (r) { return r.json(); })
 		.then(function (data) {
 			updated = data.updated || "";
+			if (pageId) {
+				var own = (data.homes || []).filter(function (h) { return h.id === pageId; })[0];
+				var match = own || (data.suggestions || []).filter(function (s) { return s.id === pageId; })[0];
+				if (match) fill(match, !own);
+				else panel.textContent = "This house isn't on the list anymore.";
+				return;
+			}
 			(data.homes || []).forEach(function (h) { listEl.appendChild(card(h, false)); });
 			var sugs = (data.suggestions || []).slice().sort(function (a, b) {
 				return (b.seen || "").localeCompare(a.seen || "");

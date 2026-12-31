@@ -45,6 +45,17 @@
 	cursor: zoom-in;
 }
 
+/* A house's own page (/homes/<id>/): the panel's content, laid out as a page */
+.homes-page {
+	max-width: 640px;
+	margin-top: 14px;
+	color: #e0e0e0;
+}
+
+.homes-page .shelf-btns {
+	flex-wrap: wrap;
+}
+
 .homes-viewer {
 	position: fixed;
 	inset: 0;
