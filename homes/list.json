@@ -45,7 +45,8 @@
 			],
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/11906-S-Urbana-Ave-74137/home/109811674"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homedetails/11906-S-Urbana-Ave-Tulsa-OK-74137/449900624_zpid/"}
+				{"label": "Zillow", "url": "https://www.zillow.com/homedetails/11906-S-Urbana-Ave-Tulsa-OK-74137/449900624_zpid/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#pool"}
 			],
 			"checked": "2026-12-30"
 		},
@@ -110,7 +111,8 @@
 			"seen": "2026-12-11",
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Jenks/10825-S-Fir-St-74037/home/147726462"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/10825-S-Fir-St-Jenks-OK-74037_rb/"}
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/10825-S-Fir-St-Jenks-OK-74037_rb/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#fir"}
 			]
 		},
 		{

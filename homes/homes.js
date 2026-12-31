@@ -206,6 +206,15 @@
 		var shareBtn = el("button", "shelf-mini", "Share");
 		shareBtn.type = "button";
 		shareBtn.addEventListener("click", function () { shareHome(h, shareBtn); });
+		// A link labeled "3D model" (pages in /homes/3d/) gets a button up here instead of a spot at the bottom.
+		(h.links || []).forEach(function (x) {
+			var u = x.label === "3D model" && safeUrl(x.url);
+			if (!u) return;
+			var a = link("3D model", u);
+			a.className = "shelf-mini";
+			a.style.textDecoration = "none";
+			ctl.appendChild(a);
+		});
 		ctl.appendChild(shareBtn);
 		panel.appendChild(ctl);
 		if (me) {
@@ -286,7 +295,7 @@
 		var lk = el("p", "shelf-panel-links");
 		(h.links || []).forEach(function (x) {
 			var u = safeUrl(x.url);
-			if (!u) return;
+			if (!u || x.label === "3D model") return;
 			if (lk.childNodes.length) lk.appendChild(document.createTextNode(" · "));
 			lk.appendChild(link(x.label + " ↗", u));
 		});

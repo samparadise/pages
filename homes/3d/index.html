@@ -36,7 +36,7 @@ const rooms = s => s.trim().split('\n').map(l => { const [k, r, name = '', dim =
 
 const HOUSES = {
   pool: {
-    title: 'The pool house', ext: 0x4a4d52, roof: 0x77716b, center: [30, 22], walk: [22, 47, 0], walkUp: [24, 33, 0],
+    title: 'The pool house', ext: 0x4a4d52, roof: 0x77716b, center: [30, 22], walk: [22, 47, 0], walkUp: [16.2, 33.6, -1.57],
     note: 'Scaled from the listing floor plan, which has no measurements. Room sizes can be off by a foot or so. Pool placement is from the drone photo.',
     f: [{
       s: 11.2, ox: 287, oy: 48, tx: 0, tz: 0, y: 0, h: 10,
@@ -51,7 +51,8 @@ w|408 335 476 460
 w|476 405 573 619|Foyer
 t|408 460 501 531|Laundry
 t|408 531 468 566
-w|358 566 492 714|Study
+w|384 700 492 714
+w|358 566 492 700|Study
 w|454 175 670 405|Living room
 w|670 48 830 175|Dining
 w|670 175 816 405|Kitchen
@@ -103,7 +104,7 @@ v|530 372 630 502`),
     boxes: [[15, 0, 34.2, 11.3, -.25, .2, 0x8d857e]]
   },
   fir: {
-    title: 'S Fir', ext: 0xe9e8e4, roof: 0x34363a, center: [28, 34], walk: [21, 66, 0], walkUp: [18, 48, 0],
+    title: 'S Fir', ext: 0xe9e8e4, roof: 0x34363a, center: [28, 34], walk: [21, 66, 0], walkUp: [16.5, 49.5, 0],
     note: 'House is from the measured Zillow floor plan. The garage and yard are not on that plan, so their size and the pool position are estimates from photos.',
     f: [{
       s: 9.11, ox: 357, oy: 38, tx: 0, tz: 0, y: 0, h: 10,
@@ -215,14 +216,15 @@ function buildFloor(H, F, cut) { // cut = wall height for the dollhouse views, 0
       if (sill) put(t0, t1, 0, sill);
       put(t0, t1, head, F.h);
       if (k === 'w' || k === 's') { put(t0, t1, sill, head, glass, .08); put(t0, t0 + 1.6, sill, head, frame, .3); put(t1 - 1.6, t1, sill, head, frame, .3); put(t0, t1, head - .15, head, frame, .3); }
-      if (k === 'g' || k === 'k') put(t0, t1, 0, head, mat(k === 'g' || F.y === 0 ? 0x33363a : 0xe6e3dd), .15);
+      if (k === 'g' || k === 'k') put(t0, t1, 0, head, k === 'g' || F.y === 0 ? mat(0x33363a) : ext, .15);
       at = t1;
     }
     put(at || -pad, L + pad, 0, F.h);
   }
   const labels = new THREE.Group(); labels.name = 'labels';
   F.rooms.forEach((R, i) => {
-    if (R.k === 'v') return; const r = R.r, y = F.y + i * .004, m = mat(FLOOR[R.k]);
+    if (R.k === 'v') { if (!cut) box(g, X(R.r[0]), Z(R.r[1]), X(R.r[2]), Z(R.r[3]), F.y + F.h - .1, .04, white); return; }
+    const r = R.r, y = F.y + i * .004, m = mat(FLOOR[R.k]);
     box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), y - .85, .85, [slab, slab, m, white, slab, slab]);
     if (!cut && R.name !== 'Foyer') box(g, X(r[0]), Z(r[1]), X(r[2]), Z(r[3]), F.y + F.h - .1 + i * .002, .04, white);
     if (cut && R.name) { const w = (r[2] - r[0]) / F.s, d = (r[3] - r[1]) / F.s; labels.add(label(R.name, R.dim || `~${Math.round(w)}' x ${Math.round(d)}'`, X((r[0] + r[2]) / 2), F.y + cut + .8, Z((r[1] + r[3]) / 2), Math.min(w, 14))); }
@@ -338,7 +340,7 @@ function view(v) {
 function startWalk() { const w = HOUSES[S.house][S.up ? 'walkUp' : 'walk']; cam.position.set(w[0], (S.up ? 11 : 0) + 5.5, w[1]); yaw = w[2]; pitch = 0; }
 function refresh() {
   const v = S.view, whole = v === 'roof' || v === 'yard' || v === 'walk', p = parts;
-  p.m.visible = !whole; p.mf.visible = whole; p.u.visible = v === 'up'; p.uf.visible = whole; p.roof.visible = whole;
+  p.m.visible = !whole; p.mf.visible = whole; p.u.visible = v === 'up'; p.uf.visible = whole; p.roof.visible = whole && v !== 'walk';
   p.done.visible = S.house === 'fir' || S.done; if (p.today) p.today.visible = !S.done;
   world.traverse(o => { if (o.name === 'labels') o.visible = S.labels && o.parent === (v === 'up' ? p.u : p.m); if (o.name === 'furn') o.visible = S.furn; if (o.name === 'piano') o.visible = S.piano; });
   $('pad').style.display = v === 'walk' ? 'grid' : 'none'; $('note').style.display = v === 'walk' ? 'none' : ''; ui();
