@@ -94,7 +94,8 @@
 			],
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/2624-E-33rd-St-74105/home/74262058"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homedetails/2624-E-33rd-St-Tulsa-OK-74105/22276815_zpid/"}
+				{"label": "Zillow", "url": "https://www.zillow.com/homedetails/2624-E-33rd-St-Tulsa-OK-74105/22276815_zpid/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#33rd"}
 			],
 			"checked": "2026-12-30"
 		}
