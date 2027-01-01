@@ -146,6 +146,48 @@
 			]
 		},
 		{
+			"id": "3838-s-wheeling-ave",
+			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/766/genMid.2635766_0.jpg",
+			"address": "3838 S Wheeling Ave, Tulsa 74105",
+			"area": "Highland Park Estates, Midtown",
+			"price": 1825000,
+			"facts": "5 bed · 6.5 bath · 5,114 sqft · 0.27 ac · 3-car · built 2015",
+			"why": "The most contemporary house in the area: floating staircase, big sliding glass doors, lots of light. Heated pool, office, game room and wet bar, on a wooded cul-de-sac between Brookside and Utica Square.",
+			"seen": "2027-01-01",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3838-S-Wheeling-Ave-74105/home/74306255"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/3838-S-Wheeling-Ave-Tulsa-OK-74105_rb/"}
+			]
+		},
+		{
+			"id": "4631-s-detroit-ave",
+			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/550/genMid.2621550_2.jpg",
+			"address": "4631 S Detroit Ave, Tulsa 74105",
+			"area": "Near Riverside and Brookside",
+			"price": 959000,
+			"facts": "5 bed · 4 bath · 3,967 sqft · 0.25 ac · 3-car · new build",
+			"why": "New build where the buyer can still choose finishes. Open layout, media room, covered patio. The picture is a rendering. No pool, and the listing doesn't mention an office or room for a pool.",
+			"seen": "2027-01-01",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/4631-S-Detroit-Ave-74105/home/74337373"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/4631-S-Detroit-Ave-Tulsa-OK-74105_rb/"}
+			]
+		},
+		{
+			"id": "3509-s-utica-ave",
+			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/882/genMid.2636882_O.jpg",
+			"address": "3509 S Utica Ave, Tulsa 74105",
+			"area": "Adams Estates, Midtown",
+			"price": 1375000,
+			"facts": "5 bed · 4.5 bath · 5,214 sqft · 0.29 ac · 3-car (tandem) · built 2011",
+			"why": "Traditional stone style, but it has nearly everything: heated saltwater pool and hot tub, outdoor kitchen, office, theater, big game room, primary down and four bedrooms up. It's right on Utica.",
+			"seen": "2027-01-01",
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3509-S-Utica-Ave-74105/home/74285467"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/3509-S-Utica-Ave-Tulsa-OK-74105_rb/"}
+			]
+		},
+		{
 			"id": "2241-e-31st-pl",
 			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/368/genMid.2635368_0.jpg",
 			"address": "2241 E 31st Pl, Tulsa 74105",
