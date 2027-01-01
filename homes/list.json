@@ -143,7 +143,8 @@
 			],
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3245-S-Victor-Ave-74105/home/74290038"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/3245-S-Victor-Ave-Tulsa-OK-74105_rb/"}
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/3245-S-Victor-Ave-Tulsa-OK-74105_rb/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#victor"}
 			]
 		},
 		{
