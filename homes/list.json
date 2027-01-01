@@ -141,7 +141,8 @@
 			],
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/249-E-34th-St-74105/home/74208642"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/249-E-34th-St-Tulsa-OK-74105_rb/"}
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/249-E-34th-St-Tulsa-OK-74105_rb/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#34th"}
 			]
 		},
 		{
