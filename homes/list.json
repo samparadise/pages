@@ -102,6 +102,49 @@
 	],
 	"suggestions": [
 		{
+			"id": "249-e-34th-st",
+			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/097/genMid.2644097_8.jpg",
+			"address": "249 E 34th St, Tulsa 74105",
+			"area": "Burgess Acres, Brookside",
+			"status": "Active",
+			"price": 1199500,
+			"facts": "5 bed · 4.5 bath · 4,046 sqft · 0.21 ac · 3-car · built 2017",
+			"why": "Great pool with a tanning ledge, raised spa and covered pavilion. Bright, open living room and kitchen, close to Peoria's restaurants and shops and the Gathering Place.",
+			"seen": "2027-01-01",
+			"notes": [
+				"Primary suite down with two walk-in closets, plus a second bedroom with its own bath down and a front office.",
+				"Upstairs: three bedrooms, a big game room that overlooks the living room, and a bonus room with sloped ceilings reached through one of the bedrooms.",
+				"Covered back patio with an outdoor fireplace, and a pavilion with an outdoor kitchen.",
+				"The pool and decking fill most of the back yard; there's only a strip of grass.",
+				"The garage faces the street."
+			],
+			"checklist": [
+				{"label": "4+ bedrooms", "state": "yes", "note": "5"},
+				{"label": "3+ bathrooms", "state": "yes", "note": "4.5"},
+				{"label": "Pool, or room for one", "state": "yes", "note": "great pool"},
+				{"label": "Big garage (3-car)", "state": "yes"},
+				{"label": "Dedicated office", "state": "yes"},
+				{"label": "TV / game room", "state": "yes"},
+				{"label": "Room for a grand piano", "state": "?", "note": "fits a living room corner, but tight"},
+				{"label": "Open kitchen with gas stove", "state": "yes"},
+				{"label": "Good closets", "state": "yes"},
+				{"label": "Primary down, kids up", "state": "yes"},
+				{"label": "Not gated", "state": "yes"}
+			],
+			"history": [
+				{"date": "2018-02-02", "event": "Sold", "price": 718500},
+				{"date": "2023-02-22", "event": "Listed", "price": 1399000},
+				{"date": "2024-03-21", "event": "Listed again", "price": 1350000},
+				{"date": "2024-07-25", "event": "Price cut", "price": 1249999},
+				{"date": "2025-03-31", "event": "Taken off the market", "price": 1249999},
+				{"date": "2026-12-19", "event": "Listed again", "price": 1199500}
+			],
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/249-E-34th-St-74105/home/74208642"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/249-E-34th-St-Tulsa-OK-74105_rb/"}
+			]
+		},
+		{
 			"id": "2241-e-31st-pl",
 			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/368/genMid.2635368_0.jpg",
 			"address": "2241 E 31st Pl, Tulsa 74105",
