@@ -61,7 +61,7 @@
 			"why": "A one-story midcentury with big picture windows, on a large lot at the end of a private cul-de-sac. Pool, office and a huge rec room, close to Brookside and Utica Square.",
 			"added": "2027-01-01",
 			"notes": [
-				"The primary suite has its own wing: vaulted ceiling, fireplace, a wall of windows onto the back yard, a redone bath and a walk-in closet.",
+				"The primary suite has its own wing: vaulted, with a fireplace, a wall of windows onto the back yard, a redone bath and a walk-in closet.",
 				"The other two bedrooms are together at the opposite end of the house, each next to a full bath.",
 				"Open kitchen and dining with a fireplace and a long wall of windows over a covered patio.",
 				"Pool with a diving board, a pool house with a rounded glass front, and real lawn left over.",
@@ -226,13 +226,43 @@
 			"id": "11055-s-jamestown-ave",
 			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/271/genMid.2643271_1.jpg",
 			"address": "11055 S Jamestown Ave, Tulsa 74137",
+			"area": "Philcrest, South Tulsa",
+			"status": "Active",
 			"price": 899000,
 			"facts": "5 bed · 5 full + 2 half bath · 5,407 sqft · 0.85 ac · built 1980, remodeled",
 			"why": "Pool and spa on almost an acre with mature trees, lots of light, library, theater room, 3-car garage plus a workshop. A flip: bought in 2025 for $362,500.",
 			"seen": "2026-12-04",
+			"notes": [
+				"Vaulted kitchen and great room across the back: wood planks and beams overhead, a stone fireplace, a long island and big windows.",
+				"A second living room with a brick fireplace opens to a covered patio through two sets of French doors.",
+				"Two-story foyer, formal dining with a bay window and a wet bar.",
+				"Upstairs: a green paneled library with a built-in desk nook, and a dark theater room with a fireplace and a wall of built-ins.",
+				"The pool, spa, wood deck and gazebo sit a few feet below the house, behind stone retaining walls.",
+				"The listing says 5,407 sqft; county records say 4,909."
+			],
+			"checklist": [
+				{"label": "4+ bedrooms", "state": "yes", "note": "5"},
+				{"label": "3+ bathrooms", "state": "yes", "note": "5 full + 2 half"},
+				{"label": "Pool, or room for one", "state": "yes", "note": "pool and spa"},
+				{"label": "Big garage (3-car)", "state": "yes"},
+				{"label": "Dedicated office", "state": "yes", "note": "library + desk nook"},
+				{"label": "TV / game room", "state": "yes", "note": "theater room"},
+				{"label": "Room for a grand piano", "state": "yes", "note": "in the living room"},
+				{"label": "Open kitchen with gas stove", "state": "yes", "note": "looks like gas in the photos"},
+				{"label": "Good closets", "state": "?", "note": "big walk-in in the primary"},
+				{"label": "Primary down, kids up", "state": "?", "note": "primary looks to be down; no floor plan"},
+				{"label": "Not gated", "state": "yes"}
+			],
+			"history": [
+				{"date": "2025-12-18", "event": "Sold", "price": 362500},
+				{"date": "2026-08-28", "event": "Listed", "price": 925000},
+				{"date": "2026-10-20", "event": "Taken off the market", "price": 925000},
+				{"date": "2026-11-30", "event": "Listed again", "price": 899000}
+			],
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/11055-S-Jamestown-Ave-74137/home/74217260"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/11055-S-Jamestown-Ave-Tulsa-OK-74137_rb/"}
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/11055-S-Jamestown-Ave-Tulsa-OK-74137_rb/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#jamestown"}
 			]
 		}
 	]

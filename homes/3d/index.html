@@ -379,7 +379,7 @@ w|842 689 860 790`),
   /* jamestown: no floor plan exists. Main-floor outside walls are the county assessor's measured sketch (10 units = 1 ft); inside
      walls, the whole upstairs and the yard are worked out from the listing photos. */
   jamestown: {
-    title: 'Jamestown', ext: 0xf3f1ec, roof: 0x4a4845, center: [46, 27], fit: 2.75, attic: true, tall: ['Foyer', 'Kitchen', 'Great room'], yard: [-12, 46, -98, 40, -14], walk: [36.8, 51.5, 0], walkUp: [42, 36.5, 3.14],
+    title: 'Jamestown', ext: 0xf3f1ec, roof: 0x4a4845, center: [46, 27], fit: 2.75, attic: true, tall: ['Foyer', 'Kitchen', 'Great room'], yard: [-12, 46, -98, 40, -14], walk: [46, 27, 0], walkUp: [47, 36.2, 2.1],
     note: 'No floor plan is available. Main-floor outside walls are from the county’s measured sketch; the rooms inside, the upstairs and the yard are estimated from listing photos.',
     f: [{
       s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 0, h: 10,
@@ -414,7 +414,7 @@ g|620 280 940 520|Garage|32' x 24', 3 cars`),
 o 140 340 215 340;d 30 340 60 340;d 50 260 80 260;d 150 350 150 380;d 350 440 350 470;d 200 400 200 430;d 200 488 200 515;d 315 280 345 280;o 375 280 415 280;d 435 340 465 340;o 500 280 580 280;d 480 350 480 380;d 500 390 530 390;d 480 502 480 527;d 660 280 690 280;d 720 220 720 250;d 820 220 820 250`),
       rails: [],
       boxes: rows(`303 10 325 32 0 8 0xb98d5c;303 32 325 180 0 3 0xf4f4f2;302 32 327 180 3 .15 0xcdb9a6;303 180 325 200 0 8 0xb98d5c;302 85 328 127 0 3.25 0xb9bdc2;303 85 322 127 5.6 1.5 0xb9bdc2;303 38 315 82 4.6 3 0xf4f4f2;303 130 315 177 4.6 3 0xf4f4f2;365 50 400 170 0 3 0xb98d5c;360 45 408 175 3 .2 0xcdb9a6;411 58 425 72 0 2.4 0xe6e2da;411 88 425 102 0 2.4 0xe6e2da;411 118 425 132 0 2.4 0xe6e2da;411 148 425 162 0 2.4 0xe6e2da;
-592 62 617 150 0 17 0xb7b4a4;577 58 592 154 0 1.4 0xb7b4a4;590 92 593 120 1.4 2.8 0x15171a;
+592 62 617 150 0 11.5 0xb7b4a4;577 58 592 154 0 1.4 0xb7b4a4;590 92 593 120 1.4 2.8 0x15171a;
 194 184 236 203 0 9.8 0x7d6350;188 203 242 217 0 1.2 0x7d6350;204 202 226 205 1.2 2.6 0x15171a;124 186 138 300 0 7.5 0xf6f4ef;602 285 617 385 0 3 0xb98d5c;604 300 617 385 4.8 2.6 0xb98d5c;
 82 425 146 492 0 2 0xe9e6e0;146 420 149 497 0 4 0xbfb3a4;70 184 116 214 0 2 0xffffff;4 244 90 257 0 2.9 0xb9b0a0;4 265 20 335 0 6 0xf1f0ec;100 265 116 335 0 6 0xf1f0ec;245 455 305 478 2.3 .2 0x24262a;153 434 170 472 0 2.9 0xa9a294;680 184 715 212 0 3 0xf4f4f2;
 642 320 704 480 .8 2.6 0x3c5a78;647 357 699 442 3.4 1.6 0x24303a;728 320 790 480 .8 2.6 0x8d9298;733 357 785 442 3.4 1.6 0x2a2e33;842 320 904 480 .8 2.6 0x6d3a35;847 357 899 442 3.4 1.6 0x2a2224`),
@@ -694,10 +694,10 @@ function yardJamestown() { // the pool terrace sits about 3 ft below the house, 
   box(g, 14, -27, 58, -11.2, low, .25, wood); box(g, 21, -11.2, 58, -6.2, low, .25, wood); // 44 x 22 ft wood deck
   for (const [x, z] of [[11, -25], [20, -25], [11, -16], [20, -16]]) box(g, x - .3, z - .3, x + .3, z + .3, low, 8, wood); g.add(roof(['h', 11, -25, 20, -16, 3.7, .6], { roof: 0x4a4845, ext: wood })); // gazebo
   box(g, 53, -44, 60, -37, low, 1.5, stone); box(g, 54, -43, 59, -38, low + 1.5, .08, water); // spa
-  fence(g, [[-45, 20], [-45, -82], [72, -82], [72, 0]], 0x3a3c3f);
+  box(g, 71.5, -82, 72.5, 0, -.9, 1.6, 0x9c4a38); box(g, 20, -82.5, 72.5, -81.5, -.9, 1.6, 0x9c4a38); // low brick wall
   box(g, 62, 52.2, 96, 96, -.95, .13, 0xd8c6a4); flat(g, new THREE.Shape([[62, 64], [20, 64], [-4, 72], [-20, 96], [-8, 96], [6, 80], [24, 74], [62, 74]].map(q => new THREE.Vector2(...q))), -.84, 0xd8c6a4); // garage apron and curved drive
   box(g, -70, 96, 150, 120, -1.1, .15, 0xb9b3a8); box(g, 128, -82, 150, 96, -1.1, .15, 0xb9b3a8);
-  tree(g, 54, 62, 34); tree(g, -12, 62, 24); tree(g, 104, 60, 18); tree(g, 108, 8, 16); tree(g, 2, -36, 30); tree(g, 2, -6, 22); tree(g, 68, -44, 28); tree(g, 69, -18, 16); tree(g, 30, -73, 26, true); tree(g, 50, -74, 24); tree(g, -30, -40, 28); tree(g, -32, -4, 24); return g;
+  tree(g, 52, 82, 18); tree(g, -12, 62, 20); tree(g, 104, 60, 18); tree(g, 108, 8, 16); tree(g, -8, 0, 16); tree(g, 68, -44, 28); tree(g, 69, -18, 16); tree(g, 30, -73, 26, true); tree(g, 50, -74, 24); tree(g, -30, -40, 28); tree(g, -32, -4, 24); return g;
 }
 
 const S = { house: pick(), view: 'main', labels: true, furn: true, piano: true, done: true, up: false };
