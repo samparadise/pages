@@ -7,10 +7,12 @@
                  "added", "notes": [], "checklist": [{ "label", "state": "yes"|"no"|"?", "note" }],
                  "todo": [{ "label", "done": bool }], "history": [{ "date", "event", "price" }],
                  "links": [{ "label", "url" }], "checked": "YYYY-MM-DD" }],
+     "wishlist": [same as homes or suggestions],
      "suggestions": [{ "id", "address", "area", "price", "facts", "why", "seen", "links" }]
    }
-   Homes = the shortlist; suggestions = "You might like" (new matches from the checks, tagged New
-   for 14 days after "seen"). Deep link: /homes/#home=<id>.
+   Homes = "Short List"; wishlist = "Wish List"; suggestions = "New to Check Out" (new matches from
+   the checks, tagged New for 14 days after "seen"). A house can move between them as is; every
+   section takes the same fields. Deep link: /homes/#home=<id>.
    To-do tick boxes start from "done" in the data; ticking one is remembered on that device only.
    Public page: listing facts, Sam's likes and the checklists only. No money or negotiation notes;
    those stay in Sam's private notes, off the site.
@@ -111,8 +113,10 @@
 		return yes + " of " + c.length + " ✓" + (no ? " · " + no + " miss" + (no > 1 ? "es" : "") : "");
 	}
 
-	function card(h, isSuggestion) {
-		byId[h.id] = { h: h, suggestion: isSuggestion };
+	// kind: "short", "wish" or "new", one per section
+	function card(h, kind) {
+		var isSuggestion = kind === "new";
+		byId[h.id] = { h: h, kind: kind };
 		var li = el("li", "homes-card");
 		li.setAttribute("role", "button");
 		li.tabIndex = 0;
@@ -176,7 +180,8 @@
 		return "homes-todo-" + h.id + "-" + i;
 	}
 
-	function fill(h, isSuggestion) {
+	function fill(h, kind) {
+		var isSuggestion = kind === "new";
 		panel.textContent = "";
 		checkPage(h.id);
 		var head = el("div", "shelf-panel-head");
@@ -213,7 +218,7 @@
 		var st = el("div", "shelf-panel-status");
 		st.appendChild(el("span", "homes-price", fullMoney(h.price)));
 		if (isSuggestion) st.appendChild(el("span", "shelf-chip" + (isNew(h) ? " is-new" : ""), isNew(h) ? "New match" : "Match"));
-		else st.appendChild(el("span", "shelf-chip is-now", "Shortlist"));
+		else st.appendChild(el("span", "shelf-chip" + (kind === "short" ? " is-now" : ""), kind === "short" ? "Short List" : "Wish List"));
 		if (h.status) st.appendChild(el("span", "shelf-chip" + (h.status !== "Active" ? " is-alert" : ""), h.status));
 		panel.appendChild(st);
 		if (h.facts) panel.appendChild(el("p", "shelf-panel-cast", h.facts));
@@ -236,11 +241,17 @@
 		panel.appendChild(ctl);
 		if (me) {
 			var nm = h.address.split(",")[0];
-			if (isSuggestion) {
-				var add = el("button", "shelf-mini", "+ Shortlist");
+			if (kind !== "short") {
+				var add = el("button", "shelf-mini", "+ Short List");
 				add.type = "button";
-				add.addEventListener("click", function () { sendToSal("Add to my homes shortlist: " + nm); });
+				add.addEventListener("click", function () { sendToSal("Add to my homes Short List: " + nm); });
 				ctl.appendChild(add);
+			}
+			if (kind !== "wish") {
+				var wish = el("button", "shelf-mini", "+ Wish List");
+				wish.type = "button";
+				wish.addEventListener("click", function () { sendToSal("Move to my homes Wish List: " + nm); });
+				ctl.appendChild(wish);
 			}
 			var pass = el("button", "shelf-mini", "Pass");
 			pass.type = "button";
@@ -325,7 +336,7 @@
 	function openPanel(id, push) {
 		var hit = byId[id];
 		if (!hit) return;
-		fill(hit.h, hit.suggestion);
+		fill(hit.h, hit.kind);
 		if (!openId) lastFocus = document.activeElement;
 		var hash = "#home=" + id;
 		if (push && location.hash !== hash) {
@@ -405,17 +416,23 @@
 		.then(function (data) {
 			updated = data.updated || "";
 			if (pageId) {
-				var own = (data.homes || []).filter(function (h) { return h.id === pageId; })[0];
-				var match = own || (data.suggestions || []).filter(function (s) { return s.id === pageId; })[0];
-				if (match) fill(match, !own);
-				else panel.textContent = "This house isn't on the list anymore.";
+				var found = false;
+				[["homes", "short"], ["wishlist", "wish"], ["suggestions", "new"]].forEach(function (s) {
+					(data[s[0]] || []).forEach(function (h) {
+						if (!found && h.id === pageId) { found = true; fill(h, s[1]); }
+					});
+				});
+				if (!found) panel.textContent = "This house isn't on the list anymore.";
 				return;
 			}
-			(data.homes || []).forEach(function (h) { listEl.appendChild(card(h, false)); });
+			(data.homes || []).forEach(function (h) { listEl.appendChild(card(h, "short")); });
+			var wishes = data.wishlist || [];
+			wishes.forEach(function (h) { document.getElementById("homes-wishlist").appendChild(card(h, "wish")); });
+			document.getElementById("homes-wish-wrap").hidden = !wishes.length;
 			var sugs = (data.suggestions || []).slice().sort(function (a, b) {
 				return (b.seen || "").localeCompare(a.seen || "");
 			});
-			sugs.forEach(function (s) { sugEl.appendChild(card(s, true)); });
+			sugs.forEach(function (s) { sugEl.appendChild(card(s, "new")); });
 			document.getElementById("homes-suggest-wrap").hidden = !sugs.length;
 			if (updated) document.getElementById("homes-updated").textContent = "Updated " + updated;
 			var id = idFromHash();

@@ -51,10 +51,20 @@
 		<h1 class="recipe-title">Homes</h1>
 		<p class="recipe-summary">Houses I'm considering in Tulsa. Tap one for the notes, the checklist and the price history.</p>
 
-		<ul class="list-unstyled homes-grid" id="homes-list"></ul>
+		<section class="shelf-suggest">
+			<h2>Short List</h2>
+			<p class="shelf-suggest-intro">The top contenders.</p>
+			<ul class="list-unstyled homes-grid" id="homes-list"></ul>
+		</section>
+
+		<section class="shelf-suggest" id="homes-wish-wrap" hidden>
+			<h2>Wish List</h2>
+			<p class="shelf-suggest-intro">Worth keeping an eye on.</p>
+			<ul class="list-unstyled homes-grid" id="homes-wishlist"></ul>
+		</section>
 
 		<section class="shelf-suggest" id="homes-suggest-wrap" hidden>
-			<h2>You might like</h2>
+			<h2>New to Check Out</h2>
 			<p class="shelf-suggest-intro">New matches from Sal's checks, newest first.</p>
 			<ul class="list-unstyled homes-grid" id="homes-suggestions"></ul>
 		</section>
@@ -62,6 +72,6 @@
 		<p class="shelf-updated" id="homes-updated"></p>
 	</main>
 
-	<script src="/homes/homes.js?v=6"></script>
+	<script src="/homes/homes.js?v=7"></script>
 </body>
 </html>

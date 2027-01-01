@@ -51,6 +51,55 @@
 			"checked": "2026-12-30"
 		},
 		{
+			"id": "3245-s-victor-ave",
+			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/332/genMid.2639332_0.jpg",
+			"address": "3245 S Victor Ave, Tulsa 74105",
+			"area": "Bren-Rose, Midtown",
+			"status": "Active",
+			"price": 899500,
+			"facts": "3 bed · 3.5 bath · 3,422 sqft · 0.68 ac · 2-car carport · built 1950",
+			"why": "A one-story midcentury with big picture windows, on a large lot at the end of a private cul-de-sac. Pool, office and a huge rec room, close to Brookside and Utica Square.",
+			"added": "2027-01-01",
+			"notes": [
+				"The primary suite has its own wing: vaulted ceiling, fireplace, a wall of windows onto the back yard, a redone bath and a walk-in closet.",
+				"The other two bedrooms are together at the opposite end of the house, each next to a full bath.",
+				"Open kitchen and dining with a fireplace and a long wall of windows over a covered patio.",
+				"Pool with a diving board, a pool house with a rounded glass front, and real lawn left over.",
+				"The listing says 2-car garage, but the photos and description show a carport."
+			],
+			"checklist": [
+				{"label": "4+ bedrooms", "state": "no", "note": "3"},
+				{"label": "3+ bathrooms", "state": "yes", "note": "3.5"},
+				{"label": "Pool, or room for one", "state": "yes"},
+				{"label": "2+ car garage", "state": "no", "note": "2-car carport"},
+				{"label": "Dedicated office", "state": "yes"},
+				{"label": "TV / game room", "state": "yes", "note": "huge rec room"},
+				{"label": "Room for a grand piano", "state": "yes", "note": "in the rec room"},
+				{"label": "Open kitchen with gas stove", "state": "?", "note": "open, but cooktop type not listed"},
+				{"label": "Good closets", "state": "?", "note": "walk-in in the primary"},
+				{"label": "Primary down, kids up", "state": "no", "note": "one story, but at opposite ends"},
+				{"label": "Not gated", "state": "yes"}
+			],
+			"history": [
+				{"date": "2023-12-06", "event": "Sold", "price": 760000},
+				{"date": "2026-05-16", "event": "Listed", "price": 949000},
+				{"date": "2026-06-05", "event": "Price cut", "price": 924900},
+				{"date": "2026-06-15", "event": "Price cut", "price": 899000},
+				{"date": "2026-08-24", "event": "Price cut", "price": 869000},
+				{"date": "2026-08-31", "event": "Taken off the market", "price": 869000},
+				{"date": "2026-10-30", "event": "Listed again", "price": 925000},
+				{"date": "2026-12-09", "event": "Price cut", "price": 899500}
+			],
+			"links": [
+				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3245-S-Victor-Ave-74105/home/74290038"},
+				{"label": "Zillow", "url": "https://www.zillow.com/homes/3245-S-Victor-Ave-Tulsa-OK-74105_rb/"},
+				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#victor"}
+			],
+			"checked": "2027-01-01"
+		}
+	],
+	"wishlist": [
+		{
 			"id": "2624-e-33rd-st",
 			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/659/genMid.2630659_1.jpg",
 			"name": "33rd Street",
@@ -98,54 +147,6 @@
 				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#33rd"}
 			],
 			"checked": "2026-12-30"
-		}
-	],
-	"suggestions": [
-		{
-			"id": "3245-s-victor-ave",
-			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/332/genMid.2639332_0.jpg",
-			"address": "3245 S Victor Ave, Tulsa 74105",
-			"area": "Bren-Rose, Midtown",
-			"status": "Active",
-			"price": 899500,
-			"facts": "3 bed · 3.5 bath · 3,422 sqft · 0.68 ac · 2-car carport · built 1950",
-			"why": "A one-story midcentury with big picture windows, on a large lot at the end of a private cul-de-sac. Pool, office and a huge rec room, close to Brookside and Utica Square.",
-			"seen": "2027-01-01",
-			"notes": [
-				"The primary suite has its own wing: vaulted ceiling, fireplace, a wall of windows onto the back yard, a redone bath and a walk-in closet.",
-				"The other two bedrooms are together at the opposite end of the house, each next to a full bath.",
-				"Open kitchen and dining with a fireplace and a long wall of windows over a covered patio.",
-				"Pool with a diving board, a pool house with a rounded glass front, and real lawn left over.",
-				"The listing says 2-car garage, but the photos and description show a carport."
-			],
-			"checklist": [
-				{"label": "4+ bedrooms", "state": "no", "note": "3"},
-				{"label": "3+ bathrooms", "state": "yes", "note": "3.5"},
-				{"label": "Pool, or room for one", "state": "yes"},
-				{"label": "2+ car garage", "state": "no", "note": "2-car carport"},
-				{"label": "Dedicated office", "state": "yes"},
-				{"label": "TV / game room", "state": "yes", "note": "huge rec room"},
-				{"label": "Room for a grand piano", "state": "yes", "note": "in the rec room"},
-				{"label": "Open kitchen with gas stove", "state": "?", "note": "open, but cooktop type not listed"},
-				{"label": "Good closets", "state": "?", "note": "walk-in in the primary"},
-				{"label": "Primary down, kids up", "state": "no", "note": "one story, but at opposite ends"},
-				{"label": "Not gated", "state": "yes"}
-			],
-			"history": [
-				{"date": "2023-12-06", "event": "Sold", "price": 760000},
-				{"date": "2026-05-16", "event": "Listed", "price": 949000},
-				{"date": "2026-06-05", "event": "Price cut", "price": 924900},
-				{"date": "2026-06-15", "event": "Price cut", "price": 899000},
-				{"date": "2026-08-24", "event": "Price cut", "price": 869000},
-				{"date": "2026-08-31", "event": "Taken off the market", "price": 869000},
-				{"date": "2026-10-30", "event": "Listed again", "price": 925000},
-				{"date": "2026-12-09", "event": "Price cut", "price": 899500}
-			],
-			"links": [
-				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3245-S-Victor-Ave-74105/home/74290038"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/3245-S-Victor-Ave-Tulsa-OK-74105_rb/"},
-				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#victor"}
-			]
 		},
 		{
 			"id": "249-e-34th-st",
@@ -206,34 +207,6 @@
 			]
 		},
 		{
-			"id": "4631-s-detroit-ave",
-			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/550/genMid.2621550_2.jpg",
-			"address": "4631 S Detroit Ave, Tulsa 74105",
-			"area": "Near Riverside and Brookside",
-			"price": 959000,
-			"facts": "5 bed · 4 bath · 3,967 sqft · 0.25 ac · 3-car · new build",
-			"why": "New build where the buyer can still choose finishes. Open layout, media room, covered patio. The picture is a rendering. No pool, and the listing doesn't mention an office or room for a pool.",
-			"seen": "2027-01-01",
-			"links": [
-				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/4631-S-Detroit-Ave-74105/home/74337373"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/4631-S-Detroit-Ave-Tulsa-OK-74105_rb/"}
-			]
-		},
-		{
-			"id": "3509-s-utica-ave",
-			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/882/genMid.2636882_O.jpg",
-			"address": "3509 S Utica Ave, Tulsa 74105",
-			"area": "Adams Estates, Midtown",
-			"price": 1375000,
-			"facts": "5 bed · 4.5 bath · 5,214 sqft · 0.29 ac · 3-car (tandem) · built 2011",
-			"why": "Traditional stone style, but it has nearly everything: heated saltwater pool and hot tub, outdoor kitchen, office, theater, big game room, primary down and four bedrooms up. It's right on Utica.",
-			"seen": "2027-01-01",
-			"links": [
-				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/3509-S-Utica-Ave-74105/home/74285467"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/3509-S-Utica-Ave-Tulsa-OK-74105_rb/"}
-			]
-		},
-		{
 			"id": "2241-e-31st-pl",
 			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/368/genMid.2635368_0.jpg",
 			"address": "2241 E 31st Pl, Tulsa 74105",
@@ -246,7 +219,9 @@
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Tulsa/2241-E-31st-Pl-74105/home/74323218"},
 				{"label": "Zillow", "url": "https://www.zillow.com/homes/2241-E-31st-Pl-Tulsa-OK-74105_rb/"}
 			]
-		},
+		}
+	],
+	"suggestions": [
 		{
 			"id": "11055-s-jamestown-ave",
 			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/271/genMid.2643271_1.jpg",
