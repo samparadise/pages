@@ -108,26 +108,11 @@
 			"area": "Haddington Heights (gated)",
 			"price": 739900,
 			"facts": "4 bed · 3.5 bath · 3,807 sqft · 0.27 ac · 3-car · built 2022",
-			"why": "Bright, modern interior with an open vaulted living area, office, big game room up, and a kitchen with a walk-in scullery. Same neighborhood as 10825 S Fir St. The outside leans traditional. No pool, and room for one isn't confirmed.",
+			"why": "Bright, modern interior with an open vaulted living area, office, big game room up, and a kitchen with a walk-in scullery. The outside leans traditional. No pool, and room for one isn't confirmed.",
 			"seen": "2027-01-01",
 			"links": [
 				{"label": "Redfin", "url": "https://www.redfin.com/OK/Jenks/713-W-109th-St-S-74037/home/147726461"},
 				{"label": "Zillow", "url": "https://www.zillow.com/homes/713-W-109th-St-S-Jenks-OK-74037_rb/"}
-			]
-		},
-		{
-			"id": "10825-s-fir-st",
-			"photo": "https://ssl.cdn-redfin.com/photo/164/mbpaddedwide/355/genMid.2642355_0.jpg",
-			"address": "10825 S Fir St, Jenks 74037",
-			"area": "Haddington Heights (gated)",
-			"price": 935000,
-			"facts": "4 bed · 4.5 bath · 4,445 sqft · 0.38 ac · built 2018",
-			"why": "Saltwater pool, outdoor fireplace, office, main-level media room, big game room up, every bedroom ensuite, 3-car garage. Corner lot on a cul-de-sac next to a park and ponds.",
-			"seen": "2026-12-11",
-			"links": [
-				{"label": "Redfin", "url": "https://www.redfin.com/OK/Jenks/10825-S-Fir-St-74037/home/147726462"},
-				{"label": "Zillow", "url": "https://www.zillow.com/homes/10825-S-Fir-St-Jenks-OK-74037_rb/"},
-				{"label": "3D model", "url": "https://samparadise.com/homes/3d/#fir"}
 			]
 		},
 		{
