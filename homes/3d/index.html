@@ -375,10 +375,82 @@ w|842 689 860 790`),
     roofs: [['z', 0, 0, 28.1, 42, 9, .32], ['x', 4.6, 34.7, 30, 60, 9, .26], ['x', 28, 32.5, 41, 73.6, 9, .24], ['x', 36.3, 32.5, 61, 79.7, 9, .25], ['x', 58.5, 44.3, 75.3, 82.2, 9, .25], ['x', -23, 36, 4.5, 64, 7.8, .2]],
     trim: [[44, 58.7, 48.3, 61.2, 9, 8, 0xfbfaf5], [43.7, 58.4, 48.6, 61.5, 17, .3, 0xc9c5bc], [16.3, -1.7, 22.1, .2, 5, 11.5, 0xfbfaf5], [21.8, 28, 24.2, 30.5, 10.7, .9, 0xbcd6e2], [7.8, 19.5, 10, 21.7, 11.9, .8, 0xbcd6e2], [5.2, 12, 7.4, 14.2, 11.1, .8, 0xbcd6e2], [7.8, 3.7, 10, 5.9, 11.9, .8, 0xbcd6e2], [-23, 36, 0, 36.4, 4.5, 3.6, 0xfbfaf5], [-23, 36.4, -22.6, 52, 4.5, 3.6, 0xfbfaf5]],
     boxes: [[16.3, -1.7, 22.1, 0, -.9, 5.9, 0xfbfaf5], [-23, 36, 0, 36.4, -.9, 5.4, 0xfbfaf5], [-23, 36.4, -22.6, 52, -.9, 5.4, 0xfbfaf5], ...[-22.8, -11.6, -.6].map(x => [x, 63, x + .5, 63.5, -.9, 8.9, 0xfbfaf5]), [-23, 36, 4.7, 64.4, -.9, .35, 0xcfcac0], ...[30, 39, 48, 58].map(x => [x, 32.6, x + .35, 32.95, -.9, 10, 0x2f4a42])]
+  },
+  /* jamestown: no floor plan exists. Main-floor outside walls are the county assessor's measured sketch (10 units = 1 ft); inside
+     walls, the whole upstairs and the yard are worked out from the listing photos. */
+  jamestown: {
+    title: 'Jamestown', ext: 0xf3f1ec, roof: 0x4a4845, center: [46, 27], fit: 2.75, attic: true, tall: ['Foyer', 'Kitchen', 'Great room'], yard: [-12, 46, -98, 40, -14], walk: [36.8, 51.5, 0], walkUp: [42, 36.5, 3.14],
+    note: 'No floor plan is available. Main-floor outside walls are from the county’s measured sketch; the rooms inside, the upstairs and the yard are estimated from listing photos.',
+    f: [{
+      s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 0, h: 10,
+      rooms: rooms(`w|300 0 450 200|Kitchen
+w|450 0 620 200|Great room
+w|300 200 620 280
+w|120 180 300 340|Living room
+t|0 180 120 260|Primary bath
+w|0 260 120 340|Closet
+w|0 340 150 530|Primary bedroom
+w|-20 370 0 440
+w|-10 355 0 455
+w|150 340 480 390
+t|150 390 200 480|Bath
+w|150 480 200 530
+w|200 390 350 550|Office / bedroom
+t|350 390 480 530|Foyer
+w|300 280 370 340|Pantry
+w|370 280 420 340
+t|420 280 480 340|Half bath
+w|480 280 620 390|Wet bar
+w|480 390 620 530|Dining
+w|520 530 580 540
+w|530 540 570 550
+t|620 180 720 280|Laundry
+t|720 180 820 280|Mudroom
+w|820 180 940 280|Storage
+g|620 280 940 520|Garage|32' x 24', 3 cars`),
+      walls: rows(`300 0 620 0;300 0 300 180;300 180 300 340;620 0 620 180;620 180 620 280;620 280 620 520;620 520 620 530;0 180 300 180;0 180 0 340;0 340 -20 370;-20 370 -20 440;-20 440 0 470;0 470 0 530;0 530 200 530;200 530 200 550;200 550 350 550;350 390 350 530;350 530 350 550;350 530 510 530;510 530 530 550;530 550 570 550;570 550 590 530;590 530 620 530;620 180 940 180;940 180 940 520;620 520 940 520;620 280 940 280;
+120 180 120 340;0 260 120 260;0 340 370 340;150 340 150 530;150 390 350 390;200 390 200 530;150 480 200 480;300 280 620 280;370 280 370 340;420 280 420 340;420 340 480 340;480 280 480 530;380 390 620 390;720 180 720 280;820 180 820 280`),
+      open: rows(`w 340 0 418 0;w 424 0 496 0;w 502 0 580 0;s 620 12 620 42;d 620 188 620 212;s 133 180 185 180;s 245 180 295 180;o 300 205 300 255;w 0 205 0 240;w -3 345 -17 365;w -20 376 -20 434;w -17 445 -3 465;w 30 530 65 530;w 80 530 115 530;w 215 550 250 550;w 257 550 293 550;w 300 550 335 550;s 370 530 460 530;w 513 533 527 547;w 535 550 565 550;w 573 547 587 533;g 640 520 800 520;g 830 520 920 520;k 640 180 670 180;w 750 180 785 180;w 865 180 900 180;
+o 140 340 215 340;d 30 340 60 340;d 50 260 80 260;d 150 350 150 380;d 350 440 350 470;d 200 400 200 430;d 200 488 200 515;d 315 280 345 280;o 375 280 415 280;d 435 340 465 340;o 500 280 580 280;d 480 350 480 380;d 500 390 530 390;d 480 502 480 527;d 660 280 690 280;d 720 220 720 250;d 820 220 820 250`),
+      rails: [],
+      boxes: rows(`303 10 325 32 0 8 0xb98d5c;303 32 325 180 0 3 0xf4f4f2;302 32 327 180 3 .15 0xcdb9a6;303 180 325 200 0 8 0xb98d5c;302 85 328 127 0 3.25 0xb9bdc2;303 85 322 127 5.6 1.5 0xb9bdc2;303 38 315 82 4.6 3 0xf4f4f2;303 130 315 177 4.6 3 0xf4f4f2;365 50 400 170 0 3 0xb98d5c;360 45 408 175 3 .2 0xcdb9a6;411 58 425 72 0 2.4 0xe6e2da;411 88 425 102 0 2.4 0xe6e2da;411 118 425 132 0 2.4 0xe6e2da;411 148 425 162 0 2.4 0xe6e2da;
+592 62 617 150 0 17 0xb7b4a4;577 58 592 154 0 1.4 0xb7b4a4;590 92 593 120 1.4 2.8 0x15171a;
+194 184 236 203 0 9.8 0x7d6350;188 203 242 217 0 1.2 0x7d6350;204 202 226 205 1.2 2.6 0x15171a;124 186 138 300 0 7.5 0xf6f4ef;602 285 617 385 0 3 0xb98d5c;604 300 617 385 4.8 2.6 0xb98d5c;
+82 425 146 492 0 2 0xe9e6e0;146 420 149 497 0 4 0xbfb3a4;70 184 116 214 0 2 0xffffff;4 244 90 257 0 2.9 0xb9b0a0;4 265 20 335 0 6 0xf1f0ec;100 265 116 335 0 6 0xf1f0ec;245 455 305 478 2.3 .2 0x24262a;153 434 170 472 0 2.9 0xa9a294;680 184 715 212 0 3 0xf4f4f2;
+642 320 704 480 .8 2.6 0x3c5a78;647 357 699 442 3.4 1.6 0x24303a;728 320 790 480 .8 2.6 0x8d9298;733 357 785 442 3.4 1.6 0x2a2e33;842 320 904 480 .8 2.6 0x6d3a35;847 357 899 442 3.4 1.6 0x2a2224`),
+      piano: [262, 297, 210], couch: [505, 106, 90], table: [550, 468, 90]
+    }, {
+      s: 10, ox: 0, oy: 0, tx: 0, tz: 0, y: 11, h: 9,
+      rooms: rooms(`v|300 0 620 200
+w|190 200 380 340|Library
+w|120 200 190 290|Desk nook
+t|60 290 190 340|Bath
+c|0 340 150 500|Bedroom
+w|150 340 680 390|Hall
+c|150 390 200 500|Closet
+c|200 390 350 550|Bedroom
+v|350 390 480 530
+w|350 390 380 425
+t|380 200 470 340|Bath
+t|470 200 560 340|Bath
+c|560 200 620 340|Closet
+c|480 390 680 510|Bedroom
+t|620 280 680 340|Half bath
+c|680 280 940 470|Theater / game room`),
+      walls: rows(`300 0 620 0;300 0 300 200;620 0 620 280;120 200 620 200;120 200 120 290;60 290 190 290;60 290 60 340;190 200 190 340;0 340 680 340;0 340 0 500;0 500 200 500;150 340 150 500;150 390 350 390;200 390 200 500;200 500 200 550;200 550 350 550;350 390 350 530;350 530 350 550;350 530 480 530;480 390 480 510;480 510 480 530;480 390 680 390;480 510 680 510;380 200 380 340;470 200 470 340;560 200 560 340;620 280 620 340;620 280 940 280;680 280 680 470;680 470 680 510;940 280 940 470;680 470 940 470`),
+      open: rows(`w 242 200 296 200;w 140 200 172 200;h 315 200 365 200;d 190 225 190 255;d 330 340 360 340;d 90 340 120 340;d 150 350 150 380;w 0 400 0 440;d 215 390 245 390;d 200 420 200 450;w 255 550 300 550;w 400 530 435 530;d 410 340 440 340;d 500 340 530 340;d 575 340 605 340;d 500 390 530 390;w 555 510 605 510;d 680 295 680 325;d 680 350 680 380;w 940 375 940 420`),
+      rails: rows(`380 390 480 390;350 425 380 425`),
+      boxes: rows(`193 262 205 335 0 7 0x6f8a72;255 206 325 236 0 1.5 0x6b3a2a;255 206 325 214 1.5 1.3 0x6b3a2a;123 203 138 285 2.4 .2 0x6f8a72;40 420 105 490 0 2 0xe9e6e0;245 440 305 510 0 2 0xe9e6e0;600 420 675 480 0 2 0xe9e6e0;700 284 895 300 0 6.5 0x4a4b4e;905 284 936 345 0 5 0x55565a;384 210 400 260 0 2.9 0xa9a294;474 210 490 260 0 2.9 0xa9a294`)
+    }],
+    stairs: [[44, 50, 47.8, 43, 0, 5.5], [44, 39.3, 38, 42.5, 5.5, 11, 'x']], landing: [44, 39.3, 47.8, 43, 5.5],
+    roofs: [['x', 0, 18, 24, 53, 10, .78], ['x', 18, 18, 66, 53, 10, .95], ['x', 60, 18, 94, 52, 10, .8], ['z', 30, 0, 62, 36, 10, .9], ['z', 20, 36, 35, 55, 17.5, 1], ['x', 12, 19, 32, 37, 18.3, .28], ['z', 39, 42, 45, 52, 17.5, .9]],
+    trim: [[20, 38, 35, 55, 10, 7.8, 0xf3f1ec], [25, 54.8, 30.5, 55.2, 12.2, 4.4, 0x24262a], [39, 42, 45, 52, 10, 7.8, 0xf3f1ec], [40, 51.8, 44, 52.2, 12.4, 4, 0x24262a], [12, 19, 30, 36, 10, 8.5, 0xf3f1ec], [24.2, 18.8, 29.4, 19.2, 13.2, 3.8, 0x24262a], [14, 18.8, 17.2, 19.2, 13.2, 3.8, 0x24262a],
+      [11.5, 9.5, 30, 18.4, 9.3, .6, 0x3a3937], [19.6, 15.6, 23.4, 18, -.9, 30.5, 0xf3f1ec], [62, 6, 65, 13, -.9, 27.5, 0xf3f1ec], [84, 21, 87.5, 24.5, 10, 18.5, 0xf3f1ec], [93.8, 33, 94.3, 37.5, 13, 3.6, 0x24262a], [-.3, 33, .2, 37, 13, 3.4, 0x24262a]],
+    boxes: [[11.5, 9.5, 29.7, 17.8, -.9, .7, 0x9fa7ad], [12, 9.8, 12.6, 10.4, -.2, 9.5, 0xf3f1ec], [34, 53.2, 49, 59, -.9, .7, 0xa79a88]]
   }
 };
-const pick = () => location.hash.includes('victor') ? 'victor' : location.hash.includes('fir') ? 'fir' : location.hash.includes('33rd') ? 'st33' : location.hash.includes('34th') ? 'st34' : 'pool';
-const HASH = { pool: 'pool', fir: 'fir', st33: '33rd', st34: '34th', victor: 'victor' };
+const pick = () => location.hash.includes('jamestown') ? 'jamestown' : location.hash.includes('victor') ? 'victor' : location.hash.includes('fir') ? 'fir' : location.hash.includes('33rd') ? 'st33' : location.hash.includes('34th') ? 'st34' : 'pool';
+const HASH = { pool: 'pool', fir: 'fir', st33: '33rd', st34: '34th', victor: 'victor', jamestown: 'jamestown' };
 
 const $ = id => document.getElementById(id);
 const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -610,6 +682,24 @@ function yardVictor() { // the pool sits at an angle to the house; points are fe
   tree(g, 17, 86, 13); tree(g, 88, 96, 22); tree(g, 72, 114, 20); tree(g, -30, 92, 18); tree(g, -22, 4, 24); tree(g, -4, -22, 24); tree(g, 52, -8, 12, true); tree(g, 59, -3, 11, true); return g;
 }
 
+function yardJamestown() { // the pool terrace sits about 3 ft below the house, held by stone walls; placed from the drone and yard photos
+  const g = new THREE.Group(), stone = 0x9a7d5f, wood = 0x8f877c, low = -4, P = new THREE.Shape();
+  P.moveTo(27, -38); P.bezierCurveTo(26, -29, 38, -28, 41, -33); P.bezierCurveTo(44, -37, 52, -36, 52, -46); P.bezierCurveTo(52, -58, 40, -60, 33, -56); P.bezierCurveTo(26, -52, 28, -45, 27, -38);
+  const lawn = rect(-45, -82, 128, 96); lawn.holes.push(rect(8, -66, 64, -5)); flat(g, lawn, -.9, 0x7fa65a);
+  const deck = rect(8, -66, 64, -5); deck.holes.push(new THREE.Path(P.getPoints(16))); flat(g, deck, low, 0xcfc6b6);
+  const shell = mesh(g, new THREE.ExtrudeGeometry(P, { depth: 5.5, bevelEnabled: false, curveSegments: 16 }), mat(0x8fd6e4, { side: 1 }), false); shell.rotation.x = Math.PI / 2; shell.position.y = low - .01;
+  flat(g, P, low - .45, mat(0x2f9fb4, { transparent: true, opacity: .82, side: 2, roughness: .08 }));
+  for (const w of [[8, -6.2, 15, -5], [21, -6.2, 64, -5], [63, -66, 64.2, -5], [8, -66.2, 64, -65], [7.8, -66, 9, -5]]) box(g, ...w, low, 3.5, stone); // retaining walls
+  for (let i = 0; i < 5; i++) box(g, 15, -6.2 - i * 1.2, 21, -5 - i * 1.2, low, 3.1 - i * .62, stone); // steps down
+  box(g, 14, -27, 58, -11.2, low, .25, wood); box(g, 21, -11.2, 58, -6.2, low, .25, wood); // 44 x 22 ft wood deck
+  for (const [x, z] of [[11, -25], [20, -25], [11, -16], [20, -16]]) box(g, x - .3, z - .3, x + .3, z + .3, low, 8, wood); g.add(roof(['h', 11, -25, 20, -16, 3.7, .6], { roof: 0x4a4845, ext: wood })); // gazebo
+  box(g, 53, -44, 60, -37, low, 1.5, stone); box(g, 54, -43, 59, -38, low + 1.5, .08, water); // spa
+  fence(g, [[-45, 20], [-45, -82], [72, -82], [72, 0]], 0x3a3c3f);
+  box(g, 62, 52.2, 96, 96, -.95, .13, 0xd8c6a4); flat(g, new THREE.Shape([[62, 64], [20, 64], [-4, 72], [-20, 96], [-8, 96], [6, 80], [24, 74], [62, 74]].map(q => new THREE.Vector2(...q))), -.84, 0xd8c6a4); // garage apron and curved drive
+  box(g, -70, 96, 150, 120, -1.1, .15, 0xb9b3a8); box(g, 128, -82, 150, 96, -1.1, .15, 0xb9b3a8);
+  tree(g, 54, 62, 34); tree(g, -12, 62, 24); tree(g, 104, 60, 18); tree(g, 108, 8, 16); tree(g, 2, -36, 30); tree(g, 2, -6, 22); tree(g, 68, -44, 28); tree(g, 69, -18, 16); tree(g, 30, -73, 26, true); tree(g, 50, -74, 24); tree(g, -30, -40, 28); tree(g, -32, -4, 24); return g;
+}
+
 const S = { house: pick(), view: 'main', labels: true, furn: true, piano: true, done: true, up: false };
 let world, parts, yaw = 0, pitch = 0; const keys = {};
 function build() {
@@ -622,7 +712,7 @@ function build() {
   if (H.landing) { const [a, b, c, d, y] = H.landing; box(st, a, b, c, d, y - .5, .5, 0xd2b48c); } add('st', st);
   const rf = new THREE.Group(); H.roofs.forEach(r => rf.add(roof(r, H))); if (S.house === 'fir') box(rf, 19, -1, 42, 23, 9.8, .4, 0x2b2d30); for (const [x, z] of H.skylights || []) box(rf, x, z, x + 2.4, z + 2.4, 11.3, .5, 0x2b2d30); (H.trim || []).forEach(b => box(rf, ...b)); add('roof', rf);
   const ex = new THREE.Group(); H.boxes.forEach(b => box(ex, ...b)); add('ex', ex);
-  if (S.house === 'pool') { add('done', poolYard(true)); add('today', poolYard(false)); } else add('done', { fir: firYard, st33: yard33, st34: yard34, victor: yardVictor }[S.house]());
+  if (S.house === 'pool') { add('done', poolYard(true)); add('today', poolYard(false)); } else add('done', { fir: firYard, st33: yard33, st34: yard34, victor: yardVictor, jamestown: yardJamestown }[S.house]());
   scene.add(world); $('note').textContent = H.note; view(S.view);
 }
 function view(v) {
@@ -650,7 +740,7 @@ function refresh() {
 }
 function ui() {
   const b = (t, on, fn) => { const e = document.createElement('button'); e.textContent = t; e.className = on ? 'on' : ''; e.onclick = fn; return e; };
-  $('top').replaceChildren(b('‹ Details', false, () => { location.href = '/homes/' + { pool: '11906-s-urbana-ave', fir: '10825-s-fir-st', st33: '2624-e-33rd-st', st34: '249-e-34th-st', victor: '3245-s-victor-ave' }[S.house] + '/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + HASH[k]); build(); })));
+  $('top').replaceChildren(b('‹ Details', false, () => { location.href = '/homes/' + { pool: '11906-s-urbana-ave', fir: '10825-s-fir-st', st33: '2624-e-33rd-st', st34: '249-e-34th-st', victor: '3245-s-victor-ave', jamestown: '11055-s-jamestown-ave' }[S.house] + '/'; }), ...Object.entries(HOUSES).map(([k, h]) => b(h.title, S.house === k, () => { S.house = k; history.replaceState(null, '', '#' + HASH[k]); build(); })));
   const tog = (t, k) => b(t, S[k], () => { S[k] = !S[k]; refresh(); }), br = document.createElement('div'); br.style.width = '100%';
   $('bot').replaceChildren(...[['Main floor', 'main'], ['Upstairs', 'up'], ['Outside', 'roof'], ['Back yard', 'yard'], ['Walk', 'walk']].filter(([, v]) => v !== 'up' || !HOUSES[S.house].one).map(([t, v]) => b(t, S.view === v, () => view(v))), br,
     ...(S.view === 'walk' && HOUSES[S.house].ups ? ['Downstairs', ...HOUSES[S.house].ups.map(u => u[0])].map((t, i) => b(t, +S.up === i, () => { S.up = i; startWalk(); ui(); })) : S.view === 'walk' ? HOUSES[S.house].one ? [] : [b(S.up ? 'Go downstairs' : 'Go upstairs', false, () => { S.up = !S.up; startWalk(); ui(); })] : [tog('Labels', 'labels')]), tog('Furniture', 'furn'), tog('Piano', 'piano'),
